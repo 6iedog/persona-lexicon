@@ -1,6 +1,6 @@
 import { Radio, RadioGroup, TabPanel } from '@plop-ui/react';
 import Disclosure from './Disclosure.jsx';
-import { dimensionLabel, groupTitle, optionText } from '../locales.js';
+import { dimensionLabel, optionText } from '../locales.js';
 import { isDisclosureExpanded } from '../disclosure-state.js';
 
 function DimensionOptions({ dimension, locale, selected, onChoose }) {
@@ -76,7 +76,7 @@ function DimensionTree({ node, primary, dimensions, locale, selected, details, o
   );
 }
 
-export default function FeatureGroup({ group, dimensions, locale, selected, details, onChoose, onToggleDetail, tabbed = true, open, onToggle }) {
+export default function FeatureGroup({ group, dimensions, locale, selected, details, onChoose, onToggleDetail }) {
   const content = (
     <div className="stack disclosure-content">
         <DimensionTree
@@ -105,11 +105,5 @@ export default function FeatureGroup({ group, dimensions, locale, selected, deta
     </div>
   );
 
-  if (tabbed) return <TabPanel value={group.id}>{content}</TabPanel>;
-
-  return (
-    <Disclosure title={groupTitle(group, locale)} open={open} onToggle={onToggle} variant="periwinkle">
-      {content}
-    </Disclosure>
-  );
+  return <TabPanel value={group.id}>{content}</TabPanel>;
 }

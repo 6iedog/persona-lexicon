@@ -9,7 +9,7 @@
   "scripts": {
     "dev": "vite --host 127.0.0.1",
     "build": "vite build",
-    "test": "node --test src/data/model.test.js src/recipes.test.js src/disclosure-state.test.js",
+    "test": "node --test src/data/model.test.js src/recipes.test.js src/disclosure-state.test.js src/feature-tabs.test.js",
     "preview": "vite preview --host 127.0.0.1",
     "check:images": "node scripts/check-images.mjs",
     "build:release": "npm run build"

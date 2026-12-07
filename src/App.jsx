@@ -4,7 +4,6 @@ import FeatureGroup from './components/FeatureGroup.jsx';
 import PromptPreview from './components/PromptPreview.jsx';
 import RecipeManager from './components/RecipeManager.jsx';
 import { availableOptions, choose, compose, composeNegative, removeUnavailable } from './composer.js';
-import { isDisclosureExpanded } from './disclosure-state.js';
 import rawModules from './data/modules.js';
 import { flattenDimensions, flattenOptions, labelsById } from './data/model.js';
 import { copy, dimensionLabel, groupTitle, moduleText } from './locales.js';
@@ -44,7 +43,7 @@ export default function App() {
   const [locale, setLocale] = useState(initialLocale);
   const [showAllPrompts, setShowAllPrompts] = useState(true);
   const [workspaces, setWorkspaces] = useState(() => Object.fromEntries(modules.map(module => [module.id, {
-    selected: [], negativeText: '', groups: {}, details: {},
+    selected: [], negativeText: '', details: {},
   }])));
   const activeModule = modulesById[activeId];
   const moduleContent = moduleText(activeModule, locale);
@@ -173,14 +172,11 @@ export default function App() {
               <FeatureGroup
                 key={group.id}
                 group={group}
-                tabbed={activeId !== 'clothing'}
                 locale={locale}
                 dimensions={dimensions}
                 selected={workspace.selected}
                 details={workspace.details}
-                open={isDisclosureExpanded(workspace.groups, group.id)}
                 onChoose={selectOption}
-                onToggle={nextOpen => updateWorkspace(current => ({ groups: { ...current.groups, [group.id]: nextOpen } }))}
                 onToggleDetail={(id, open) => updateWorkspace(current => ({ details: { ...current.details, [id]: open } }))}
               />
             ))}
