@@ -1,0 +1,343 @@
+:root {
+  --plop-sketchpop: "Sketchpop", "ZCOOL KuaiLe";
+}
+
+body {
+  margin: 0;
+}
+
+.app-shell {
+  --plop-bg-l: #fff;
+  --plop-surface-image: none;
+  --plop-paper: #fff;
+  box-sizing: border-box;
+  min-height: 100dvh;
+  padding: clamp(12px, 3vw, 40px);
+}
+
+.app-masthead {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 12px 20px;
+}
+
+.app-masthead .locale-select {
+  inline-size: 9rem;
+}
+
+.header-actions {
+  justify-content: flex-end;
+}
+
+.recipe-dialog {
+  box-sizing: border-box;
+  inline-size: min(36rem, calc(100% - 24px));
+  max-block-size: calc(100dvh - 24px);
+  padding: clamp(16px, 4vw, 28px);
+  border: 2px solid var(--plop-ink);
+  border-radius: 12px;
+  background: var(--plop-paper);
+  color: var(--plop-ink);
+}
+
+.recipe-dialog::backdrop {
+  background: rgb(0 0 0 / 35%);
+}
+
+.app-toast-layer:popover-open {
+  position: fixed;
+  inset: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  overflow: visible;
+  pointer-events: none;
+}
+
+.recipe-save-form {
+  display: flex;
+  align-self: stretch;
+  align-items: stretch;
+  gap: 10px;
+  margin-block-start: 16px;
+}
+
+.recipe-rename-form {
+  display: flex;
+  align-items: center;
+  flex: 1;
+  gap: 8px;
+  min-width: 0;
+}
+
+.recipe-rename-form .recipe-name-field {
+  flex: 1;
+  min-width: 0;
+}
+
+.recipe-save-form .recipe-name-field {
+  flex: 1;
+  min-width: 0;
+}
+
+.recipe-name-field .TextField_label {
+  display: none;
+}
+
+.recipe-name-field .TextField_input {
+  box-sizing: border-box;
+}
+
+.recipe-save-form > button,
+.recipe-rename-form > button {
+  flex: 0 0 auto;
+  block-size: auto;
+}
+
+.recipe-save-form .Sticker_paper,
+.recipe-save-form .Sticker_face {
+  display: grid;
+}
+
+.recipe-save-form .Sticker_face {
+  align-items: center;
+}
+
+.saved-recipes {
+  margin-block-start: 20px;
+}
+
+.recipe-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.recipe-row {
+  justify-content: space-between;
+  overflow-wrap: anywhere;
+}
+
+.recipe-list > li {
+  padding-block: 8px;
+}
+
+.module-nav {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 52px 12px;
+}
+
+.module-nav > button {
+  min-inline-size: 78px;
+}
+
+.module-nav > button:not([aria-current]) > :is(.Sticker_buddyHead, .Sticker_buddyHands) {
+  display: none;
+}
+
+.feature-tabs [role="tablist"] {
+  box-sizing: border-box;
+  max-inline-size: 100%;
+  flex-wrap: wrap;
+  overflow: visible;
+}
+
+.feature-tabs [role="tab"] {
+  flex: 0 1 auto;
+  max-inline-size: 100%;
+}
+
+.feature-tabs [role="tab"]:nth-child(6n + 1) { --tc: color-mix(in srgb, var(--plop-periwinkle) 32%, var(--plop-paper)); }
+.feature-tabs [role="tab"]:nth-child(6n + 2) { --tc: color-mix(in srgb, var(--plop-mint) 32%, var(--plop-paper)); }
+.feature-tabs [role="tab"]:nth-child(6n + 3) { --tc: color-mix(in srgb, var(--plop-bubblegum) 32%, var(--plop-paper)); }
+.feature-tabs [role="tab"]:nth-child(6n + 4) { --tc: color-mix(in srgb, var(--plop-mustard) 32%, var(--plop-paper)); }
+.feature-tabs [role="tab"]:nth-child(6n + 5) { --tc: color-mix(in srgb, var(--plop-tomato) 32%, var(--plop-paper)); }
+.feature-tabs [role="tab"]:nth-child(6n) { --tc: color-mix(in srgb, var(--plop-leaf) 32%, var(--plop-paper)); }
+
+.workspace {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 30rem);
+  align-items: start;
+  gap: clamp(24px, 4vw, 56px);
+  margin-block-start: 24px;
+}
+
+.stack {
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+  gap: 16px;
+  min-width: 0;
+}
+
+.stack > :where(section, div, ul) {
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+}
+
+.preview {
+  position: sticky;
+  top: 22px;
+  max-height: calc(100dvh - 22px);
+  overflow-y: auto;
+  padding: 14px 4px 4px;
+}
+
+.preview textarea {
+  box-sizing: border-box;
+  resize: vertical;
+}
+
+.preview-heading {
+  flex-wrap: nowrap;
+  justify-content: space-between;
+}
+
+.disclosure-heading {
+  margin: 0;
+}
+
+.disclosure-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.disclosure-content {
+  padding-block: 12px 4px;
+}
+
+.option-grid.option-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 10rem), 1fr));
+  gap: 10px 16px;
+  min-width: 0;
+}
+
+.option-grid > .Radio_option {
+  display: grid;
+  grid-template: "image" auto "caption" 1fr / minmax(0, 1fr);
+  align-items: start;
+  gap: 0;
+  min-inline-size: 0;
+  border: 2px solid color-mix(in srgb, var(--plop-ink) 22%, var(--plop-paper));
+  border-radius: 12px;
+  background: var(--plop-paper);
+}
+
+.option-grid > .Radio_option:not(:has(.option-image)) {
+  grid-template: "caption" 1fr / minmax(0, 1fr);
+}
+
+.option-grid > .Radio_option:hover {
+  border-color: color-mix(in srgb, var(--plop-ink) 55%, var(--plop-paper));
+}
+
+.option-grid > .Radio_option:has(:checked) {
+  border-color: var(--plop-ink);
+}
+
+.option-grid > .Radio_option:has(:focus-visible) {
+  outline: 2px dashed var(--plop-focus);
+  outline-offset: 3px;
+}
+
+.option-grid .Radio_box {
+  display: none;
+}
+
+.option-grid .Radio_text {
+  display: contents;
+}
+
+.option-image {
+  grid-area: image;
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1;
+  overflow: hidden;
+  border-radius: 10px 10px 0 0;
+  background: color-mix(in srgb, var(--plop-periwinkle) 12%, var(--plop-paper));
+  color: var(--plop-on);
+  font-size: 0.8em;
+  text-align: center;
+}
+
+.option-image > img {
+  inline-size: 100%;
+  block-size: 100%;
+  object-fit: contain;
+  background: var(--plop-paper);
+}
+
+.option-caption {
+  grid-area: caption;
+  padding: 8px 10px;
+  overflow-wrap: anywhere;
+}
+
+.option-caption > small {
+  display: block;
+}
+
+.option-grid > legend,
+.locale-select > .Select_label {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.inline-items {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.selection-header > button {
+  margin-inline-start: auto;
+}
+
+.selection-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.selection-list li,
+.selection-list .selection-tag {
+  box-sizing: border-box;
+  max-width: 100%;
+  white-space: normal;
+}
+
+.selection-tag {
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 1359px) {
+  .app-masthead { grid-template-columns: minmax(0, 1fr) auto; }
+  .module-nav { grid-column: 1 / -1; padding-block-start: 36px; }
+  .header-actions { grid-column: 2; grid-row: 1; }
+}
+
+@media (max-width: 1000px) {
+  .workspace { grid-template-columns: minmax(0, 1fr); }
+  .preview { position: static; max-height: none; overflow: visible; }
+}
+
+@media (max-width: 600px) {
+  .app-masthead { grid-template-columns: minmax(0, 1fr); }
+  .header-actions { grid-column: 1; grid-row: 3; }
+}
+

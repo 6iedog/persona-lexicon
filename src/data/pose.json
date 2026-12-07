@@ -1,0 +1,1468 @@
+{
+  "id": "pose",
+  "label": "姿势",
+  "description": "先选站、坐、蹲等基础姿态，再补充头部、手脚和动作细节。方向以人物自身为准。",
+  "draft": false,
+  "groups": [
+    {
+      "id": "pose-base-group",
+      "title": "全身姿态",
+      "dimensions": [
+        {
+          "id": "poseBase",
+          "label": "基础姿态",
+          "options": [
+            {
+              "id": "poseBase-standing",
+              "label": "站姿",
+              "description": "身体由一只脚或双脚支撑",
+              "positive": {
+                "en": "standing on the feet",
+                "zh": "身体由一只脚或双脚支撑"
+              },
+              "negative": {
+                "en": "seated or lying posture",
+                "zh": "坐姿或躺姿"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "poseBase-sitting",
+              "label": "坐姿",
+              "description": "臀部落在承托面上",
+              "positive": {
+                "en": "seated posture with the pelvis supported",
+                "zh": "臀部落在承托面上"
+              },
+              "negative": {
+                "en": "standing upright",
+                "zh": "直立站姿"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "poseBase-kneeling",
+              "label": "跪姿",
+              "description": "一侧或双侧膝盖着地",
+              "positive": {
+                "en": "kneeling with at least one knee on the ground",
+                "zh": "一侧或双侧膝盖着地"
+              },
+              "negative": {
+                "en": "both knees off the ground",
+                "zh": "双膝离地"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "poseBase-squatting",
+              "label": "蹲姿",
+              "description": "屈膝下沉，双脚承重",
+              "positive": {
+                "en": "deep squat with both feet supporting the body",
+                "zh": "屈膝下沉，双脚承重"
+              },
+              "negative": {
+                "en": "straight knees",
+                "zh": "双膝伸直"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "poseBase-supine",
+              "label": "仰卧",
+              "description": "背部向下，胸腹朝上",
+              "positive": {
+                "en": "lying on the back with the chest facing upward",
+                "zh": "背部向下，胸腹朝上"
+              },
+              "negative": {
+                "en": "face-down posture",
+                "zh": "身体俯卧朝下"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "poseBase-prone",
+              "label": "俯卧",
+              "description": "胸腹向下，背部朝上",
+              "positive": {
+                "en": "lying face down with the back facing upward",
+                "zh": "胸腹向下，背部朝上"
+              },
+              "negative": {
+                "en": "face-up posture",
+                "zh": "身体仰卧朝上"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "poseBase-side-lying",
+              "label": "侧卧",
+              "description": "身体一侧贴靠承托面",
+              "positive": {
+                "en": "lying on one side",
+                "zh": "身体一侧贴靠承托面"
+              },
+              "negative": {
+                "en": "lying flat on the back or stomach",
+                "zh": "平躺或平趴"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "poseBase-airborne",
+              "label": "腾空",
+              "description": "身体离开承托面",
+              "positive": {
+                "en": "airborne pose with no ground contact",
+                "zh": "身体离开承托面"
+              },
+              "negative": {
+                "en": "feet planted on the ground",
+                "zh": "双脚踩实地面"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "poseMultiPerson-side-by-side-standing",
+              "label": "并肩站立",
+              "description": "两人肩并肩站立，身体朝向基本一致",
+              "positive": {
+                "en": "two people standing side by side with aligned body orientation",
+                "zh": "两人并肩站立，身体朝向基本一致"
+              },
+              "negative": {
+                "en": "people standing far apart",
+                "zh": "人物彼此相距较远"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "poseMultiPerson-sitting-together",
+              "label": "并排坐着",
+              "description": "两人相邻坐下，身体并列",
+              "positive": {
+                "en": "two people seated next to each other",
+                "zh": "两人并排坐着，彼此相邻"
+              },
+              "negative": {
+                "en": "people seated separately with a wide gap",
+                "zh": "人物分开坐着，中间留有较大空隙"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "poseMultiPerson-facing-each-other",
+              "label": "面对面站立",
+              "description": "两人相对而立，躯干朝向彼此",
+              "positive": {
+                "en": "two people standing face to face with their torsos turned toward each other",
+                "zh": "两人面对面站立，躯干朝向彼此"
+              },
+              "negative": {
+                "en": "people facing the same direction",
+                "zh": "人物朝向相同方向"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "poseMultiPerson-back-to-back",
+              "label": "背靠背站立",
+              "description": "两人背部相贴，朝相反方向站立",
+              "positive": {
+                "en": "two people standing back to back with their backs touching",
+                "zh": "两人背靠背站立，背部相贴"
+              },
+              "negative": {
+                "en": "people standing face to face",
+                "zh": "人物面对面站立"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "poseMultiPerson-staggered-standing",
+              "label": "一前一后站立",
+              "description": "两人前后错开站位，保持一定距离",
+              "positive": {
+                "en": "two people standing at staggered depths, one slightly ahead of the other",
+                "zh": "两人一前一后错开站立，保持一定距离"
+              },
+              "negative": {
+                "en": "people aligned side by side at the same depth",
+                "zh": "人物并排站在同一位置深度"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "poseMultiPerson-holding-hands",
+              "label": "牵手同行",
+              "description": "两人并肩移动并牵着彼此的手",
+              "positive": {
+                "en": "two people walking together while holding hands",
+                "zh": "两人牵着手并肩同行"
+              },
+              "negative": {
+                "en": "people walking without touching",
+                "zh": "人物同行时彼此没有接触"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "poseMultiPerson-linked-arms",
+              "label": "挽臂同行",
+              "description": "两人手臂相挽并肩移动",
+              "positive": {
+                "en": "two people walking side by side with their arms linked",
+                "zh": "两人手臂相挽并肩同行"
+              },
+              "negative": {
+                "en": "people walking with their arms apart",
+                "zh": "人物各自走动，手臂没有相挽"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "poseMultiPerson-walking-together",
+              "label": "并肩行走",
+              "description": "两人同向迈步，步伐大致同步",
+              "positive": {
+                "en": "two people walking side by side in the same direction",
+                "zh": "两人并肩朝同一方向行走，步伐大致同步"
+              },
+              "negative": {
+                "en": "people walking in opposite directions",
+                "zh": "人物朝相反方向行走"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "poseMultiPerson-mutual-embrace",
+              "label": "相拥而立",
+              "description": "两人相对靠近并相互拥抱",
+              "positive": {
+                "en": "two people standing close and embracing each other",
+                "zh": "两人靠近站立并相互拥抱"
+              },
+              "negative": {
+                "en": "people standing apart without contact",
+                "zh": "人物分开站立且没有身体接触"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "poseMultiPerson-hug-from-behind",
+              "label": "背后拥抱",
+              "description": "一人从另一人身后环抱对方",
+              "positive": {
+                "en": "one person embracing another from behind",
+                "zh": "一人从另一人身后环抱对方"
+              },
+              "negative": {
+                "en": "people standing side by side without embracing",
+                "zh": "人物并排站立但没有拥抱"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "poseMultiPerson-mutual-support",
+              "label": "相互搀扶",
+              "description": "两人通过手臂或肩部相互支撑",
+              "positive": {
+                "en": "two people supporting each other with their arms or shoulders",
+                "zh": "两人通过手臂或肩部相互支撑"
+              },
+              "negative": {
+                "en": "people standing independently without support",
+                "zh": "人物各自站立，没有相互支撑"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "poseMultiPerson-circle-gathering",
+              "label": "多人围成一圈",
+              "description": "三人或更多人围成一圈并朝向圆心",
+              "positive": {
+                "en": "three or more people standing in a circle facing inward toward the center",
+                "zh": "三人或更多人围成一圈，朝向圆心"
+              },
+              "negative": {
+                "en": "people scattered without a shared formation",
+                "zh": "人物分散站立，没有共同队形"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "poseFacing",
+          "label": "身体朝向",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "poseFacing-front",
+              "label": "正面",
+              "description": "胸腹朝向画面前方",
+              "positive": {
+                "en": "body facing forward",
+                "zh": "胸腹朝向画面前方"
+              },
+              "negative": {
+                "en": "body from behind",
+                "zh": "背对画面"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "poseFacing-quarter",
+              "label": "四分之三侧身",
+              "description": "身体斜转，正面和侧面均可见",
+              "positive": {
+                "en": "body turned to a three-quarter angle",
+                "zh": "身体斜转，正面和侧面均可见"
+              },
+              "negative": {
+                "en": "fully front-facing torso",
+                "zh": "躯干完全朝正前方"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "poseFacing-profile",
+              "label": "正侧身",
+              "description": "身体侧面对着画面",
+              "positive": {
+                "en": "body in full profile",
+                "zh": "身体侧面对着画面"
+              },
+              "negative": {
+                "en": "front-facing torso",
+                "zh": "躯干正面朝前"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "poseFacing-back",
+              "label": "背面",
+              "description": "背部朝向画面前方",
+              "positive": {
+                "en": "body facing away, back visible",
+                "zh": "背部朝向画面前方"
+              },
+              "negative": {
+                "en": "front-facing body",
+                "zh": "身体正面朝前"
+              },
+              "exampleImage": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pose-torso-group",
+      "title": "躯干与头部",
+      "dimensions": [
+        {
+          "id": "poseLean",
+          "label": "躯干倾斜",
+          "options": [
+            {
+              "id": "poseLean-upright",
+              "label": "上身直立",
+              "description": "肩部基本垂直位于骨盆上方",
+              "positive": {
+                "en": "upright torso aligned over the pelvis",
+                "zh": "肩部基本垂直位于骨盆上方"
+              },
+              "negative": {
+                "en": "strongly inclined torso",
+                "zh": "躯干大幅倾斜"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "poseLean-forward",
+              "label": "上身前倾",
+              "description": "上身从髋部向前倾",
+              "positive": {
+                "en": "torso leaning forward from the hips",
+                "zh": "上身从髋部向前倾"
+              },
+              "negative": {
+                "en": "torso leaning backward",
+                "zh": "躯干后仰"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "poseLean-back",
+              "label": "上身后仰",
+              "description": "肩胸向骨盆后方倾移",
+              "positive": {
+                "en": "torso leaning backward",
+                "zh": "肩胸向骨盆后方倾移"
+              },
+              "negative": {
+                "en": "torso leaning forward",
+                "zh": "躯干前倾"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "poseLean-side-left",
+              "label": "向左侧倾",
+              "description": "躯干向人物自身左侧倾斜",
+              "positive": {
+                "en": "torso leaning to the left",
+                "zh": "躯干向人物自身左侧倾斜"
+              },
+              "negative": {
+                "en": "torso leaning to the right",
+                "zh": "躯干向右侧倾"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "poseLean-side-right",
+              "label": "向右侧倾",
+              "description": "躯干向人物自身右侧倾斜",
+              "positive": {
+                "en": "torso leaning to the right",
+                "zh": "躯干向人物自身右侧倾斜"
+              },
+              "negative": {
+                "en": "torso leaning to the left",
+                "zh": "躯干向左侧倾"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "poseSpine",
+          "label": "脊背线条",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "poseSpine-neutral",
+              "label": "自然脊背",
+              "description": "保持自然的脊柱曲线",
+              "positive": {
+                "en": "neutral spine with a natural curve",
+                "zh": "保持自然的脊柱曲线"
+              },
+              "negative": {
+                "en": "exaggerated spinal curvature",
+                "zh": "夸张的脊柱弯曲"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "poseSpine-rounded",
+              "label": "弓背",
+              "description": "上背向后拱起，肩膀向前收",
+              "positive": {
+                "en": "rounded upper back with shoulders drawn forward",
+                "zh": "上背向后拱起，肩膀向前收"
+              },
+              "negative": {
+                "en": "arched back with an open chest",
+                "zh": "背部反弓、胸口打开"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "poseSpine-arched",
+              "label": "反弓背",
+              "description": "背部向内弯曲，胸口打开",
+              "positive": {
+                "en": "arched back with an open chest",
+                "zh": "背部向内弯曲，胸口打开"
+              },
+              "negative": {
+                "en": "rounded upper back",
+                "zh": "上背拱起"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "poseTwist",
+          "label": "肩胯扭转",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "poseTwist-aligned",
+              "label": "肩胯同向",
+              "description": "肩线与胯部保持一致朝向",
+              "positive": {
+                "en": "shoulders and hips facing the same direction",
+                "zh": "肩线与胯部保持一致朝向"
+              },
+              "negative": {
+                "en": "twisted torso",
+                "zh": "躯干扭转"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "poseTwist-left",
+              "label": "上身左转",
+              "description": "肩胸相对骨盆转向人物左侧",
+              "positive": {
+                "en": "upper torso rotated left relative to the pelvis",
+                "zh": "肩胸相对骨盆转向人物左侧"
+              },
+              "negative": {
+                "en": "upper torso rotated right",
+                "zh": "上身向右扭转"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "poseTwist-right",
+              "label": "上身右转",
+              "description": "肩胸相对骨盆转向人物右侧",
+              "positive": {
+                "en": "upper torso rotated right relative to the pelvis",
+                "zh": "肩胸相对骨盆转向人物右侧"
+              },
+              "negative": {
+                "en": "upper torso rotated left",
+                "zh": "上身向左扭转"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "poseHeadTurn",
+          "label": "头部转向",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "poseHeadTurn-aligned",
+              "label": "头与身体同向",
+              "description": "脸朝向胸口所对方向",
+              "positive": {
+                "en": "head facing the same direction as the chest",
+                "zh": "脸朝向胸口所对方向"
+              },
+              "negative": {
+                "en": "head turned to either side",
+                "zh": "头转向侧方"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "poseHeadTurn-left",
+              "label": "头转向左侧",
+              "description": "头相对胸口转向人物左侧",
+              "positive": {
+                "en": "head turned left relative to the chest",
+                "zh": "头相对胸口转向人物左侧"
+              },
+              "negative": {
+                "en": "head turned right",
+                "zh": "头转向右侧"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "poseHeadTurn-right",
+              "label": "头转向右侧",
+              "description": "头相对胸口转向人物右侧",
+              "positive": {
+                "en": "head turned right relative to the chest",
+                "zh": "头相对胸口转向人物右侧"
+              },
+              "negative": {
+                "en": "head turned left",
+                "zh": "头转向左侧"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "poseHeadTurn-over-shoulder",
+              "label": "越肩回头",
+              "description": "头向身后转过肩线",
+              "positive": {
+                "en": "head turned back over the shoulder",
+                "zh": "头向身后转过肩线"
+              },
+              "negative": {
+                "en": "head facing straight ahead",
+                "zh": "头朝正前方"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "poseHeadPitch",
+          "label": "抬头与低头",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "poseHeadPitch-level",
+              "label": "头部水平",
+              "description": "下巴保持自然高度",
+              "positive": {
+                "en": "head level with the chin in a neutral position",
+                "zh": "下巴保持自然高度"
+              },
+              "negative": {
+                "en": "chin lifted or tucked",
+                "zh": "抬下巴或收下巴"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "poseHeadPitch-raised",
+              "label": "抬头",
+              "description": "下巴向上抬，颈前侧展开",
+              "positive": {
+                "en": "head tipped upward with the chin raised",
+                "zh": "下巴向上抬，颈前侧展开"
+              },
+              "negative": {
+                "en": "head tipped down",
+                "zh": "低头"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "poseHeadPitch-lowered",
+              "label": "低头",
+              "description": "下巴向胸口方向收低",
+              "positive": {
+                "en": "head tipped downward with the chin lowered",
+                "zh": "下巴向胸口方向收低"
+              },
+              "negative": {
+                "en": "chin raised",
+                "zh": "抬下巴"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "poseHeadTilt",
+          "label": "歪头角度",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "poseHeadTilt-level",
+              "label": "头部居中",
+              "description": "头部保持居中，不向任何肩侧偏斜",
+              "positive": {
+                "en": "head centered without sideways tilt",
+                "zh": "头部保持居中，不向任何肩侧偏斜"
+              },
+              "negative": {
+                "en": "head tilted sideways",
+                "zh": "头向一侧偏斜"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "poseHeadTilt-left",
+              "label": "向左歪头",
+              "description": "左耳靠近左肩",
+              "positive": {
+                "en": "head tilted toward the left shoulder",
+                "zh": "左耳靠近左肩"
+              },
+              "negative": {
+                "en": "head tilted toward the right shoulder",
+                "zh": "头偏向右肩"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "poseHeadTilt-right",
+              "label": "向右歪头",
+              "description": "右耳靠近右肩",
+              "positive": {
+                "en": "head tilted toward the right shoulder",
+                "zh": "右耳靠近右肩"
+              },
+              "negative": {
+                "en": "head tilted toward the left shoulder",
+                "zh": "头偏向左肩"
+              },
+              "exampleImage": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pose-arms-group",
+      "title": "手臂与手势",
+      "dimensions": [
+        {
+          "id": "poseArms",
+          "label": "手臂姿态",
+          "options": [
+            {
+              "id": "poseArms-relaxed",
+              "label": "双臂垂放",
+              "description": "双臂自然落在身体两侧",
+              "positive": {
+                "en": "both arms hanging loosely at the sides",
+                "zh": "双臂自然落在身体两侧"
+              },
+              "negative": {
+                "en": "arms raised above the head",
+                "zh": "手臂举过头顶"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "poseArms-folded",
+              "label": "抱臂",
+              "description": "前臂在胸前交叠",
+              "positive": {
+                "en": "arms folded across the chest",
+                "zh": "前臂在胸前交叠"
+              },
+              "negative": {
+                "en": "arms spread apart",
+                "zh": "双臂分开"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "poseArms-one-hip",
+              "label": "单手叉腰",
+              "description": "一侧手搭腰，手肘向外",
+              "positive": {
+                "en": "one hand on the hip with the elbow angled outward",
+                "zh": "一侧手搭腰，手肘向外"
+              },
+              "negative": {
+                "en": "both arms hanging straight down",
+                "zh": "双臂直垂"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "poseArms-both-hips",
+              "label": "双手叉腰",
+              "description": "双手搭于腰侧，双肘向外",
+              "positive": {
+                "en": "both hands on the hips with elbows out",
+                "zh": "双手搭于腰侧，双肘向外"
+              },
+              "negative": {
+                "en": "both hands away from the hips",
+                "zh": "双手离开腰部"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "poseArms-one-raised",
+              "label": "单臂上举",
+              "description": "一侧手臂举过肩线",
+              "positive": {
+                "en": "one arm raised above shoulder height",
+                "zh": "一侧手臂举过肩线"
+              },
+              "negative": {
+                "en": "both arms lowered",
+                "zh": "双臂放下"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "poseArms-overhead",
+              "label": "双臂过头",
+              "description": "双臂向头顶上方舒展",
+              "positive": {
+                "en": "both arms reaching overhead",
+                "zh": "双臂向头顶上方舒展"
+              },
+              "negative": {
+                "en": "arms lowered at the sides",
+                "zh": "双臂垂在身侧"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "poseArms-open",
+              "label": "双臂侧展",
+              "description": "双臂向身体两侧伸开",
+              "positive": {
+                "en": "both arms extended out to the sides",
+                "zh": "双臂向身体两侧伸开"
+              },
+              "negative": {
+                "en": "arms folded across the chest",
+                "zh": "胸前抱臂"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "poseArms-forward",
+              "label": "双臂前伸",
+              "description": "双臂朝前方伸出",
+              "positive": {
+                "en": "both arms reaching forward",
+                "zh": "双臂朝前方伸出"
+              },
+              "negative": {
+                "en": "arms reaching backward",
+                "zh": "双臂向后伸"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "poseArms-behind",
+              "label": "双手背后",
+              "description": "双手放于腰背后方",
+              "positive": {
+                "en": "hands held behind the lower back",
+                "zh": "双手放于腰背后方"
+              },
+              "negative": {
+                "en": "hands held in front of the chest",
+                "zh": "双手放在胸前"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "poseHands",
+          "label": "手势",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "poseHands-relaxed",
+              "label": "手指放松",
+              "description": "手指自然微屈，彼此保持松弛",
+              "positive": {
+                "en": "relaxed hand with gently curved fingers",
+                "zh": "手指自然微屈，彼此保持松弛"
+              },
+              "negative": {
+                "en": "tightly clenched fist",
+                "zh": "紧握拳头"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "poseHands-open",
+              "label": "张开手掌",
+              "description": "手掌展开，手指自然分开",
+              "positive": {
+                "en": "open palm with fingers spread",
+                "zh": "手掌展开，手指自然分开"
+              },
+              "negative": {
+                "en": "closed fist",
+                "zh": "握紧的拳头"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "poseHands-fist",
+              "label": "握拳",
+              "description": "手指蜷向掌心，拇指压在外侧",
+              "positive": {
+                "en": "closed fist with the thumb resting outside",
+                "zh": "手指蜷向掌心，拇指压在外侧"
+              },
+              "negative": {
+                "en": "fully spread fingers",
+                "zh": "五指完全张开"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "poseHands-point",
+              "label": "食指指向",
+              "description": "食指伸直，其余手指收拢",
+              "positive": {
+                "en": "index finger extended in a pointing gesture",
+                "zh": "食指伸直，其余手指收拢"
+              },
+              "negative": {
+                "en": "all fingers fully spread",
+                "zh": "五指完全分开"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "poseHands-pinch",
+              "label": "拇指食指捏合",
+              "description": "拇指和食指指尖靠拢",
+              "positive": {
+                "en": "pinching gesture with thumb and index finger together",
+                "zh": "拇指和食指指尖靠拢"
+              },
+              "negative": {
+                "en": "thumb and index finger wide apart",
+                "zh": "拇指和食指明显分开"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "poseHands-peace",
+              "label": "比耶",
+              "description": "食指和中指分开，形成 V 形",
+              "positive": {
+                "en": "V sign with the index and middle fingers spread",
+                "zh": "食指和中指分开，形成 V 形"
+              },
+              "negative": {
+                "en": "single extended finger",
+                "zh": "只伸出一根手指"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "poseHands-thumbs-up",
+              "label": "竖拇指",
+              "description": "拇指向上，其余手指收拢",
+              "positive": {
+                "en": "thumbs-up gesture with the other fingers curled",
+                "zh": "拇指向上，其余手指收拢"
+              },
+              "negative": {
+                "en": "thumb pointed downward",
+                "zh": "拇指朝下"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "poseHands-clasped",
+              "label": "双手交握",
+              "description": "一只手握住另一只手",
+              "positive": {
+                "en": "hands gently clasped together",
+                "zh": "一只手握住另一只手"
+              },
+              "negative": {
+                "en": "hands held apart",
+                "zh": "双手分开"
+              },
+              "exampleImage": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pose-legs-group",
+      "title": "腿脚与重心",
+      "dimensions": [
+        {
+          "id": "poseLegs",
+          "label": "双腿位置",
+          "options": [
+            {
+              "id": "poseLegs-together",
+              "label": "双腿并拢",
+              "description": "膝与踝靠近，中间间隙窄",
+              "positive": {
+                "en": "legs held close together",
+                "zh": "膝与踝靠近，中间间隙窄"
+              },
+              "negative": {
+                "en": "legs spread wide apart",
+                "zh": "双腿大幅分开"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "poseLegs-open",
+              "label": "双腿打开",
+              "description": "双腿间留出明显距离",
+              "positive": {
+                "en": "legs positioned apart",
+                "zh": "双腿间留出明显距离"
+              },
+              "negative": {
+                "en": "legs pressed together",
+                "zh": "双腿紧贴"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "poseLegs-crossed",
+              "label": "双腿交叠",
+              "description": "一条腿越过另一条腿",
+              "positive": {
+                "en": "one leg crossed over the other",
+                "zh": "一条腿越过另一条腿"
+              },
+              "negative": {
+                "en": "parallel uncrossed legs",
+                "zh": "双腿平行分开"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "poseLegs-staggered",
+              "label": "双腿前后错开",
+              "description": "一条腿在前，一条腿在后",
+              "positive": {
+                "en": "legs staggered with one leg forward and one back",
+                "zh": "一条腿在前，一条腿在后"
+              },
+              "negative": {
+                "en": "feet side by side",
+                "zh": "双脚并排"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "poseKnees",
+          "label": "屈膝程度",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "poseKnees-straight",
+              "label": "双膝伸直",
+              "description": "双侧膝盖自然伸展",
+              "positive": {
+                "en": "both legs extended with straight knees",
+                "zh": "双侧膝盖自然伸展"
+              },
+              "negative": {
+                "en": "deeply bent knees",
+                "zh": "双膝深度弯曲"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "poseKnees-one-bent",
+              "label": "单腿屈膝",
+              "description": "一条腿弯曲，另一条腿伸展",
+              "positive": {
+                "en": "one knee bent and the other leg extended",
+                "zh": "一条腿弯曲，另一条腿伸展"
+              },
+              "negative": {
+                "en": "both knees bent at the same angle",
+                "zh": "双膝以相同角度弯曲"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "poseKnees-both-bent",
+              "label": "双腿屈膝",
+              "description": "两侧膝盖均呈弯曲状态",
+              "positive": {
+                "en": "both knees bent",
+                "zh": "两侧膝盖均呈弯曲状态"
+              },
+              "negative": {
+                "en": "both knees fully straight",
+                "zh": "双膝完全伸直"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "poseFeet",
+          "label": "脚部接触",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "poseFeet-flat",
+              "label": "脚掌着地",
+              "description": "脚掌与脚跟平稳贴地",
+              "positive": {
+                "en": "feet flat on the ground with heels down",
+                "zh": "脚掌与脚跟平稳贴地"
+              },
+              "negative": {
+                "en": "raised heels",
+                "zh": "脚跟抬起"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "poseFeet-tiptoe",
+              "label": "踮脚",
+              "description": "前脚掌着地，脚跟抬高",
+              "positive": {
+                "en": "on tiptoes with heels lifted",
+                "zh": "前脚掌着地，脚跟抬高"
+              },
+              "negative": {
+                "en": "heels flat on the ground",
+                "zh": "脚跟平贴地面"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "poseFeet-one-lifted",
+              "label": "单脚离地",
+              "description": "一只脚离开地面",
+              "positive": {
+                "en": "one foot lifted off the ground",
+                "zh": "一只脚离开地面"
+              },
+              "negative": {
+                "en": "both feet flat on the ground",
+                "zh": "双脚平贴地面"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "poseAnkles",
+          "label": "脚尖角度",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "poseAnkles-neutral",
+              "label": "脚踝自然",
+              "description": "脚踝保持自然角度",
+              "positive": {
+                "en": "ankles held at a neutral angle",
+                "zh": "脚踝保持自然角度"
+              },
+              "negative": {
+                "en": "exaggerated flexion of the ankle",
+                "zh": "脚踝大幅屈伸"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "poseAnkles-toes-flexed",
+              "label": "脚尖回勾",
+              "description": "脚尖向小腿方向收回",
+              "positive": {
+                "en": "toes flexed toward the shins",
+                "zh": "脚尖向小腿方向收回"
+              },
+              "negative": {
+                "en": "toes extended away from the shins",
+                "zh": "脚尖向远端伸展"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "poseAnkles-toes-pointed",
+              "label": "绷脚尖",
+              "description": "脚背与小腿线条延伸，脚尖指向远端",
+              "positive": {
+                "en": "feet pointed with the toes extended away from the shins",
+                "zh": "脚背与小腿线条延伸，脚尖指向远端"
+              },
+              "negative": {
+                "en": "toes pulled toward the shins",
+                "zh": "脚尖向小腿方向收回"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "poseWeight",
+          "label": "重心分布",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "poseWeight-even",
+              "label": "双腿均匀承重",
+              "description": "重量均匀落在左右腿",
+              "positive": {
+                "en": "body weight evenly distributed between both legs",
+                "zh": "重量均匀落在左右腿"
+              },
+              "negative": {
+                "en": "weight shifted onto one leg",
+                "zh": "重心偏向单腿"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "poseWeight-left",
+              "label": "左腿承重",
+              "description": "骨盆重心移向人物左腿",
+              "positive": {
+                "en": "body weight shifted onto the left leg",
+                "zh": "骨盆重心移向人物左腿"
+              },
+              "negative": {
+                "en": "weight shifted onto the right leg",
+                "zh": "重心偏向右腿"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "poseWeight-right",
+              "label": "右腿承重",
+              "description": "骨盆重心移向人物右腿",
+              "positive": {
+                "en": "body weight shifted onto the right leg",
+                "zh": "骨盆重心移向人物右腿"
+              },
+              "negative": {
+                "en": "weight shifted onto the left leg",
+                "zh": "重心偏向左腿"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "poseWeight-hands",
+              "label": "双手承重",
+              "description": "重量通过双掌传递给支撑面",
+              "positive": {
+                "en": "body weight supported through both palms",
+                "zh": "重量通过双掌传递给支撑面"
+              },
+              "negative": {
+                "en": "unsupported hands",
+                "zh": "双手悬空"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "poseWeight-seat",
+              "label": "臀部承重",
+              "description": "重量主要落在臀部的承托面上",
+              "positive": {
+                "en": "body weight resting on the seat",
+                "zh": "重量主要落在臀部的承托面上"
+              },
+              "negative": {
+                "en": "body weight supported only by the feet",
+                "zh": "仅靠双脚承重"
+              },
+              "exampleImage": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pose-action-group",
+      "title": "动作与互动",
+      "dimensions": [
+        {
+          "id": "poseAction",
+          "label": "主要动作",
+          "options": [
+            {
+              "id": "poseAction-still",
+              "label": "静止定格",
+              "description": "保持姿势，肢体没有明显动作趋势",
+              "positive": {
+                "en": "holding a still pose",
+                "zh": "保持姿势，肢体没有明显动作趋势"
+              },
+              "negative": {
+                "en": "active running stride",
+                "zh": "奔跑跨步"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "poseAction-walk",
+              "label": "迈步行走",
+              "description": "行走过程中一脚向前迈",
+              "positive": {
+                "en": "walking mid-step with one foot moving forward",
+                "zh": "行走过程中一脚向前迈"
+              },
+              "negative": {
+                "en": "both feet planted in place",
+                "zh": "双脚固定站立"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "poseAction-run",
+              "label": "跑动跨步",
+              "description": "跑动中前后双腿交替发力",
+              "positive": {
+                "en": "running mid-stride",
+                "zh": "跑动中前后双腿交替发力"
+              },
+              "negative": {
+                "en": "static standing posture",
+                "zh": "静止站姿"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "poseAction-jump",
+              "label": "起跳",
+              "description": "蹬地后身体向上腾起",
+              "positive": {
+                "en": "jumping upward with the body lifting off the ground",
+                "zh": "蹬地后身体向上腾起"
+              },
+              "negative": {
+                "en": "feet staying planted",
+                "zh": "双脚始终着地"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "poseAction-land",
+              "label": "屈膝落地",
+              "description": "脚接触地面的瞬间弯膝缓冲",
+              "positive": {
+                "en": "landing with knees bending to absorb impact",
+                "zh": "脚接触地面的瞬间弯膝缓冲"
+              },
+              "negative": {
+                "en": "rigid locked knees",
+                "zh": "膝盖僵直锁定"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "poseAction-reach",
+              "label": "伸手够取",
+              "description": "单手朝目标伸出，身体随之延展",
+              "positive": {
+                "en": "reaching toward a target with one hand",
+                "zh": "单手朝目标伸出，身体随之延展"
+              },
+              "negative": {
+                "en": "hands tucked close to the body",
+                "zh": "双手紧收身侧"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "poseAction-turn",
+              "label": "转身途中",
+              "description": "肩与骨盆先后改变朝向",
+              "positive": {
+                "en": "mid-turn with shoulders and hips changing direction",
+                "zh": "肩与骨盆先后改变朝向"
+              },
+              "negative": {
+                "en": "motionless front-facing stance",
+                "zh": "静止正面站立"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "poseAction-stretch",
+              "label": "舒展身体",
+              "description": "躯干或肢体沿一侧延展",
+              "positive": {
+                "en": "stretching with the body extended",
+                "zh": "躯干或肢体沿一侧延展"
+              },
+              "negative": {
+                "en": "tightly curled body",
+                "zh": "身体紧缩蜷起"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "poseContact",
+          "label": "外部接触",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "poseContact-wall",
+              "label": "背靠墙面",
+              "description": "背部与垂直墙面接触",
+              "positive": {
+                "en": "back resting against a wall",
+                "zh": "背部与垂直墙面接触"
+              },
+              "negative": {
+                "en": "back separated from the wall",
+                "zh": "背部离开墙面"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "poseContact-chair",
+              "label": "坐在椅上",
+              "description": "臀部接触椅面",
+              "positive": {
+                "en": "seated on a chair with the pelvis on the seat",
+                "zh": "臀部接触椅面"
+              },
+              "negative": {
+                "en": "pelvis floating above the chair",
+                "zh": "臀部悬在椅面上方"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "poseContact-table",
+              "label": "手撑台面",
+              "description": "手掌落在桌面或平台上",
+              "positive": {
+                "en": "palm braced on a tabletop",
+                "zh": "手掌落在桌面或平台上"
+              },
+              "negative": {
+                "en": "hand floating above the tabletop",
+                "zh": "手掌悬在台面上方"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "poseContact-rail",
+              "label": "扶住栏杆",
+              "description": "一只手与栏杆接触并扶稳",
+              "positive": {
+                "en": "one hand resting on a railing",
+                "zh": "一只手与栏杆接触并扶稳"
+              },
+              "negative": {
+                "en": "hand separated from the railing",
+                "zh": "手与栏杆分离"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "poseContact-hold",
+              "label": "单手持物",
+              "description": "一只手围绕物件形成抓握",
+              "positive": {
+                "en": "holding an object securely in one hand",
+                "zh": "一只手围绕物件形成抓握"
+              },
+              "negative": {
+                "en": "object floating above the palm",
+                "zh": "物件悬在手掌上方"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "poseContact-cradle",
+              "label": "双手捧物",
+              "description": "双掌在物件下方共同托住它",
+              "positive": {
+                "en": "cradling an object with both hands underneath it",
+                "zh": "双掌在物件下方共同托住它"
+              },
+              "negative": {
+                "en": "unsupported floating object",
+                "zh": "没有承托的悬浮物件"
+              },
+              "exampleImage": null
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

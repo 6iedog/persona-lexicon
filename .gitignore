@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.env*
+!.env.example
+.superpowers/**/state/
+.superpowers/**/.last-port
+.superpowers/**/.last-token

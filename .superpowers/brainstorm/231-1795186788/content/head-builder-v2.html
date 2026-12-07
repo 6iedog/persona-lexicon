@@ -1,0 +1,47 @@
+<h2>人物头部设定</h2>
+<p class="subtitle">选择面部与头发特征；每项独立对应提示词，示例图后续由生图模型生成。</p>
+
+<div class="section">
+  <div class="label">头部特征</div>
+  <div class="options" data-multiselect>
+    <div class="option" data-choice="face-shape" onclick="toggleSelect(this)">
+      <div class="letter">1</div><div class="content"><h3>脸形</h3><p>椭圆、圆形、方形、心形等</p></div>
+    </div>
+    <div class="option" data-choice="brows" onclick="toggleSelect(this)">
+      <div class="letter">2</div><div class="content"><h3>眉形</h3><p>平眉、弯眉、上挑眉等</p></div>
+    </div>
+    <div class="option" data-choice="eyes" onclick="toggleSelect(this)">
+      <div class="letter">3</div><div class="content"><h3>眼睛</h3><p>眼型、大小、眼距、瞳色</p></div>
+    </div>
+    <div class="option" data-choice="nose" onclick="toggleSelect(this)">
+      <div class="letter">4</div><div class="content"><h3>鼻形</h3><p>鼻梁、鼻尖与整体比例</p></div>
+    </div>
+    <div class="option" data-choice="mouth" onclick="toggleSelect(this)">
+      <div class="letter">5</div><div class="content"><h3>嘴形</h3><p>唇形、厚薄与嘴角</p></div>
+    </div>
+    <div class="option" data-choice="hair" onclick="toggleSelect(this)">
+      <div class="letter">6</div><div class="content"><h3>发型</h3><p>长度、分线、卷直与造型</p></div>
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="label">画风</div>
+  <div class="options" data-multiselect>
+    <div class="option" data-choice="anime" onclick="toggleSelect(this)"><div class="letter">A</div><div class="content"><h3>日系动漫</h3><p>选项与提示词按此风格适配</p></div></div>
+    <div class="option" data-choice="photo" onclick="toggleSelect(this)"><div class="letter">B</div><div class="content"><h3>写实人像</h3><p>采用写实肖像相关的描述</p></div></div>
+    <div class="option" data-choice="3d" onclick="toggleSelect(this)"><div class="letter">C</div><div class="content"><h3>3D 角色</h3><p>采用造型与材质相关的描述</p></div></div>
+  </div>
+</div>
+
+<div class="mockup">
+  <div class="mockup-header">示例图区域</div>
+  <div class="mockup-body" style="min-height:120px;display:flex;align-items:center;justify-content:center;text-align:center;">
+    <div><strong>示例图由生图模型生成</strong><p class="subtitle">选择画风与特征后，为各选项生成对应风格的参考图</p></div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="label">独立提示词</div>
+  <div class="mockup"><div class="mockup-body">oval face, softly arched eyebrows, almond-shaped eyes, shoulder-length wavy hair</div></div>
+</div>

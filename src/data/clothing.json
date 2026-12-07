@@ -1,0 +1,5000 @@
+{
+  "id": "clothing",
+  "label": "服装",
+  "description": "按衣件选择款式、颜色、面料和图案，再搭配鞋袜与配饰。",
+  "draft": false,
+  "groups": [
+    {
+      "id": "clothing-top-group",
+      "title": "上装",
+      "dimensions": [
+        {
+          "id": "clothingTop",
+          "label": "上装款式",
+          "options": [
+            {
+              "id": "clothingTop-tee",
+              "label": "T 恤",
+              "description": "穿套头 T 恤",
+              "positive": {
+                "en": "wearing a pullover T-shirt",
+                "zh": "穿套头 T 恤"
+              },
+              "negative": {
+                "en": "button placket on the T-shirt",
+                "zh": "T 恤带衬衫式扣排"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingTop-shirt",
+              "label": "衬衫",
+              "description": "穿前襟带扣的衬衫",
+              "positive": {
+                "en": "wearing a button-front shirt",
+                "zh": "穿前襟带扣的衬衫"
+              },
+              "negative": {
+                "en": "shirt front without buttons",
+                "zh": "衬衫前襟没有纽扣"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingTop-polo",
+              "label": "Polo 衫",
+              "description": "穿带短门襟和翻领的 Polo 衫",
+              "positive": {
+                "en": "wearing a polo shirt with a short button placket",
+                "zh": "穿带短门襟和翻领的 Polo 衫"
+              },
+              "negative": {
+                "en": "full-length placket on the polo",
+                "zh": "Polo 衫带全长门襟"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingTop-blouse",
+              "label": "罩衫",
+              "description": "穿剪裁柔和的罩衫",
+              "positive": {
+                "en": "wearing a softly draped blouse",
+                "zh": "穿剪裁柔和的罩衫"
+              },
+              "negative": {
+                "en": "stiff armor-like blouse",
+                "zh": "硬挺如盔甲的罩衫"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingTop-sweater",
+              "label": "套头毛衣",
+              "description": "穿套头针织毛衣",
+              "positive": {
+                "en": "wearing a pullover knit sweater",
+                "zh": "穿套头针织毛衣"
+              },
+              "negative": {
+                "en": "full-length zip on the sweater",
+                "zh": "毛衣前片全长拉链"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingTop-tank",
+              "label": "背心",
+              "description": "穿无袖背心",
+              "positive": {
+                "en": "wearing a sleeveless tank top",
+                "zh": "穿无袖背心"
+              },
+              "negative": {
+                "en": "sleeves attached to the tank top",
+                "zh": "背心带袖子"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingTop-hoodie",
+              "label": "连帽卫衣",
+              "description": "穿带帽子的套头卫衣",
+              "positive": {
+                "en": "wearing a hooded pullover sweatshirt",
+                "zh": "穿带帽子的套头卫衣"
+              },
+              "negative": {
+                "en": "hoodless sweatshirt",
+                "zh": "无帽卫衣"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "clothingNeck",
+          "label": "上装领口",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "clothingNeck-crew",
+              "label": "圆领",
+              "description": "上装有贴近颈根的圆形领口",
+              "positive": {
+                "en": "top with a rounded crew neck",
+                "zh": "上装有贴近颈根的圆形领口"
+              },
+              "negative": {
+                "en": "deep pointed neckline on the top",
+                "zh": "上装带深尖形领口"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingNeck-v",
+              "label": "V 领",
+              "description": "上装的领口向胸前收成 V 形",
+              "positive": {
+                "en": "top with a pointed V-neck",
+                "zh": "上装的领口向胸前收成 V 形"
+              },
+              "negative": {
+                "en": "fully closed high collar on the top",
+                "zh": "上装带完全闭合的高领"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingNeck-square",
+              "label": "方领",
+              "description": "上装有直边和方角的领口",
+              "positive": {
+                "en": "top with a square neckline",
+                "zh": "上装有直边和方角的领口"
+              },
+              "negative": {
+                "en": "rounded neckline on the top",
+                "zh": "上装带圆形领口"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingNeck-collar",
+              "label": "翻领",
+              "description": "上装领片向外翻折",
+              "positive": {
+                "en": "top with a fold-over collar",
+                "zh": "上装领片向外翻折"
+              },
+              "negative": {
+                "en": "collarless top",
+                "zh": "无领上装"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingNeck-high",
+              "label": "高领",
+              "description": "上装领口包住部分颈部",
+              "positive": {
+                "en": "top with a high collar covering the lower neck",
+                "zh": "上装领口包住部分颈部"
+              },
+              "negative": {
+                "en": "deep open neckline on the top",
+                "zh": "上装带深开领"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "clothingSleeve",
+          "label": "上装袖长",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "clothingSleeve-none",
+              "label": "无袖",
+              "description": "上装没有袖子",
+              "positive": {
+                "en": "sleeveless top",
+                "zh": "上装没有袖子"
+              },
+              "negative": {
+                "en": "sleeves attached to the top",
+                "zh": "上装带袖子"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingSleeve-short",
+              "label": "短袖",
+              "description": "上装袖口停在上臂",
+              "positive": {
+                "en": "top with sleeves ending above the elbows",
+                "zh": "上装袖口停在上臂"
+              },
+              "negative": {
+                "en": "wrist-length top sleeves",
+                "zh": "上装袖口及腕"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingSleeve-elbow",
+              "label": "及肘袖",
+              "description": "上装袖口停在肘部附近",
+              "positive": {
+                "en": "top with elbow-length sleeves",
+                "zh": "上装袖口停在肘部附近"
+              },
+              "negative": {
+                "en": "top sleeves ending at the wrist",
+                "zh": "上装袖口落在手腕"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingSleeve-long",
+              "label": "长袖",
+              "description": "上装袖口到达手腕",
+              "positive": {
+                "en": "top with full-length sleeves",
+                "zh": "上装袖口到达手腕"
+              },
+              "negative": {
+                "en": "short sleeves on the top",
+                "zh": "上装带短袖"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "clothingTopFit",
+          "label": "上装版型",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "clothingTopFit-fitted",
+              "label": "修身",
+              "description": "上装贴近身体轮廓",
+              "positive": {
+                "en": "fitted top following the body outline",
+                "zh": "上装贴近身体轮廓"
+              },
+              "negative": {
+                "en": "oversized top",
+                "zh": "宽大的上装"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingTopFit-regular",
+              "label": "常规",
+              "description": "上装与身体之间留有自然余量",
+              "positive": {
+                "en": "regular-fit top with moderate ease",
+                "zh": "上装与身体之间留有自然余量"
+              },
+              "negative": {
+                "en": "skin-tight or oversized top",
+                "zh": "过紧或过大的上装"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingTopFit-oversized",
+              "label": "宽松廓形",
+              "description": "上装明显宽于身体轮廓",
+              "positive": {
+                "en": "oversized top with generous ease",
+                "zh": "上装明显宽于身体轮廓"
+              },
+              "negative": {
+                "en": "skin-tight top",
+                "zh": "紧贴皮肤的上装"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "clothingTopHem",
+          "label": "上装衣长",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "clothingTopHem-cropped",
+              "label": "短款",
+              "description": "上装下摆高于腰线",
+              "positive": {
+                "en": "cropped top ending above the waist",
+                "zh": "上装下摆高于腰线"
+              },
+              "negative": {
+                "en": "top extending below the hips",
+                "zh": "上装下摆低于胯部"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingTopHem-waist",
+              "label": "及腰",
+              "description": "上装下摆落在腰线附近",
+              "positive": {
+                "en": "top with a waist-length hem",
+                "zh": "上装下摆落在腰线附近"
+              },
+              "negative": {
+                "en": "longline top covering the hips",
+                "zh": "盖过胯部的长款上装"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingTopHem-hip",
+              "label": "及胯",
+              "description": "上装下摆延伸到胯部",
+              "positive": {
+                "en": "hip-length top",
+                "zh": "上装下摆延伸到胯部"
+              },
+              "negative": {
+                "en": "cropped top above the waist",
+                "zh": "下摆高于腰线的短款上装"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "clothingTopColor",
+          "label": "上装颜色",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "clothingTopColor-black",
+              "label": "黑色",
+              "description": "黑色上装",
+              "positive": {
+                "en": "black top",
+                "zh": "黑色上装"
+              },
+              "negative": {
+                "en": "pure white top",
+                "zh": "纯白色上装"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingTopColor-ivory",
+              "label": "象牙白",
+              "description": "象牙白上装",
+              "positive": {
+                "en": "ivory top",
+                "zh": "象牙白上装"
+              },
+              "negative": {
+                "en": "jet-black top",
+                "zh": "纯黑色上装"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingTopColor-charcoal",
+              "label": "深灰色",
+              "description": "深灰色上装",
+              "positive": {
+                "en": "charcoal gray top",
+                "zh": "深灰色上装"
+              },
+              "negative": {
+                "en": "light silver-gray top",
+                "zh": "浅银灰色上装"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingTopColor-navy",
+              "label": "海军蓝",
+              "description": "海军蓝上装",
+              "positive": {
+                "en": "navy blue top",
+                "zh": "海军蓝上装"
+              },
+              "negative": {
+                "en": "bright sky-blue top",
+                "zh": "亮天蓝色上装"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingTopColor-olive",
+              "label": "橄榄绿",
+              "description": "橄榄绿上装",
+              "positive": {
+                "en": "olive green top",
+                "zh": "橄榄绿上装"
+              },
+              "negative": {
+                "en": "lime-green top",
+                "zh": "青柠绿色上装"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingTopColor-burgundy",
+              "label": "酒红色",
+              "description": "酒红色上装",
+              "positive": {
+                "en": "burgundy top",
+                "zh": "酒红色上装"
+              },
+              "negative": {
+                "en": "bright scarlet top",
+                "zh": "亮猩红色上装"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingTopColor-camel",
+              "label": "驼色",
+              "description": "驼色上装",
+              "positive": {
+                "en": "camel-brown top",
+                "zh": "驼色上装"
+              },
+              "negative": {
+                "en": "cool dark-gray top",
+                "zh": "冷深灰色上装"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingTopColor-lavender",
+              "label": "淡紫色",
+              "description": "淡紫色上装",
+              "positive": {
+                "en": "pale lavender top",
+                "zh": "淡紫色上装"
+              },
+              "negative": {
+                "en": "deep violet top",
+                "zh": "深紫色上装"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "clothingTopFabric",
+          "label": "上装面料",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "clothingTopFabric-cotton",
+              "label": "棉布",
+              "description": "棉布上装",
+              "positive": {
+                "en": "matte cotton top",
+                "zh": "棉布上装"
+              },
+              "negative": {
+                "en": "glossy vinyl top",
+                "zh": "高光乙烯基上装"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingTopFabric-linen",
+              "label": "亚麻",
+              "description": "亚麻上装",
+              "positive": {
+                "en": "textured linen top",
+                "zh": "亚麻上装"
+              },
+              "negative": {
+                "en": "glossy satin top",
+                "zh": "高光缎面上装"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingTopFabric-denim",
+              "label": "牛仔布",
+              "description": "牛仔布上装",
+              "positive": {
+                "en": "denim top",
+                "zh": "牛仔布上装"
+              },
+              "negative": {
+                "en": "sheer chiffon top",
+                "zh": "薄透雪纺上装"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingTopFabric-wool",
+              "label": "羊毛",
+              "description": "羊毛上装",
+              "positive": {
+                "en": "soft wool top",
+                "zh": "羊毛上装"
+              },
+              "negative": {
+                "en": "slick nylon top",
+                "zh": "光滑尼龙上装"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingTopFabric-satin",
+              "label": "缎面",
+              "description": "缎面上装",
+              "positive": {
+                "en": "lustrous satin top",
+                "zh": "缎面上装"
+              },
+              "negative": {
+                "en": "coarse burlap top",
+                "zh": "粗麻布上装"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingTopFabric-leather",
+              "label": "皮革",
+              "description": "皮革上装",
+              "positive": {
+                "en": "smooth leather top",
+                "zh": "皮革上装"
+              },
+              "negative": {
+                "en": "fuzzy knit top",
+                "zh": "起绒针织上装"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "clothingTopPattern",
+          "label": "上装图案",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "clothingTopPattern-solid",
+              "label": "纯色",
+              "description": "纯色上装",
+              "positive": {
+                "en": "solid-color top",
+                "zh": "纯色上装"
+              },
+              "negative": {
+                "en": "patterned top",
+                "zh": "带图案的上装"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingTopPattern-stripe",
+              "label": "细条纹",
+              "description": "细条纹上装",
+              "positive": {
+                "en": "pinstriped top",
+                "zh": "细条纹上装"
+              },
+              "negative": {
+                "en": "large-check top",
+                "zh": "大格纹上装"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingTopPattern-plaid",
+              "label": "格纹",
+              "description": "格纹上装",
+              "positive": {
+                "en": "plaid top",
+                "zh": "格纹上装"
+              },
+              "negative": {
+                "en": "polka-dot top",
+                "zh": "波点上装"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingTopPattern-dots",
+              "label": "波点",
+              "description": "波点上装",
+              "positive": {
+                "en": "polka-dot top",
+                "zh": "波点上装"
+              },
+              "negative": {
+                "en": "striped top",
+                "zh": "条纹上装"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingTopPattern-floral",
+              "label": "碎花",
+              "description": "碎花上装",
+              "positive": {
+                "en": "small floral-print top",
+                "zh": "碎花上装"
+              },
+              "negative": {
+                "en": "oversized graphic-print top",
+                "zh": "大幅图形印花上装"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingTopPattern-embroidered",
+              "label": "刺绣纹样",
+              "description": "刺绣纹样上装",
+              "positive": {
+                "en": "embroidered top",
+                "zh": "刺绣纹样上装"
+              },
+              "negative": {
+                "en": "flat printed top",
+                "zh": "平面印花上装"
+              },
+              "exampleImage": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clothing-bottom-group",
+      "title": "下装",
+      "dimensions": [
+        {
+          "id": "clothingBottom",
+          "label": "下装款式",
+          "options": [
+            {
+              "id": "clothingBottom-jeans",
+              "label": "牛仔裤",
+              "description": "穿带典型车缝和口袋的牛仔裤",
+              "positive": {
+                "en": "wearing jeans with denim seams and pockets",
+                "zh": "穿带典型车缝和口袋的牛仔裤"
+              },
+              "negative": {
+                "en": "dress skirt in place of jeans",
+                "zh": "用裙装替代牛仔裤"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingBottom-trousers",
+              "label": "西装裤",
+              "description": "穿剪裁挺括的西装裤",
+              "positive": {
+                "en": "wearing tailored suit trousers",
+                "zh": "穿剪裁挺括的西装裤"
+              },
+              "negative": {
+                "en": "elastic jogger cuffs on the trousers",
+                "zh": "西装裤带弹力收口"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingBottom-cargo",
+              "label": "工装裤",
+              "description": "穿带立体贴袋的工装裤",
+              "positive": {
+                "en": "wearing cargo trousers with utility pockets",
+                "zh": "穿带立体贴袋的工装裤"
+              },
+              "negative": {
+                "en": "pocketless cargo trousers",
+                "zh": "无口袋的工装裤"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingBottom-shorts",
+              "label": "短裤",
+              "description": "穿裤脚在膝盖以上的短裤",
+              "positive": {
+                "en": "wearing above-knee shorts",
+                "zh": "穿裤脚在膝盖以上的短裤"
+              },
+              "negative": {
+                "en": "full-length trouser legs",
+                "zh": "全长裤腿"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingBottom-joggers",
+              "label": "束脚裤",
+              "description": "穿裤脚收紧的运动裤",
+              "positive": {
+                "en": "wearing joggers with cinched cuffs",
+                "zh": "穿裤脚收紧的运动裤"
+              },
+              "negative": {
+                "en": "wide open jogger hems",
+                "zh": "束脚裤裤脚宽大敞开"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingBottom-pleated-skirt",
+              "label": "百褶裙",
+              "description": "穿带规则褶裥的裙子",
+              "positive": {
+                "en": "wearing a pleated skirt",
+                "zh": "穿带规则褶裥的裙子"
+              },
+              "negative": {
+                "en": "unpleated flat skirt panels",
+                "zh": "无褶皱的平滑裙身"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingBottom-a-line-skirt",
+              "label": "A 字裙",
+              "description": "穿从腰部向下摆逐渐展开的裙子",
+              "positive": {
+                "en": "wearing an A-line skirt that flares toward the hem",
+                "zh": "穿从腰部向下摆逐渐展开的裙子"
+              },
+              "negative": {
+                "en": "narrow tapered skirt hem",
+                "zh": "向下收窄的裙摆"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingBottom-pencil-skirt",
+              "label": "铅笔裙",
+              "description": "穿贴近腿部且下摆收窄的裙子",
+              "positive": {
+                "en": "wearing a fitted pencil skirt",
+                "zh": "穿贴近腿部且下摆收窄的裙子"
+              },
+              "negative": {
+                "en": "wide flared skirt hem",
+                "zh": "大幅展开的裙摆"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "clothingWaist",
+          "label": "下装腰线",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "clothingWaist-high",
+              "label": "高腰",
+              "description": "下装腰头在自然腰线或略高处",
+              "positive": {
+                "en": "high-waisted bottom garment",
+                "zh": "下装腰头在自然腰线或略高处"
+              },
+              "negative": {
+                "en": "waistband sitting low on the hips",
+                "zh": "腰头落在胯部低处"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingWaist-mid",
+              "label": "中腰",
+              "description": "下装腰头落在自然腰线与髋部之间",
+              "positive": {
+                "en": "mid-rise bottom garment",
+                "zh": "下装腰头落在自然腰线与髋部之间"
+              },
+              "negative": {
+                "en": "extremely high or low waistband",
+                "zh": "极高或极低的腰头"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingWaist-low",
+              "label": "低腰",
+              "description": "下装腰头落在髋部附近",
+              "positive": {
+                "en": "low-rise bottom garment with a hip-level waistband",
+                "zh": "下装腰头落在髋部附近"
+              },
+              "negative": {
+                "en": "waistband above the natural waist",
+                "zh": "腰头高于自然腰线"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "clothingBottomHem",
+          "label": "下装长度",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "clothingBottomHem-above-knee",
+              "label": "膝上",
+              "description": "下装止于膝盖上方",
+              "positive": {
+                "en": "bottom garment ending above the knees",
+                "zh": "下装止于膝盖上方"
+              },
+              "negative": {
+                "en": "ankle-length bottom garment",
+                "zh": "下装长至脚踝"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingBottomHem-knee",
+              "label": "及膝",
+              "description": "下装止于膝盖附近",
+              "positive": {
+                "en": "knee-length bottom garment",
+                "zh": "下装止于膝盖附近"
+              },
+              "negative": {
+                "en": "floor-length bottom garment",
+                "zh": "下装长度拖地"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingBottomHem-mid-calf",
+              "label": "小腿中段",
+              "description": "下装止于小腿中段",
+              "positive": {
+                "en": "mid-calf-length bottom garment",
+                "zh": "下装止于小腿中段"
+              },
+              "negative": {
+                "en": "above-knee hem on the bottom garment",
+                "zh": "下装边缘高于膝盖"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingBottomHem-ankle",
+              "label": "及踝",
+              "description": "下装止于脚踝附近",
+              "positive": {
+                "en": "ankle-length bottom garment",
+                "zh": "下装止于脚踝附近"
+              },
+              "negative": {
+                "en": "hem above the knee on the bottom garment",
+                "zh": "下装边缘高于膝盖"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "clothingBottomColor",
+          "label": "下装颜色",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "clothingBottomColor-black",
+              "label": "黑色",
+              "description": "黑色下装",
+              "positive": {
+                "en": "black bottom garment",
+                "zh": "黑色下装"
+              },
+              "negative": {
+                "en": "pure white bottom garment",
+                "zh": "纯白色下装"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingBottomColor-ivory",
+              "label": "象牙白",
+              "description": "象牙白下装",
+              "positive": {
+                "en": "ivory bottom garment",
+                "zh": "象牙白下装"
+              },
+              "negative": {
+                "en": "jet-black bottom garment",
+                "zh": "纯黑色下装"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingBottomColor-charcoal",
+              "label": "深灰色",
+              "description": "深灰色下装",
+              "positive": {
+                "en": "charcoal gray bottom garment",
+                "zh": "深灰色下装"
+              },
+              "negative": {
+                "en": "light silver-gray bottom garment",
+                "zh": "浅银灰色下装"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingBottomColor-navy",
+              "label": "海军蓝",
+              "description": "海军蓝下装",
+              "positive": {
+                "en": "navy blue bottom garment",
+                "zh": "海军蓝下装"
+              },
+              "negative": {
+                "en": "bright sky-blue bottom garment",
+                "zh": "亮天蓝色下装"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingBottomColor-olive",
+              "label": "橄榄绿",
+              "description": "橄榄绿下装",
+              "positive": {
+                "en": "olive green bottom garment",
+                "zh": "橄榄绿下装"
+              },
+              "negative": {
+                "en": "lime-green bottom garment",
+                "zh": "青柠绿色下装"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingBottomColor-burgundy",
+              "label": "酒红色",
+              "description": "酒红色下装",
+              "positive": {
+                "en": "burgundy bottom garment",
+                "zh": "酒红色下装"
+              },
+              "negative": {
+                "en": "bright scarlet bottom garment",
+                "zh": "亮猩红色下装"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingBottomColor-camel",
+              "label": "驼色",
+              "description": "驼色下装",
+              "positive": {
+                "en": "camel-brown bottom garment",
+                "zh": "驼色下装"
+              },
+              "negative": {
+                "en": "cool dark-gray bottom garment",
+                "zh": "冷深灰色下装"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingBottomColor-lavender",
+              "label": "淡紫色",
+              "description": "淡紫色下装",
+              "positive": {
+                "en": "pale lavender bottom garment",
+                "zh": "淡紫色下装"
+              },
+              "negative": {
+                "en": "deep violet bottom garment",
+                "zh": "深紫色下装"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "clothingBottomFabric",
+          "label": "下装面料",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "clothingBottomFabric-cotton",
+              "label": "棉布",
+              "description": "棉布下装",
+              "positive": {
+                "en": "matte cotton bottom garment",
+                "zh": "棉布下装"
+              },
+              "negative": {
+                "en": "glossy vinyl bottom garment",
+                "zh": "高光乙烯基下装"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingBottomFabric-linen",
+              "label": "亚麻",
+              "description": "亚麻下装",
+              "positive": {
+                "en": "textured linen bottom garment",
+                "zh": "亚麻下装"
+              },
+              "negative": {
+                "en": "glossy satin bottom garment",
+                "zh": "高光缎面下装"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingBottomFabric-denim",
+              "label": "牛仔布",
+              "description": "牛仔布下装",
+              "positive": {
+                "en": "denim bottom garment",
+                "zh": "牛仔布下装"
+              },
+              "negative": {
+                "en": "sheer chiffon bottom garment",
+                "zh": "薄透雪纺下装"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingBottomFabric-wool",
+              "label": "羊毛",
+              "description": "羊毛下装",
+              "positive": {
+                "en": "soft wool bottom garment",
+                "zh": "羊毛下装"
+              },
+              "negative": {
+                "en": "slick nylon bottom garment",
+                "zh": "光滑尼龙下装"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingBottomFabric-satin",
+              "label": "缎面",
+              "description": "缎面下装",
+              "positive": {
+                "en": "lustrous satin bottom garment",
+                "zh": "缎面下装"
+              },
+              "negative": {
+                "en": "coarse burlap bottom garment",
+                "zh": "粗麻布下装"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingBottomFabric-leather",
+              "label": "皮革",
+              "description": "皮革下装",
+              "positive": {
+                "en": "smooth leather bottom garment",
+                "zh": "皮革下装"
+              },
+              "negative": {
+                "en": "fuzzy knit bottom garment",
+                "zh": "起绒针织下装"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "clothingBottomPattern",
+          "label": "下装图案",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "clothingBottomPattern-solid",
+              "label": "纯色",
+              "description": "纯色下装",
+              "positive": {
+                "en": "solid-color bottom garment",
+                "zh": "纯色下装"
+              },
+              "negative": {
+                "en": "patterned bottom garment",
+                "zh": "带图案的下装"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingBottomPattern-stripe",
+              "label": "细条纹",
+              "description": "细条纹下装",
+              "positive": {
+                "en": "pinstriped bottom garment",
+                "zh": "细条纹下装"
+              },
+              "negative": {
+                "en": "large-check bottom garment",
+                "zh": "大格纹下装"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingBottomPattern-plaid",
+              "label": "格纹",
+              "description": "格纹下装",
+              "positive": {
+                "en": "plaid bottom garment",
+                "zh": "格纹下装"
+              },
+              "negative": {
+                "en": "polka-dot bottom garment",
+                "zh": "波点下装"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingBottomPattern-dots",
+              "label": "波点",
+              "description": "波点下装",
+              "positive": {
+                "en": "polka-dot bottom garment",
+                "zh": "波点下装"
+              },
+              "negative": {
+                "en": "striped bottom garment",
+                "zh": "条纹下装"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingBottomPattern-floral",
+              "label": "碎花",
+              "description": "碎花下装",
+              "positive": {
+                "en": "small floral-print bottom garment",
+                "zh": "碎花下装"
+              },
+              "negative": {
+                "en": "oversized graphic-print bottom garment",
+                "zh": "大幅图形印花下装"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingBottomPattern-embroidered",
+              "label": "刺绣纹样",
+              "description": "刺绣纹样下装",
+              "positive": {
+                "en": "embroidered bottom garment",
+                "zh": "刺绣纹样下装"
+              },
+              "negative": {
+                "en": "flat printed bottom garment",
+                "zh": "平面印花下装"
+              },
+              "exampleImage": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clothing-one-piece-group",
+      "title": "连身装",
+      "dimensions": [
+        {
+          "id": "clothingOnePiece",
+          "label": "连身款式",
+          "options": [
+            {
+              "id": "clothingOnePiece-shirt-dress",
+              "label": "衬衫裙",
+              "description": "穿带衬衫式门襟的连衣裙",
+              "positive": {
+                "en": "wearing a shirt dress with a button-front placket",
+                "zh": "穿带衬衫式门襟的连衣裙"
+              },
+              "negative": {
+                "en": "shirt dress without a front placket",
+                "zh": "衬衫裙缺少前门襟"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingOnePiece-wrap-dress",
+              "label": "裹身裙",
+              "description": "穿前片交叠包裹的连衣裙",
+              "positive": {
+                "en": "wearing a wrap dress with overlapping front panels",
+                "zh": "穿前片交叠包裹的连衣裙"
+              },
+              "negative": {
+                "en": "wrap dress with flat non-overlapping front panels",
+                "zh": "裹身裙前片完全没有交叠"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingOnePiece-slip-dress",
+              "label": "吊带裙",
+              "description": "穿以细肩带支撑的连衣裙",
+              "positive": {
+                "en": "wearing a slip dress with thin shoulder straps",
+                "zh": "穿以细肩带支撑的连衣裙"
+              },
+              "negative": {
+                "en": "bulky sleeves on the slip dress",
+                "zh": "吊带裙带宽厚袖子"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingOnePiece-gown",
+              "label": "礼服裙",
+              "description": "穿正式场合的连身长礼服",
+              "positive": {
+                "en": "wearing a formal full-length gown",
+                "zh": "穿正式场合的连身长礼服"
+              },
+              "negative": {
+                "en": "short casual hem on the gown",
+                "zh": "礼服带休闲短裙摆"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingOnePiece-jumpsuit",
+              "label": "连体裤",
+              "description": "穿上身和长裤相连的连体衣",
+              "positive": {
+                "en": "wearing a full-length jumpsuit",
+                "zh": "穿上身和长裤相连的连体衣"
+              },
+              "negative": {
+                "en": "upper and lower sections of the jumpsuit separated at the waist",
+                "zh": "连体裤在腰部断开"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingOnePiece-overalls",
+              "label": "背带裤",
+              "description": "穿有胸兜与肩带的背带裤",
+              "positive": {
+                "en": "wearing bib overalls with shoulder straps",
+                "zh": "穿有胸兜与肩带的背带裤"
+              },
+              "negative": {
+                "en": "overalls without straps",
+                "zh": "背带裤没有肩带"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingOnePiece-romper",
+              "label": "连体短裤",
+              "description": "穿上身与短裤相连的连体衣",
+              "positive": {
+                "en": "wearing a short one-piece romper",
+                "zh": "穿上身与短裤相连的连体衣"
+              },
+              "negative": {
+                "en": "full-length legs on the romper",
+                "zh": "连体短裤带全长裤腿"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "clothingOnePieceFit",
+          "label": "连身装版型",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "clothingOnePieceFit-straight",
+              "label": "直筒",
+              "description": "连身装的身片轮廓大体平直",
+              "positive": {
+                "en": "straight-cut one-piece garment",
+                "zh": "连身装的身片轮廓大体平直"
+              },
+              "negative": {
+                "en": "strongly tapered waist on the one-piece garment",
+                "zh": "连身装腰线明显收窄"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingOnePieceFit-defined-waist",
+              "label": "收腰",
+              "description": "连身装在腰部明显收束",
+              "positive": {
+                "en": "one-piece garment with a defined waist",
+                "zh": "连身装在腰部明显收束"
+              },
+              "negative": {
+                "en": "unshaped waist on the one-piece garment",
+                "zh": "连身装腰部完全不收束"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingOnePieceFit-loose",
+              "label": "宽松",
+              "description": "连身装周围保留明显余量",
+              "positive": {
+                "en": "loose-fitting one-piece garment",
+                "zh": "连身装周围保留明显余量"
+              },
+              "negative": {
+                "en": "skin-tight one-piece garment",
+                "zh": "紧贴身体的连身装"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "clothingOnePieceHem",
+          "label": "连身装长度",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "clothingOnePieceHem-above-knee",
+              "label": "膝上",
+              "description": "连身装下缘停在膝盖上方",
+              "positive": {
+                "en": "one-piece garment ending above the knees",
+                "zh": "连身装下缘停在膝盖上方"
+              },
+              "negative": {
+                "en": "ankle-length one-piece garment",
+                "zh": "长度及踝的连身装"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingOnePieceHem-knee",
+              "label": "及膝",
+              "description": "连身装下缘停在膝盖附近",
+              "positive": {
+                "en": "knee-length one-piece garment",
+                "zh": "连身装下缘停在膝盖附近"
+              },
+              "negative": {
+                "en": "floor-length one-piece garment",
+                "zh": "长度及地的连身装"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingOnePieceHem-mid-calf",
+              "label": "小腿中段",
+              "description": "连身装下缘停在小腿中段",
+              "positive": {
+                "en": "one-piece garment ending at mid-calf",
+                "zh": "连身装下缘停在小腿中段"
+              },
+              "negative": {
+                "en": "above-knee one-piece garment",
+                "zh": "长度在膝上的连身装"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingOnePieceHem-ankle",
+              "label": "及踝",
+              "description": "连身装下缘延伸到脚踝附近",
+              "positive": {
+                "en": "ankle-length one-piece garment",
+                "zh": "连身装下缘延伸到脚踝附近"
+              },
+              "negative": {
+                "en": "above-knee one-piece garment",
+                "zh": "长度在膝上的连身装"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "clothingOnePieceColor",
+          "label": "连身装颜色",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "clothingOnePieceColor-black",
+              "label": "黑色",
+              "description": "黑色连身装",
+              "positive": {
+                "en": "black one-piece garment",
+                "zh": "黑色连身装"
+              },
+              "negative": {
+                "en": "pure white one-piece garment",
+                "zh": "纯白色连身装"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingOnePieceColor-ivory",
+              "label": "象牙白",
+              "description": "象牙白连身装",
+              "positive": {
+                "en": "ivory one-piece garment",
+                "zh": "象牙白连身装"
+              },
+              "negative": {
+                "en": "jet-black one-piece garment",
+                "zh": "纯黑色连身装"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingOnePieceColor-charcoal",
+              "label": "深灰色",
+              "description": "深灰色连身装",
+              "positive": {
+                "en": "charcoal gray one-piece garment",
+                "zh": "深灰色连身装"
+              },
+              "negative": {
+                "en": "light silver-gray one-piece garment",
+                "zh": "浅银灰色连身装"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingOnePieceColor-navy",
+              "label": "海军蓝",
+              "description": "海军蓝连身装",
+              "positive": {
+                "en": "navy blue one-piece garment",
+                "zh": "海军蓝连身装"
+              },
+              "negative": {
+                "en": "bright sky-blue one-piece garment",
+                "zh": "亮天蓝色连身装"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingOnePieceColor-olive",
+              "label": "橄榄绿",
+              "description": "橄榄绿连身装",
+              "positive": {
+                "en": "olive green one-piece garment",
+                "zh": "橄榄绿连身装"
+              },
+              "negative": {
+                "en": "lime-green one-piece garment",
+                "zh": "青柠绿色连身装"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingOnePieceColor-burgundy",
+              "label": "酒红色",
+              "description": "酒红色连身装",
+              "positive": {
+                "en": "burgundy one-piece garment",
+                "zh": "酒红色连身装"
+              },
+              "negative": {
+                "en": "bright scarlet one-piece garment",
+                "zh": "亮猩红色连身装"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingOnePieceColor-camel",
+              "label": "驼色",
+              "description": "驼色连身装",
+              "positive": {
+                "en": "camel-brown one-piece garment",
+                "zh": "驼色连身装"
+              },
+              "negative": {
+                "en": "cool dark-gray one-piece garment",
+                "zh": "冷深灰色连身装"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingOnePieceColor-lavender",
+              "label": "淡紫色",
+              "description": "淡紫色连身装",
+              "positive": {
+                "en": "pale lavender one-piece garment",
+                "zh": "淡紫色连身装"
+              },
+              "negative": {
+                "en": "deep violet one-piece garment",
+                "zh": "深紫色连身装"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "clothingOnePieceFabric",
+          "label": "连身装面料",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "clothingOnePieceFabric-cotton",
+              "label": "棉布",
+              "description": "棉布连身装",
+              "positive": {
+                "en": "matte cotton one-piece garment",
+                "zh": "棉布连身装"
+              },
+              "negative": {
+                "en": "glossy vinyl one-piece garment",
+                "zh": "高光乙烯基连身装"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingOnePieceFabric-linen",
+              "label": "亚麻",
+              "description": "亚麻连身装",
+              "positive": {
+                "en": "textured linen one-piece garment",
+                "zh": "亚麻连身装"
+              },
+              "negative": {
+                "en": "glossy satin one-piece garment",
+                "zh": "高光缎面连身装"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingOnePieceFabric-denim",
+              "label": "牛仔布",
+              "description": "牛仔布连身装",
+              "positive": {
+                "en": "denim one-piece garment",
+                "zh": "牛仔布连身装"
+              },
+              "negative": {
+                "en": "sheer chiffon one-piece garment",
+                "zh": "薄透雪纺连身装"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingOnePieceFabric-wool",
+              "label": "羊毛",
+              "description": "羊毛连身装",
+              "positive": {
+                "en": "soft wool one-piece garment",
+                "zh": "羊毛连身装"
+              },
+              "negative": {
+                "en": "slick nylon one-piece garment",
+                "zh": "光滑尼龙连身装"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingOnePieceFabric-satin",
+              "label": "缎面",
+              "description": "缎面连身装",
+              "positive": {
+                "en": "lustrous satin one-piece garment",
+                "zh": "缎面连身装"
+              },
+              "negative": {
+                "en": "coarse burlap one-piece garment",
+                "zh": "粗麻布连身装"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingOnePieceFabric-leather",
+              "label": "皮革",
+              "description": "皮革连身装",
+              "positive": {
+                "en": "smooth leather one-piece garment",
+                "zh": "皮革连身装"
+              },
+              "negative": {
+                "en": "fuzzy knit one-piece garment",
+                "zh": "起绒针织连身装"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "clothingOnePiecePattern",
+          "label": "连身装图案",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "clothingOnePiecePattern-solid",
+              "label": "纯色",
+              "description": "纯色连身装",
+              "positive": {
+                "en": "solid-color one-piece garment",
+                "zh": "纯色连身装"
+              },
+              "negative": {
+                "en": "patterned one-piece garment",
+                "zh": "带图案的连身装"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingOnePiecePattern-stripe",
+              "label": "细条纹",
+              "description": "细条纹连身装",
+              "positive": {
+                "en": "pinstriped one-piece garment",
+                "zh": "细条纹连身装"
+              },
+              "negative": {
+                "en": "large-check one-piece garment",
+                "zh": "大格纹连身装"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingOnePiecePattern-plaid",
+              "label": "格纹",
+              "description": "格纹连身装",
+              "positive": {
+                "en": "plaid one-piece garment",
+                "zh": "格纹连身装"
+              },
+              "negative": {
+                "en": "polka-dot one-piece garment",
+                "zh": "波点连身装"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingOnePiecePattern-dots",
+              "label": "波点",
+              "description": "波点连身装",
+              "positive": {
+                "en": "polka-dot one-piece garment",
+                "zh": "波点连身装"
+              },
+              "negative": {
+                "en": "striped one-piece garment",
+                "zh": "条纹连身装"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingOnePiecePattern-floral",
+              "label": "碎花",
+              "description": "碎花连身装",
+              "positive": {
+                "en": "small floral-print one-piece garment",
+                "zh": "碎花连身装"
+              },
+              "negative": {
+                "en": "oversized graphic-print one-piece garment",
+                "zh": "大幅图形印花连身装"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingOnePiecePattern-embroidered",
+              "label": "刺绣纹样",
+              "description": "刺绣纹样连身装",
+              "positive": {
+                "en": "embroidered one-piece garment",
+                "zh": "刺绣纹样连身装"
+              },
+              "negative": {
+                "en": "flat printed one-piece garment",
+                "zh": "平面印花连身装"
+              },
+              "exampleImage": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clothing-outer-group",
+      "title": "外搭",
+      "dimensions": [
+        {
+          "id": "clothingOuter",
+          "label": "外搭款式",
+          "options": [
+            {
+              "id": "clothingOuter-blazer",
+              "label": "西装外套",
+              "description": "外搭有翻驳领的西装外套",
+              "positive": {
+                "en": "wearing a tailored blazer with lapels",
+                "zh": "外搭有翻驳领的西装外套"
+              },
+              "negative": {
+                "en": "blazer without lapels",
+                "zh": "西装外套没有翻驳领"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingOuter-cardigan",
+              "label": "针织开衫",
+              "description": "外搭前襟可打开的针织开衫",
+              "positive": {
+                "en": "wearing a front-opening knit cardigan",
+                "zh": "外搭前襟可打开的针织开衫"
+              },
+              "negative": {
+                "en": "cardigan with a sealed pullover-style front",
+                "zh": "开衫前片不可打开"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingOuter-bomber",
+              "label": "飞行夹克",
+              "description": "外搭有收束袖口和下摆的飞行夹克",
+              "positive": {
+                "en": "wearing a bomber jacket with ribbed cuffs and hem",
+                "zh": "外搭有收束袖口和下摆的飞行夹克"
+              },
+              "negative": {
+                "en": "bomber jacket without ribbed cuffs",
+                "zh": "飞行夹克没有罗纹袖口"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingOuter-trench",
+              "label": "风衣",
+              "description": "外搭带翻领和腰带的风衣",
+              "positive": {
+                "en": "wearing a belted trench coat with lapels",
+                "zh": "外搭带翻领和腰带的风衣"
+              },
+              "negative": {
+                "en": "trench coat missing its lapels",
+                "zh": "风衣缺少翻领"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingOuter-overcoat",
+              "label": "长大衣",
+              "description": "外搭下摆延伸至膝部附近的长大衣",
+              "positive": {
+                "en": "wearing a long overcoat reaching toward the knees",
+                "zh": "外搭下摆延伸至膝部附近的长大衣"
+              },
+              "negative": {
+                "en": "waist-length hem on the overcoat",
+                "zh": "大衣下摆仅到腰部"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingOuter-puffer",
+              "label": "羽绒外套",
+              "description": "外搭有分格填充的羽绒服",
+              "positive": {
+                "en": "wearing a quilted puffer jacket",
+                "zh": "外搭有分格填充的羽绒服"
+              },
+              "negative": {
+                "en": "completely flat unpadded puffer jacket",
+                "zh": "完全无填充的羽绒服"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingOuter-vest",
+              "label": "马甲",
+              "description": "外搭无袖马甲",
+              "positive": {
+                "en": "wearing a sleeveless vest over an inner layer",
+                "zh": "外搭无袖马甲"
+              },
+              "negative": {
+                "en": "sleeves attached to the vest",
+                "zh": "马甲带袖子"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "clothingClosure",
+          "label": "外搭穿法",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "clothingClosure-open",
+              "label": "敞开",
+              "description": "外搭前襟打开，露出内层衣物",
+              "positive": {
+                "en": "outerwear worn open with the inner layer visible",
+                "zh": "外搭前襟打开，露出内层衣物"
+              },
+              "negative": {
+                "en": "fully fastened outerwear front",
+                "zh": "外搭前襟完全闭合"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingClosure-closed",
+              "label": "扣合",
+              "description": "外搭前襟以纽扣或拉链闭合",
+              "positive": {
+                "en": "outerwear fastened at the front",
+                "zh": "外搭前襟以纽扣或拉链闭合"
+              },
+              "negative": {
+                "en": "wide-open outerwear front",
+                "zh": "外搭前襟大幅敞开"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingClosure-belted",
+              "label": "系腰带",
+              "description": "外搭腰带在腰部束住衣身",
+              "positive": {
+                "en": "outerwear cinched with a waist belt",
+                "zh": "外搭腰带在腰部束住衣身"
+              },
+              "negative": {
+                "en": "untied loose outerwear belt",
+                "zh": "外搭腰带松垮未系"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "clothingOuterColor",
+          "label": "外搭颜色",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "clothingOuterColor-black",
+              "label": "黑色",
+              "description": "黑色外搭",
+              "positive": {
+                "en": "black outer layer",
+                "zh": "黑色外搭"
+              },
+              "negative": {
+                "en": "pure white outer layer",
+                "zh": "纯白色外搭"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingOuterColor-ivory",
+              "label": "象牙白",
+              "description": "象牙白外搭",
+              "positive": {
+                "en": "ivory outer layer",
+                "zh": "象牙白外搭"
+              },
+              "negative": {
+                "en": "jet-black outer layer",
+                "zh": "纯黑色外搭"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingOuterColor-charcoal",
+              "label": "深灰色",
+              "description": "深灰色外搭",
+              "positive": {
+                "en": "charcoal gray outer layer",
+                "zh": "深灰色外搭"
+              },
+              "negative": {
+                "en": "light silver-gray outer layer",
+                "zh": "浅银灰色外搭"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingOuterColor-navy",
+              "label": "海军蓝",
+              "description": "海军蓝外搭",
+              "positive": {
+                "en": "navy blue outer layer",
+                "zh": "海军蓝外搭"
+              },
+              "negative": {
+                "en": "bright sky-blue outer layer",
+                "zh": "亮天蓝色外搭"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingOuterColor-olive",
+              "label": "橄榄绿",
+              "description": "橄榄绿外搭",
+              "positive": {
+                "en": "olive green outer layer",
+                "zh": "橄榄绿外搭"
+              },
+              "negative": {
+                "en": "lime-green outer layer",
+                "zh": "青柠绿色外搭"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingOuterColor-burgundy",
+              "label": "酒红色",
+              "description": "酒红色外搭",
+              "positive": {
+                "en": "burgundy outer layer",
+                "zh": "酒红色外搭"
+              },
+              "negative": {
+                "en": "bright scarlet outer layer",
+                "zh": "亮猩红色外搭"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingOuterColor-camel",
+              "label": "驼色",
+              "description": "驼色外搭",
+              "positive": {
+                "en": "camel-brown outer layer",
+                "zh": "驼色外搭"
+              },
+              "negative": {
+                "en": "cool dark-gray outer layer",
+                "zh": "冷深灰色外搭"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingOuterColor-lavender",
+              "label": "淡紫色",
+              "description": "淡紫色外搭",
+              "positive": {
+                "en": "pale lavender outer layer",
+                "zh": "淡紫色外搭"
+              },
+              "negative": {
+                "en": "deep violet outer layer",
+                "zh": "深紫色外搭"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "clothingOuterFabric",
+          "label": "外搭面料",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "clothingOuterFabric-cotton",
+              "label": "棉布",
+              "description": "棉布外搭",
+              "positive": {
+                "en": "matte cotton outer layer",
+                "zh": "棉布外搭"
+              },
+              "negative": {
+                "en": "glossy vinyl outer layer",
+                "zh": "高光乙烯基外搭"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingOuterFabric-linen",
+              "label": "亚麻",
+              "description": "亚麻外搭",
+              "positive": {
+                "en": "textured linen outer layer",
+                "zh": "亚麻外搭"
+              },
+              "negative": {
+                "en": "glossy satin outer layer",
+                "zh": "高光缎面外搭"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingOuterFabric-denim",
+              "label": "牛仔布",
+              "description": "牛仔布外搭",
+              "positive": {
+                "en": "denim outer layer",
+                "zh": "牛仔布外搭"
+              },
+              "negative": {
+                "en": "sheer chiffon outer layer",
+                "zh": "薄透雪纺外搭"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingOuterFabric-wool",
+              "label": "羊毛",
+              "description": "羊毛外搭",
+              "positive": {
+                "en": "soft wool outer layer",
+                "zh": "羊毛外搭"
+              },
+              "negative": {
+                "en": "slick nylon outer layer",
+                "zh": "光滑尼龙外搭"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingOuterFabric-satin",
+              "label": "缎面",
+              "description": "缎面外搭",
+              "positive": {
+                "en": "lustrous satin outer layer",
+                "zh": "缎面外搭"
+              },
+              "negative": {
+                "en": "coarse burlap outer layer",
+                "zh": "粗麻布外搭"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingOuterFabric-leather",
+              "label": "皮革",
+              "description": "皮革外搭",
+              "positive": {
+                "en": "smooth leather outer layer",
+                "zh": "皮革外搭"
+              },
+              "negative": {
+                "en": "fuzzy knit outer layer",
+                "zh": "起绒针织外搭"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "clothingOuterPattern",
+          "label": "外搭图案",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "clothingOuterPattern-solid",
+              "label": "纯色",
+              "description": "纯色外搭",
+              "positive": {
+                "en": "solid-color outer layer",
+                "zh": "纯色外搭"
+              },
+              "negative": {
+                "en": "patterned outer layer",
+                "zh": "带图案的外搭"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingOuterPattern-stripe",
+              "label": "细条纹",
+              "description": "细条纹外搭",
+              "positive": {
+                "en": "pinstriped outer layer",
+                "zh": "细条纹外搭"
+              },
+              "negative": {
+                "en": "large-check outer layer",
+                "zh": "大格纹外搭"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingOuterPattern-plaid",
+              "label": "格纹",
+              "description": "格纹外搭",
+              "positive": {
+                "en": "plaid outer layer",
+                "zh": "格纹外搭"
+              },
+              "negative": {
+                "en": "polka-dot outer layer",
+                "zh": "波点外搭"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingOuterPattern-dots",
+              "label": "波点",
+              "description": "波点外搭",
+              "positive": {
+                "en": "polka-dot outer layer",
+                "zh": "波点外搭"
+              },
+              "negative": {
+                "en": "striped outer layer",
+                "zh": "条纹外搭"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingOuterPattern-floral",
+              "label": "碎花",
+              "description": "碎花外搭",
+              "positive": {
+                "en": "small floral-print outer layer",
+                "zh": "碎花外搭"
+              },
+              "negative": {
+                "en": "oversized graphic-print outer layer",
+                "zh": "大幅图形印花外搭"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingOuterPattern-embroidered",
+              "label": "刺绣纹样",
+              "description": "刺绣纹样外搭",
+              "positive": {
+                "en": "embroidered outer layer",
+                "zh": "刺绣纹样外搭"
+              },
+              "negative": {
+                "en": "flat printed outer layer",
+                "zh": "平面印花外搭"
+              },
+              "exampleImage": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clothing-footwear-group",
+      "title": "鞋袜",
+      "dimensions": [
+        {
+          "id": "clothingShoes",
+          "label": "鞋款",
+          "options": [
+            {
+              "id": "clothingShoes-sneakers",
+              "label": "运动鞋",
+              "description": "穿低帮系带运动鞋",
+              "positive": {
+                "en": "wearing low-top lace-up sneakers",
+                "zh": "穿低帮系带运动鞋"
+              },
+              "negative": {
+                "en": "sneakers with tall boot shafts",
+                "zh": "运动鞋带高靴筒"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingShoes-loafers",
+              "label": "乐福鞋",
+              "description": "穿没有鞋带的套脚乐福鞋",
+              "positive": {
+                "en": "wearing slip-on loafers",
+                "zh": "穿没有鞋带的套脚乐福鞋"
+              },
+              "negative": {
+                "en": "lace-up closure on the loafers",
+                "zh": "乐福鞋带系带鞋面"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingShoes-ankle-boots",
+              "label": "短靴",
+              "description": "穿靴筒到脚踝附近的短靴",
+              "positive": {
+                "en": "wearing ankle boots",
+                "zh": "穿靴筒到脚踝附近的短靴"
+              },
+              "negative": {
+                "en": "knee-high shafts on the ankle boots",
+                "zh": "短靴的靴筒高至膝部"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingShoes-tall-boots",
+              "label": "长靴",
+              "description": "穿靴筒延伸至小腿上部的长靴",
+              "positive": {
+                "en": "wearing tall boots reaching the upper calves",
+                "zh": "穿靴筒延伸至小腿上部的长靴"
+              },
+              "negative": {
+                "en": "ankle-height shafts on the tall boots",
+                "zh": "长靴的靴筒仅达脚踝"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingShoes-sandals",
+              "label": "凉鞋",
+              "description": "穿以绑带固定的露趾凉鞋",
+              "positive": {
+                "en": "wearing open-toe strappy sandals",
+                "zh": "穿以绑带固定的露趾凉鞋"
+              },
+              "negative": {
+                "en": "fully closed toe box on the sandals",
+                "zh": "凉鞋前掌完全包住脚趾"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingShoes-pumps",
+              "label": "高跟浅口鞋",
+              "description": "穿浅口后跟抬高的鞋",
+              "positive": {
+                "en": "wearing low-cut high-heeled pumps",
+                "zh": "穿浅口后跟抬高的鞋"
+              },
+              "negative": {
+                "en": "flat soles on the pumps",
+                "zh": "浅口鞋鞋底完全平坦"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingShoes-oxfords",
+              "label": "牛津鞋",
+              "description": "穿鞋带襟片闭合的正装系带鞋",
+              "positive": {
+                "en": "wearing closed-lacing Oxford shoes",
+                "zh": "穿鞋带襟片闭合的正装系带鞋"
+              },
+              "negative": {
+                "en": "laceless slip-on Oxford shoes",
+                "zh": "没有鞋带的套脚牛津鞋"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "clothingShoeColor",
+          "label": "鞋面颜色",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "clothingShoeColor-black",
+              "label": "黑色",
+              "description": "鞋面呈黑色",
+              "positive": {
+                "en": "black shoe uppers",
+                "zh": "鞋面呈黑色"
+              },
+              "negative": {
+                "en": "white shoe uppers",
+                "zh": "白色鞋面"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingShoeColor-white",
+              "label": "白色",
+              "description": "鞋面呈白色",
+              "positive": {
+                "en": "white shoe uppers",
+                "zh": "鞋面呈白色"
+              },
+              "negative": {
+                "en": "black shoe uppers",
+                "zh": "黑色鞋面"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingShoeColor-brown",
+              "label": "棕色",
+              "description": "鞋面呈棕色",
+              "positive": {
+                "en": "brown shoe uppers",
+                "zh": "鞋面呈棕色"
+              },
+              "negative": {
+                "en": "bright cobalt-blue shoe uppers",
+                "zh": "亮钴蓝色鞋面"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "clothingSocks",
+          "label": "袜长",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "clothingSocks-invisible",
+              "label": "隐形袜",
+              "description": "袜口藏在鞋口内",
+              "positive": {
+                "en": "wearing no-show socks below the shoe line",
+                "zh": "袜口藏在鞋口内"
+              },
+              "negative": {
+                "en": "visible sock cuffs above the shoes",
+                "zh": "鞋口上方露出袜边"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingSocks-ankle",
+              "label": "及踝袜",
+              "description": "袜口停在脚踝附近",
+              "positive": {
+                "en": "wearing ankle-length socks",
+                "zh": "袜口停在脚踝附近"
+              },
+              "negative": {
+                "en": "over-the-knee socks",
+                "zh": "过膝袜"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingSocks-crew",
+              "label": "中筒袜",
+              "description": "袜口延伸到小腿下部",
+              "positive": {
+                "en": "wearing crew socks reaching the lower calves",
+                "zh": "袜口延伸到小腿下部"
+              },
+              "negative": {
+                "en": "no-show socks",
+                "zh": "隐形袜"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingSocks-knee",
+              "label": "及膝袜",
+              "description": "袜口停在膝盖下方",
+              "positive": {
+                "en": "wearing knee-high socks ending just below the knees",
+                "zh": "袜口停在膝盖下方"
+              },
+              "negative": {
+                "en": "ankle-length socks",
+                "zh": "及踝袜"
+              },
+              "exampleImage": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clothing-accessory-group",
+      "title": "配饰",
+      "dimensions": [
+        {
+          "id": "clothingHat",
+          "label": "帽子",
+          "options": [
+            {
+              "id": "clothingHat-cap",
+              "label": "棒球帽",
+              "description": "戴带前帽檐的棒球帽",
+              "positive": {
+                "en": "wearing a baseball cap with a front bill",
+                "zh": "戴带前帽檐的棒球帽"
+              },
+              "negative": {
+                "en": "baseball cap without a bill",
+                "zh": "棒球帽没有前帽檐"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingHat-beanie",
+              "label": "针织帽",
+              "description": "戴贴合头部的针织无檐帽",
+              "positive": {
+                "en": "wearing a close-fitting knit beanie",
+                "zh": "戴贴合头部的针织无檐帽"
+              },
+              "negative": {
+                "en": "rigid brim on the beanie",
+                "zh": "针织帽带硬质帽檐"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingHat-beret",
+              "label": "贝雷帽",
+              "description": "戴扁圆无檐的贝雷帽",
+              "positive": {
+                "en": "wearing a flat round beret",
+                "zh": "戴扁圆无檐的贝雷帽"
+              },
+              "negative": {
+                "en": "forward brim on the beret",
+                "zh": "贝雷帽带前檐"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingHat-bucket",
+              "label": "渔夫帽",
+              "description": "戴帽檐向下垂的渔夫帽",
+              "positive": {
+                "en": "wearing a bucket hat with a sloping brim",
+                "zh": "戴帽檐向下垂的渔夫帽"
+              },
+              "negative": {
+                "en": "brimless bucket hat",
+                "zh": "渔夫帽没有帽檐"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingHat-wide-brim",
+              "label": "宽檐帽",
+              "description": "戴帽檐向四周延伸的宽檐帽",
+              "positive": {
+                "en": "wearing a broad-brimmed hat",
+                "zh": "戴帽檐向四周延伸的宽檐帽"
+              },
+              "negative": {
+                "en": "very narrow brim",
+                "zh": "帽檐非常窄"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "clothingEyewear",
+          "label": "眼镜",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "clothingEyewear-round",
+              "label": "圆框眼镜",
+              "description": "戴细边圆框透明眼镜",
+              "positive": {
+                "en": "wearing thin round-frame eyeglasses",
+                "zh": "戴细边圆框透明眼镜"
+              },
+              "negative": {
+                "en": "sharp rectangular eyeglass frames",
+                "zh": "带尖角的矩形眼镜框"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingEyewear-square",
+              "label": "方框眼镜",
+              "description": "戴方形镜框的透明眼镜",
+              "positive": {
+                "en": "wearing square-frame eyeglasses",
+                "zh": "戴方形镜框的透明眼镜"
+              },
+              "negative": {
+                "en": "fully round eyeglass frames",
+                "zh": "全圆形眼镜框"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingEyewear-sunglasses",
+              "label": "太阳镜",
+              "description": "戴具有深色镜片的太阳镜",
+              "positive": {
+                "en": "wearing sunglasses with dark tinted lenses",
+                "zh": "戴具有深色镜片的太阳镜"
+              },
+              "negative": {
+                "en": "fully transparent sunglass lenses",
+                "zh": "完全透明的太阳镜镜片"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "clothingNeckwear",
+          "label": "颈部配饰",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "clothingNeckwear-scarf",
+              "label": "围巾",
+              "description": "颈部围有松软长围巾",
+              "positive": {
+                "en": "wearing a soft scarf wrapped around the neck",
+                "zh": "颈部围有松软长围巾"
+              },
+              "negative": {
+                "en": "scarf floating away from the neck",
+                "zh": "围巾悬空脱离颈部"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingNeckwear-silk-scarf",
+              "label": "丝巾",
+              "description": "颈部系轻薄的丝质方巾",
+              "positive": {
+                "en": "wearing a small silk scarf tied at the neck",
+                "zh": "颈部系轻薄的丝质方巾"
+              },
+              "negative": {
+                "en": "bulky wool neck scarf",
+                "zh": "厚重羊毛围巾"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingNeckwear-tie",
+              "label": "领带",
+              "description": "衬领下系垂直领带",
+              "positive": {
+                "en": "wearing a long necktie tied beneath the collar",
+                "zh": "衬领下系垂直领带"
+              },
+              "negative": {
+                "en": "bow-shaped necktie",
+                "zh": "蝴蝶结形领带"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingNeckwear-bow-tie",
+              "label": "领结",
+              "description": "领口前系小型蝴蝶结",
+              "positive": {
+                "en": "wearing a small bow tie at the collar",
+                "zh": "领口前系小型蝴蝶结"
+              },
+              "negative": {
+                "en": "long dangling necktie",
+                "zh": "垂下的长领带"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "clothingEarrings",
+          "label": "耳饰",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "clothingEarrings-studs",
+              "label": "耳钉",
+              "description": "耳垂戴小颗粒耳钉",
+              "positive": {
+                "en": "wearing small stud earrings",
+                "zh": "耳垂戴小颗粒耳钉"
+              },
+              "negative": {
+                "en": "long dangling earrings",
+                "zh": "长垂坠耳饰"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingEarrings-hoops",
+              "label": "圈形耳环",
+              "description": "耳部戴环形耳环",
+              "positive": {
+                "en": "wearing hoop earrings",
+                "zh": "耳部戴环形耳环"
+              },
+              "negative": {
+                "en": "tiny flat stud earrings",
+                "zh": "贴耳的小耳钉"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingEarrings-drops",
+              "label": "垂坠耳环",
+              "description": "耳垂下垂有细长耳饰",
+              "positive": {
+                "en": "wearing long drop earrings",
+                "zh": "耳垂下垂有细长耳饰"
+              },
+              "negative": {
+                "en": "tiny flat stud earrings",
+                "zh": "贴耳的小耳钉"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "clothingNecklace",
+          "label": "项链",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "clothingNecklace-pendant",
+              "label": "吊坠项链",
+              "description": "链条中间垂有小吊坠",
+              "positive": {
+                "en": "wearing a fine chain with a centered pendant",
+                "zh": "链条中间垂有小吊坠"
+              },
+              "negative": {
+                "en": "chain without a pendant",
+                "zh": "没有吊坠的链条"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingNecklace-pearls",
+              "label": "珍珠项链",
+              "description": "颈部戴串珠珍珠项链",
+              "positive": {
+                "en": "wearing a strung pearl necklace",
+                "zh": "颈部戴串珠珍珠项链"
+              },
+              "negative": {
+                "en": "metal chain with no pearls",
+                "zh": "没有珍珠的金属链"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingNecklace-choker",
+              "label": "颈圈",
+              "description": "戴贴颈的短项链",
+              "positive": {
+                "en": "wearing a close-fitting choker",
+                "zh": "戴贴颈的短项链"
+              },
+              "negative": {
+                "en": "long hanging necklace",
+                "zh": "垂坠的长项链"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "clothingWristwear",
+          "label": "腕部配饰",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "clothingWristwear-bracelet",
+              "label": "手链",
+              "description": "手腕戴细链手链",
+              "positive": {
+                "en": "wearing a delicate chain bracelet on the wrist",
+                "zh": "手腕戴细链手链"
+              },
+              "negative": {
+                "en": "rigid solid cuff bracelet",
+                "zh": "硬质整片宽手环"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingWristwear-bangle",
+              "label": "手镯",
+              "description": "手腕戴硬质环形手镯",
+              "positive": {
+                "en": "wearing a rigid bangle around the wrist",
+                "zh": "手腕戴硬质环形手镯"
+              },
+              "negative": {
+                "en": "soft chain bracelet",
+                "zh": "柔软的链式手链"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingWristwear-watch",
+              "label": "手表",
+              "description": "手腕戴带有表盘的手表",
+              "positive": {
+                "en": "wearing a watch with a visible watch face",
+                "zh": "手腕戴带有表盘的手表"
+              },
+              "negative": {
+                "en": "watch strap without a watch face",
+                "zh": "缺少表盘的表带"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "clothingBag",
+          "label": "包款",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "clothingBag-tote",
+              "label": "托特包",
+              "description": "携带有双提手的开放式托特包",
+              "positive": {
+                "en": "carrying a tote bag with two short handles",
+                "zh": "携带有双提手的开放式托特包"
+              },
+              "negative": {
+                "en": "tote bag lacking handles",
+                "zh": "托特包没有提手"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingBag-crossbody",
+              "label": "斜挎包",
+              "description": "肩带斜跨躯干连接小包",
+              "positive": {
+                "en": "wearing a crossbody bag with a diagonal strap",
+                "zh": "肩带斜跨躯干连接小包"
+              },
+              "negative": {
+                "en": "missing crossbody strap",
+                "zh": "斜挎包缺少斜跨肩带"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingBag-backpack",
+              "label": "双肩包",
+              "description": "背部背有双肩带的背包",
+              "positive": {
+                "en": "wearing a backpack with two shoulder straps",
+                "zh": "背部背有双肩带的背包"
+              },
+              "negative": {
+                "en": "backpack with only one broken strap",
+                "zh": "双肩包只有一根断裂的肩带"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingBag-clutch",
+              "label": "手拿包",
+              "description": "手中拿着没有长肩带的小包",
+              "positive": {
+                "en": "holding a small strapless clutch",
+                "zh": "手中拿着没有长肩带的小包"
+              },
+              "negative": {
+                "en": "long shoulder strap on the clutch",
+                "zh": "手拿包带长肩带"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "clothingBelt",
+          "label": "腰带宽度",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "clothingBelt-slim",
+              "label": "细腰带",
+              "description": "腰间束窄幅腰带",
+              "positive": {
+                "en": "wearing a narrow belt at the waist",
+                "zh": "腰间束窄幅腰带"
+              },
+              "negative": {
+                "en": "wide waist belt",
+                "zh": "宽幅腰带"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingBelt-wide",
+              "label": "宽腰带",
+              "description": "腰间束宽幅腰带",
+              "positive": {
+                "en": "wearing a broad belt around the waist",
+                "zh": "腰间束宽幅腰带"
+              },
+              "negative": {
+                "en": "thread-thin waist belt",
+                "zh": "极细的腰带"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "clothingBeltMaterial",
+          "label": "腰带材质",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "clothingBeltMaterial-woven",
+              "label": "编织",
+              "description": "腰带带有清晰编织纹理",
+              "positive": {
+                "en": "woven-texture waist belt",
+                "zh": "腰带带有清晰编织纹理"
+              },
+              "negative": {
+                "en": "smooth waist belt without visible weave",
+                "zh": "无编织纹理的光滑腰带"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingBeltMaterial-leather",
+              "label": "皮革",
+              "description": "腰带呈平滑皮革质感",
+              "positive": {
+                "en": "smooth leather waist belt",
+                "zh": "腰带呈平滑皮革质感"
+              },
+              "negative": {
+                "en": "visible fabric weave on the waist belt",
+                "zh": "腰带带明显布面编织纹理"
+              },
+              "exampleImage": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clothing-underwear-group",
+      "title": "内衣",
+      "dimensions": [
+        {
+          "id": "clothingUnderwear",
+          "label": "内衣款式",
+          "options": [
+            {
+              "id": "clothingUnderwear-briefs",
+              "label": "三角内裤",
+              "description": "经典贴身三角剪裁",
+              "positive": {
+                "en": "wearing classic-cut briefs",
+                "zh": "穿经典剪裁的三角内裤"
+              },
+              "negative": {
+                "en": "long boxer shorts",
+                "zh": "穿长款平口内裤"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingUnderwear-boxers",
+              "label": "平口内裤",
+              "description": "宽松直筒的平口剪裁",
+              "positive": {
+                "en": "wearing relaxed boxer briefs",
+                "zh": "穿宽松直筒剪裁的平口内裤"
+              },
+              "negative": {
+                "en": "high-cut briefs",
+                "zh": "穿高衩三角内裤"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingUnderwear-bra",
+              "label": "软杯文胸",
+              "description": "无硬质衬垫的柔软文胸",
+              "positive": {
+                "en": "wearing a soft-cup bra",
+                "zh": "穿柔软无硬衬的软杯文胸"
+              },
+              "negative": {
+                "en": "rigid molded cups",
+                "zh": "文胸带硬质定型罩杯"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingUnderwear-balconette",
+              "label": "半罩杯文胸",
+              "description": "上胸覆盖较少的半罩杯结构",
+              "positive": {
+                "en": "wearing a balconette bra with half cups",
+                "zh": "穿半罩杯结构的半罩杯文胸"
+              },
+              "negative": {
+                "en": "full-coverage bra cups",
+                "zh": "文胸为全包覆罩杯"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingUnderwear-strapless-bra",
+              "label": "无肩带文胸",
+              "description": "采用贴合胸线的无肩带结构",
+              "positive": {
+                "en": "wearing a supportive strapless bra with a clean neckline",
+                "zh": "穿领口整洁、贴合胸线的无肩带文胸"
+              },
+              "negative": {
+                "en": "visible shoulder straps on the bra",
+                "zh": "文胸肩带清晰可见"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingUnderwear-sports-bra",
+              "label": "运动文胸",
+              "description": "宽肩带与弹力下围构成的运动内衣",
+              "positive": {
+                "en": "wearing a supportive sports bra with wide elastic straps",
+                "zh": "穿宽肩带、弹力下围的支撑型运动文胸"
+              },
+              "negative": {
+                "en": "delicate underwire lingerie bra",
+                "zh": "穿精致的钢圈蕾丝文胸"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingUnderwear-longline-bra",
+              "label": "长线文胸",
+              "description": "下围延伸至肋部的加长文胸",
+              "positive": {
+                "en": "wearing a longline bra with an extended supportive underband",
+                "zh": "穿下围延伸至肋部的长线文胸"
+              },
+              "negative": {
+                "en": "short narrow bra band",
+                "zh": "文胸下围短而窄"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingUnderwear-boyshorts",
+              "label": "平角内裤",
+              "description": "裤腿略短并覆盖臀部上缘的内裤",
+              "positive": {
+                "en": "wearing close-fitting boyshort underwear with short legs",
+                "zh": "穿裤腿较短、覆盖臀部上缘的平角内裤"
+              },
+              "negative": {
+                "en": "high-cut brief underwear",
+                "zh": "穿高衩三角内裤"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingUnderwear-thong",
+              "label": "丁字裤",
+              "description": "侧边窄带、后片简洁的内裤剪裁",
+              "positive": {
+                "en": "wearing thong underwear with narrow side straps",
+                "zh": "穿侧边窄带、后片简洁的丁字裤"
+              },
+              "negative": {
+                "en": "full-coverage boxer underwear",
+                "zh": "穿全包覆的平口内裤"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingUnderwear-high-waist",
+              "label": "高腰内裤",
+              "description": "腰线覆盖至腰部的高腰内裤",
+              "positive": {
+                "en": "wearing high-waisted underwear with a smooth extended waistband",
+                "zh": "穿腰线延伸至腰部、腰头平整的高腰内裤"
+              },
+              "negative": {
+                "en": "low-rise underwear sitting below the hips",
+                "zh": "穿低腰、腰头停在胯部以下的内裤"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "clothingUnderwearSet",
+          "label": "内衣组合",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "clothingUnderwearSet-lace",
+              "label": "蕾丝套装",
+              "description": "上下装以同款蕾丝相呼应",
+              "positive": {
+                "en": "wearing a matching lace lingerie set",
+                "zh": "穿上下装相配的蕾丝内衣套装"
+              },
+              "negative": {
+                "en": "mismatched plain cotton underwear",
+                "zh": "穿不成套的纯棉内衣"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingUnderwearSet-camisole",
+              "label": "吊带背心套装",
+              "description": "细肩带背心搭配同款内裤",
+              "positive": {
+                "en": "wearing a matching camisole and briefs set",
+                "zh": "穿细肩带背心与同款内裤组成的套装"
+              },
+              "negative": {
+                "en": "separate unrelated garments",
+                "zh": "上下装款式互不相配"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingUnderwearSet-bralette-shorts",
+              "label": "无钢圈背心式套装",
+              "description": "背心式文胸搭配同色短裤内裤",
+              "positive": {
+                "en": "wearing a coordinated bralette and short underwear set",
+                "zh": "穿同色搭配的背心式文胸与短裤内裤套装"
+              },
+              "negative": {
+                "en": "underwired bra with unrelated briefs",
+                "zh": "文胸带钢圈且与内裤款式不相配"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingUnderwearSet-seamless",
+              "label": "无痕内衣套装",
+              "description": "上下装采用平滑无明显接缝的设计",
+              "positive": {
+                "en": "wearing a matching seamless underwear set with smooth edges",
+                "zh": "穿边缘平滑、上下装相配的无痕内衣套装"
+              },
+              "negative": {
+                "en": "visible bulky seams and contrasting pieces",
+                "zh": "内衣有明显厚重接缝且上下装不配套"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingUnderwearSet-high-waist",
+              "label": "高腰内衣套装",
+              "description": "高腰内裤搭配协调的文胸款式",
+              "positive": {
+                "en": "wearing a coordinated bra and high-waisted brief set",
+                "zh": "穿文胸与高腰内裤相协调的内衣套装"
+              },
+              "negative": {
+                "en": "low-rise mismatched underwear pieces",
+                "zh": "上下装不配套且内裤为低腰款式"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "clothingUnderwearMaterial",
+          "label": "内衣材质",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "clothingUnderwearMaterial-cotton",
+              "label": "棉质",
+              "description": "哑光柔软的棉质内衣面料",
+              "positive": {
+                "en": "soft matte cotton underwear fabric",
+                "zh": "内衣采用柔软哑光棉质面料"
+              },
+              "negative": {
+                "en": "shiny synthetic fabric",
+                "zh": "内衣呈亮面合成纤维质感"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingUnderwearMaterial-satin",
+              "label": "缎面",
+              "description": "表面平滑并带柔和光泽",
+              "positive": {
+                "en": "smooth satin lingerie with a soft sheen",
+                "zh": "内衣为表面平滑、带柔和光泽的缎面"
+              },
+              "negative": {
+                "en": "rough matte knit fabric",
+                "zh": "内衣为粗糙哑光针织面料"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingUnderwearMaterial-lace",
+              "label": "蕾丝",
+              "description": "细致花纹蕾丝与柔软底布拼合",
+              "positive": {
+                "en": "delicate patterned lace panels over a soft fabric base",
+                "zh": "柔软底布上拼接细致花纹蕾丝"
+              },
+              "negative": {
+                "en": "plain solid fabric with no lace details",
+                "zh": "面料为没有蕾丝细节的纯色整片布料"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingUnderwearMaterial-mesh",
+              "label": "轻薄网纱",
+              "description": "柔软细密、轻盈透气的网纱面料",
+              "positive": {
+                "en": "lightweight fine-mesh lingerie fabric with soft drape",
+                "zh": "内衣采用柔软垂坠的轻薄细密网纱"
+              },
+              "negative": {
+                "en": "opaque heavy woven fabric",
+                "zh": "面料厚重且完全不透明"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingUnderwearMaterial-ribbed",
+              "label": "罗纹针织",
+              "description": "棉质内衣表面带细窄纵向罗纹",
+              "positive": {
+                "en": "soft cotton underwear in fine ribbed knit",
+                "zh": "棉质内衣呈柔软的细罗纹针织质感"
+              },
+              "negative": {
+                "en": "smooth satin surface without knit ribs",
+                "zh": "面料表面为没有针织罗纹的平滑缎面"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingUnderwearMaterial-microfiber",
+              "label": "超细纤维",
+              "description": "轻薄平滑并贴合身体的超细纤维面料",
+              "positive": {
+                "en": "light smooth microfiber underwear with a close fit",
+                "zh": "超细纤维内衣轻薄平滑并贴合身体"
+              },
+              "negative": {
+                "en": "coarse textured heavy fabric",
+                "zh": "面料粗糙厚重且纹理明显"
+              },
+              "exampleImage": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clothing-cosplay-group",
+      "title": "COS",
+      "dimensions": [
+        {
+          "id": "clothingCosplayType",
+          "label": "角色服装类型",
+          "options": [
+            {
+              "id": "clothingCosplayType-magical",
+              "label": "魔法少女服",
+              "description": "带短披肩、装饰蝴蝶结和层叠裙摆的角色服装",
+              "positive": {
+                "en": "wearing a magical-girl costume with a short capelet, decorative bows, and layered skirt",
+                "zh": "穿带短披肩、装饰蝴蝶结与层叠裙摆的魔法少女角色服装"
+              },
+              "negative": {
+                "en": "plain everyday clothes without costume details",
+                "zh": "穿没有角色服装细节的日常便服"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingCosplayType-fantasy-armor",
+              "label": "奇幻铠甲服",
+              "description": "具有奇幻角色主题的轻型分片铠甲造型",
+              "positive": {
+                "en": "wearing a fantasy character costume with layered lightweight armor pieces",
+                "zh": "穿带分片轻型护甲的奇幻角色服装"
+              },
+              "negative": {
+                "en": "ordinary unarmored streetwear",
+                "zh": "穿普通且没有护甲的街头服装"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingCosplayType-school-uniform",
+              "label": "角色制服装",
+              "description": "为角色扮演设计的装饰性制服造型",
+              "positive": {
+                "en": "wearing a stylized character-uniform costume with coordinated trim",
+                "zh": "穿带协调装饰滚边的角色制服服装"
+              },
+              "negative": {
+                "en": "plain undecorated everyday uniform",
+                "zh": "穿没有装饰细节的普通制服"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingCosplayType-maid",
+              "label": "女仆角色服",
+              "description": "围裙、装饰领口与蓬松裙摆构成的角色服",
+              "positive": {
+                "en": "wearing a maid character costume with an apron, decorative collar, and gathered skirt",
+                "zh": "穿带围裙、装饰领口与蓬松裙摆的女仆角色服"
+              },
+              "negative": {
+                "en": "plain domestic apron without costume styling",
+                "zh": "穿没有角色造型设计的普通家务围裙"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingCosplayType-sailor-fantasy",
+              "label": "水手风角色制服",
+              "description": "海军领、装饰飘带与角色徽章组成的制服造型",
+              "positive": {
+                "en": "wearing a sailor-inspired character uniform with a sailor collar, decorative bow, and emblem",
+                "zh": "穿带海军领、装饰飘带与徽章的水手风角色制服"
+              },
+              "negative": {
+                "en": "plain modern school outfit without sailor details",
+                "zh": "穿没有水手元素的普通现代校服"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingCosplayType-cyberpunk",
+              "label": "赛博朋克装",
+              "description": "未来街头剪裁与科技装饰组合的角色服装",
+              "positive": {
+                "en": "wearing a cyberpunk character outfit with layered panels and illuminated trim",
+                "zh": "穿带层叠衣片与发光饰边的赛博朋克角色服装"
+              },
+              "negative": {
+                "en": "traditional historical costume without futuristic details",
+                "zh": "穿没有未来细节的传统历史服装"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingCosplayType-traditional",
+              "label": "传统服饰角色装",
+              "description": "参考传统服饰结构并加入角色化装饰",
+              "positive": {
+                "en": "wearing a character costume inspired by traditional garments with ornate trim",
+                "zh": "穿参考传统服饰结构并带角色化装饰的服装"
+              },
+              "negative": {
+                "en": "plain contemporary casual clothing",
+                "zh": "穿普通现代休闲服装"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "clothingCosplayTheme",
+          "label": "角色主题",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "clothingCosplayTheme-fantasy",
+              "label": "奇幻冒险主题",
+              "description": "服装具有冒险者、魔法或异世界设定元素",
+              "positive": {
+                "en": "fantasy-adventure themed costume with fictional-world motifs",
+                "zh": "服装采用奇幻冒险主题与异世界装饰元素"
+              },
+              "negative": {
+                "en": "contemporary realistic clothing with no fantasy motifs",
+                "zh": "服装为没有奇幻元素的现代日常款式"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingCosplayTheme-scifi",
+              "label": "科幻主题",
+              "description": "服装具有未来科技世界的识别元素",
+              "positive": {
+                "en": "science-fiction character costume with futuristic insignia",
+                "zh": "服装带有未来科幻角色标识与装饰"
+              },
+              "negative": {
+                "en": "historical costume without futuristic details",
+                "zh": "服装为没有未来细节的历史造型"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingCosplayTheme-historical",
+              "label": "历史角色主题",
+              "description": "服装参考特定历史时期的角色造型",
+              "positive": {
+                "en": "historical character costume with period-inspired tailoring",
+                "zh": "服装采用具有历史时期特征的角色剪裁"
+              },
+              "negative": {
+                "en": "modern casual styling",
+                "zh": "服装为现代休闲风格"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingCosplayTheme-steampunk",
+              "label": "蒸汽朋克主题",
+              "description": "服装融合复古剪裁、齿轮与机械装饰",
+              "positive": {
+                "en": "steampunk character costume with vintage tailoring and gear-inspired accents",
+                "zh": "服装采用复古剪裁并装饰齿轮与机械主题细节"
+              },
+              "negative": {
+                "en": "minimal modern styling without mechanical motifs",
+                "zh": "服装为没有机械元素的简约现代风格"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingCosplayTheme-gothic",
+              "label": "哥特奇幻主题",
+              "description": "深色层叠面料与古典装饰构成的角色主题",
+              "positive": {
+                "en": "gothic-fantasy costume with dark layered fabrics and ornate details",
+                "zh": "服装以深色层叠面料和古典装饰呈现哥特奇幻主题"
+              },
+              "negative": {
+                "en": "bright casual clothing without gothic details",
+                "zh": "服装色彩明亮且没有哥特装饰"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingCosplayTheme-fairytale",
+              "label": "童话角色主题",
+              "description": "服装采用童话角色常见的浪漫装饰元素",
+              "positive": {
+                "en": "fairytale character costume with storybook-inspired decorative details",
+                "zh": "服装采用具有绘本童话气质的角色装饰细节"
+              },
+              "negative": {
+                "en": "plain contemporary outfit without storybook elements",
+                "zh": "服装为没有童话元素的现代日常款式"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingCosplayTheme-retrofuture",
+              "label": "复古未来主题",
+              "description": "复古年代轮廓与未来科技元素组合",
+              "positive": {
+                "en": "retro-futurist costume combining vintage silhouettes with futuristic accents",
+                "zh": "服装将复古年代廓形与未来科技装饰结合"
+              },
+              "negative": {
+                "en": "strictly contemporary clothing without retro-futurist styling",
+                "zh": "服装没有复古未来风格元素"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "clothingCosplayDetail",
+          "label": "角色服装细节",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "clothingCosplayDetail-cape",
+              "label": "短披风",
+              "description": "肩部固定的角色装饰短披风",
+              "positive": {
+                "en": "wearing a short decorative cape attached at the shoulders",
+                "zh": "肩部系有装饰性短披风"
+              },
+              "negative": {
+                "en": "bare shoulders without a cape",
+                "zh": "肩部没有披风"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingCosplayDetail-emblem",
+              "label": "角色徽章",
+              "description": "胸前或肩部带有明确的角色徽章",
+              "positive": {
+                "en": "costume decorated with a distinct character emblem",
+                "zh": "服装装饰有清晰的角色徽章"
+              },
+              "negative": {
+                "en": "blank costume with no insignia",
+                "zh": "服装没有徽章或标识"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingCosplayDetail-shoulder-armor",
+              "label": "肩甲",
+              "description": "肩部配有角色化的装饰护甲片",
+              "positive": {
+                "en": "costume with decorative character-style shoulder armor",
+                "zh": "服装肩部配有角色化装饰肩甲"
+              },
+              "negative": {
+                "en": "soft uncovered shoulders without armor pieces",
+                "zh": "肩部没有护甲片或硬质装饰"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingCosplayDetail-ornate-trim",
+              "label": "繁复滚边",
+              "description": "衣缘带有金线、绳结或刺绣滚边",
+              "positive": {
+                "en": "costume finished with ornate embroidered and corded trim",
+                "zh": "服装边缘饰有繁复刺绣与绳结滚边"
+              },
+              "negative": {
+                "en": "plain unfinished edges without decorative trim",
+                "zh": "服装边缘简洁且没有装饰滚边"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingCosplayDetail-utility-belt",
+              "label": "角色腰带与挂袋",
+              "description": "腰间搭配主题化腰带和小型装备袋",
+              "positive": {
+                "en": "costume with a themed utility belt and attached pouches",
+                "zh": "服装搭配主题化腰带与附着的小型挂袋"
+              },
+              "negative": {
+                "en": "bare waist with no belt or pouches",
+                "zh": "腰间没有腰带或挂袋"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingCosplayDetail-layered-sleeves",
+              "label": "层叠袖饰",
+              "description": "袖口组合不同长度的装饰层次",
+              "positive": {
+                "en": "costume sleeves finished with layered decorative cuffs",
+                "zh": "服装袖口带有不同长度的层叠装饰"
+              },
+              "negative": {
+                "en": "plain single-layer sleeve cuffs",
+                "zh": "服装袖口为简洁的单层结构"
+              },
+              "exampleImage": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clothing-nsfw-group",
+      "title": "NSFW",
+      "dimensions": [
+        {
+          "id": "clothingNsfwStyle",
+          "label": "服饰类型",
+          "options": [
+            {
+              "id": "clothingNsfwStyle-leather",
+              "label": "皮革束身装",
+              "description": "以结构化皮革衣片构成的束身服饰",
+              "positive": {
+                "en": "wearing a structured leather-look bodysuit",
+                "zh": "穿结构化皮革质感的束身服饰"
+              },
+              "negative": {
+                "en": "soft unstructured fabric clothing",
+                "zh": "穿柔软、无结构的布料服装"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingNsfwStyle-harness",
+              "label": "装饰束带",
+              "description": "服装外部搭配交叉排列的装饰束带",
+              "positive": {
+                "en": "wearing decorative body harness straps over clothing",
+                "zh": "服装外搭交叉排列的装饰性束带"
+              },
+              "negative": {
+                "en": "no harness straps over the outfit",
+                "zh": "服装外没有束带装饰"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingNsfwStyle-corset",
+              "label": "束身胸衣",
+              "description": "具有明显分片和系带结构的束身胸衣",
+              "positive": {
+                "en": "wearing a structured lace-up corset over a garment",
+                "zh": "衣物外穿有分片与系带结构清晰的束身胸衣"
+              },
+              "negative": {
+                "en": "loose unstructured top without lacing",
+                "zh": "上衣宽松且没有束身系带结构"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingAdultStyle-teddy",
+              "label": "连体情趣衣",
+              "description": "贴身连体剪裁，设计重点为蕾丝或装饰边缘",
+              "positive": {
+                "en": "wearing a fitted lingerie teddy with delicate lace trim",
+                "zh": "穿贴身剪裁、带精致蕾丝边的连体情趣衣"
+              },
+              "negative": {
+                "en": "loose everyday one-piece clothing",
+                "zh": "穿宽松的日常连身服装"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingAdultStyle-babydoll",
+              "label": "娃娃裙式情趣衣",
+              "description": "胸下收束并带轻盈裙摆的情趣服饰",
+              "positive": {
+                "en": "wearing a babydoll-style lingerie dress with an empire waist",
+                "zh": "穿胸下收束、带轻盈裙摆的娃娃裙式情趣服饰"
+              },
+              "negative": {
+                "en": "straight-cut tailored dress",
+                "zh": "穿直筒剪裁的合身连衣裙"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingAdultStyle-garter-set",
+              "label": "吊袜带套装",
+              "description": "内衣搭配腰封式吊袜带与长袜",
+              "positive": {
+                "en": "wearing a coordinated lingerie set with a garter belt and stockings",
+                "zh": "穿搭配腰封式吊袜带与长袜的内衣套装"
+              },
+              "negative": {
+                "en": "underwear without garter straps or stockings",
+                "zh": "内衣没有吊袜带或长袜搭配"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingAdultSleepwear-satin-robe",
+              "label": "缎面睡袍",
+              "description": "轻薄缎面睡袍以腰带系合",
+              "positive": {
+                "en": "wearing a lightweight satin robe tied with a sash",
+                "zh": "穿以腰带系合的轻薄缎面睡袍"
+              },
+              "negative": {
+                "en": "heavy structured outdoor coat",
+                "zh": "穿厚重挺括的户外外套"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingAdultSleepwear-lace-camisole",
+              "label": "蕾丝吊带睡衣",
+              "description": "细肩带睡衣上衣带有蕾丝饰边",
+              "positive": {
+                "en": "wearing a satin sleep camisole finished with lace trim",
+                "zh": "穿带蕾丝饰边的缎面细肩带睡衣"
+              },
+              "negative": {
+                "en": "long-sleeved cotton sleep shirt",
+                "zh": "穿长袖棉质睡衣上衣"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingNsfwStyle-strappy-bodysuit",
+              "label": "绑带连体衣",
+              "description": "连体服外层以规整装饰带构成几何线条",
+              "positive": {
+                "en": "wearing a fitted bodysuit with decorative geometric strap detailing",
+                "zh": "穿外层带有规整几何装饰带的贴身连体衣"
+              },
+              "negative": {
+                "en": "plain bodysuit without strap detailing",
+                "zh": "连体衣表面没有装饰绑带"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingNsfwStyle-high-neck-catsuit",
+              "label": "高领连体装",
+              "description": "从颈部至脚踝连贯覆盖的贴身连体服",
+              "positive": {
+                "en": "wearing a sleek high-neck full-length catsuit",
+                "zh": "穿从高领延伸至脚踝的流畅贴身连体服"
+              },
+              "negative": {
+                "en": "separate top and trousers with exposed midriff",
+                "zh": "上下分体穿着且腰腹露出"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingNsfwStyle-panelled-corset",
+              "label": "分片束身衣",
+              "description": "多片式衣身配有明显的结构缝线",
+              "positive": {
+                "en": "wearing a panelled structured corset with visible seam lines",
+                "zh": "穿多片式结构束身衣，缝线轮廓清晰"
+              },
+              "negative": {
+                "en": "soft loose blouse without shaping panels",
+                "zh": "穿没有塑形衣片的柔软宽松罩衫"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingNsfwStyle-underbust-corset",
+              "label": "腰封式束身衣",
+              "description": "束身结构从胸下延伸至腰部",
+              "positive": {
+                "en": "wearing an underbust corset cinching the waist over a top",
+                "zh": "上衣外穿从胸下延伸至腰部的腰封式束身衣"
+              },
+              "negative": {
+                "en": "full-length loose waistcoat without corset structure",
+                "zh": "穿没有束身结构的宽松长马甲"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingAdultStyle-chemise",
+              "label": "吊带睡裙",
+              "description": "轻盈直身剪裁的膝上睡裙",
+              "positive": {
+                "en": "wearing a lightweight straight-cut chemise with delicate trim",
+                "zh": "穿轻盈直身剪裁、带精致饰边的吊带睡裙"
+              },
+              "negative": {
+                "en": "structured daytime dress with tailored sleeves",
+                "zh": "穿有挺括袖型的日间剪裁连衣裙"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingAdultStyle-bustier",
+              "label": "胸衣式上装",
+              "description": "胸衣结构与外穿上装结合的时装款式",
+              "positive": {
+                "en": "wearing a fashion bustier top with defined panel seams",
+                "zh": "穿结合胸衣结构、分片缝线清晰的外穿上装"
+              },
+              "negative": {
+                "en": "loose unstructured T-shirt",
+                "zh": "穿没有结构的宽松 T 恤"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingAdultStyle-lace-dress",
+              "label": "蕾丝拼接连衣裙",
+              "description": "连衣裙以不透明衣片搭配蕾丝镶片",
+              "positive": {
+                "en": "wearing a fitted dress combining opaque panels with lace inserts",
+                "zh": "穿以不透明衣片搭配蕾丝镶片的合身连衣裙"
+              },
+              "negative": {
+                "en": "plain opaque dress without lace inserts",
+                "zh": "穿没有蕾丝镶片的纯色不透明连衣裙"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingAdultStyle-slip-dress",
+              "label": "吊带裙式睡衣",
+              "description": "细肩带与柔滑垂坠面料构成的裙装",
+              "positive": {
+                "en": "wearing a fluid slip dress with fine shoulder straps",
+                "zh": "穿细肩带、面料柔滑垂坠的吊带裙式睡衣"
+              },
+              "negative": {
+                "en": "stiff structured dress with broad sleeves",
+                "zh": "穿宽袖、挺括结构的连衣裙"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingAdultSleepwear-kimono-robe",
+              "label": "和式睡袍",
+              "description": "交叠前襟与宽袖的轻薄睡袍",
+              "positive": {
+                "en": "wearing a lightweight wrap-front kimono-style robe with wide sleeves",
+                "zh": "穿交叠前襟、宽袖的轻薄和式睡袍"
+              },
+              "negative": {
+                "en": "zip-front fitted jacket with narrow sleeves",
+                "zh": "穿窄袖、拉链前襟的合身外套"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingAdultSleepwear-short-set",
+              "label": "短袖短裤睡衣套装",
+              "description": "轻薄短袖上衣搭配同面料睡裤",
+              "positive": {
+                "en": "wearing a matching lightweight short-sleeve pajama top and shorts",
+                "zh": "穿轻薄短袖上衣与同面料睡裤组成的套装"
+              },
+              "negative": {
+                "en": "unmatched heavy winter pajamas",
+                "zh": "穿上下不配套的厚重冬季睡衣"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingAdultSleepwear-slip-robe",
+              "label": "吊带裙与罩袍",
+              "description": "吊带睡裙外搭轻薄敞开式罩袍",
+              "positive": {
+                "en": "wearing a slip nightdress layered with a lightweight open-front robe",
+                "zh": "吊带睡裙外搭轻薄敞开式罩袍"
+              },
+              "negative": {
+                "en": "single heavy closed-front dressing gown",
+                "zh": "只穿厚重且前襟闭合的睡袍"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingAdultSleepwear-piped-set",
+              "label": "滚边睡衣套装",
+              "description": "睡衣上衣和长裤带有对比色滚边",
+              "positive": {
+                "en": "wearing a coordinated pajama set finished with contrasting piping",
+                "zh": "穿带对比色滚边的成套睡衣与长裤"
+              },
+              "negative": {
+                "en": "plain sleepwear without piping details",
+                "zh": "睡衣没有滚边装饰"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingNsfwStyle-latex-catsuit",
+              "label": "乳胶连体紧身衣",
+              "description": "高光乳胶质感的全身覆盖式连体服",
+              "positive": {
+                "en": "adult wearing a glossy full-coverage latex catsuit, fully clothed",
+                "zh": "成年人物穿着高光泽、全身覆盖的乳胶连体紧身衣"
+              },
+              "negative": {
+                "en": "nudity, exposed breasts, exposed genitals",
+                "zh": "裸体、裸露胸部、裸露生殖器"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingNsfwStyle-leather-corset-set",
+              "label": "皮革束身套装",
+              "description": "皮革束身胸衣搭配配套短裤与长袜",
+              "positive": {
+                "en": "adult wearing a coordinated leather-look corset, fitted shorts, and stockings",
+                "zh": "成年人物穿着皮革质感束身胸衣、配套短裤与长袜"
+              },
+              "negative": {
+                "en": "nudity, exposed breasts, exposed genitals",
+                "zh": "裸体、裸露胸部、裸露生殖器"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingNsfwStyle-dominatrix-suit",
+              "label": "皮革主导风套装",
+              "description": "全覆盖皮革风上衣、长裤与醒目腰带的组合",
+              "positive": {
+                "en": "adult wearing a commanding full-coverage leather-look outfit with fitted trousers and a wide belt",
+                "zh": "成年人物穿着全覆盖皮革风上衣、合身长裤与宽腰带，造型强势利落"
+              },
+              "negative": {
+                "en": "nudity, exposed breasts, exposed genitals",
+                "zh": "裸体、裸露胸部、裸露生殖器"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingNsfwStyle-lace-up-bodysuit",
+              "label": "系带束身连体衣",
+              "description": "覆盖躯干的连体衣带有交叉系带与金属扣环",
+              "positive": {
+                "en": "adult wearing a fully lined lace-up bodysuit with decorative buckles",
+                "zh": "成年人物穿着内衬完整、带交叉系带与装饰扣环的束身连体衣"
+              },
+              "negative": {
+                "en": "transparent bodysuit, nudity, exposed genitals",
+                "zh": "透明连体衣、裸体、裸露生殖器"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingNsfwStyle-vinyl-coat",
+              "label": "亮面漆皮长外套",
+              "description": "及膝亮面漆皮外套搭配高领内搭",
+              "positive": {
+                "en": "adult wearing a knee-length glossy vinyl coat over a high-neck base layer",
+                "zh": "成年人物穿及膝亮面漆皮长外套，内搭高领服装"
+              },
+              "negative": {
+                "en": "bare torso, open coat exposing the chest",
+                "zh": "赤裸躯干、敞开外套裸露胸部"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingNsfwStyle-full-coverage-harness",
+              "label": "全覆盖式束带造型",
+              "description": "束带穿搭在不透明连体衣外层构成装饰线条",
+              "positive": {
+                "en": "adult wearing decorative leather harness straps over an opaque full-coverage bodysuit",
+                "zh": "成年人物在不透明全覆盖连体衣外搭装饰性皮革束带"
+              },
+              "negative": {
+                "en": "harness worn over bare skin, nudity, exposed breasts",
+                "zh": "束带直接穿在裸露皮肤上、裸体、裸露胸部"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingAdultStyle-open-cup-lingerie",
+              "label": "开窗式情趣内衣",
+              "description": "以不透明衬片和装饰窗口构成的情趣套装，身体保持遮盖",
+              "positive": {
+                "en": "adult wearing fully lined erotic lingerie with decorative cutout windows that keep intimate areas covered",
+                "zh": "成年人物穿内衬完整、带装饰镂空窗格但仍遮盖私密部位的情趣内衣"
+              },
+              "negative": {
+                "en": "exposed breasts, exposed genitals, explicit nudity",
+                "zh": "裸露胸部、裸露生殖器、明确裸体"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingAdultStyle-crotchless-look",
+              "label": "开裆风格外观",
+              "description": "以外层饰片营造开裆造型，底层仍完整遮盖私密部位",
+              "positive": {
+                "en": "adult wearing a fully covered lingerie design with an open-crotch-inspired outer panel over opaque protective lining",
+                "zh": "成年人物穿以外层开裆风格饰片营造造型、但底层仍完整遮盖私密部位的情趣服装"
+              },
+              "negative": {
+                "en": "exposed genitals, explicit nudity, sexual activity",
+                "zh": "裸露生殖器、明确裸体、性行为"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingAdultStyle-sheer-overlay",
+              "label": "透视叠纱情趣套装",
+              "description": "透明薄纱仅作为外层，关键部位由不透明内衬完整遮盖",
+              "positive": {
+                "en": "adult wearing a sheer lingerie overlay with opaque lining fully covering intimate areas",
+                "zh": "成年人物穿透明薄纱外层情趣服，私密部位由不透明内衬完整遮盖"
+              },
+              "negative": {
+                "en": "unlined transparent garment, visible nipples, exposed genitals",
+                "zh": "无内衬透明服装、乳头可见、裸露生殖器"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingAdultStyle-bondage-inspired",
+              "label": "束缚风情趣连体衣",
+              "description": "以装饰扣带和封闭式内衬呈现束缚主题服装",
+              "positive": {
+                "en": "adult wearing a bondage-inspired fully lined bodysuit with decorative straps and secure closures",
+                "zh": "成年人物穿着束缚主题、内衬完整并带装饰扣带与封闭结构的连体衣"
+              },
+              "negative": {
+                "en": "nudity, exposed breasts, exposed genitals, sexual activity",
+                "zh": "裸体、裸露胸部、裸露生殖器、性行为"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingAdultStyle-lace-up-teddy",
+              "label": "系带连体情趣衣",
+              "description": "连体衣以正面或侧面系带作为视觉重点",
+              "positive": {
+                "en": "adult wearing a fully lined lingerie teddy with decorative lace-up panels",
+                "zh": "成年人物穿内衬完整、以正面或侧面系带为装饰重点的连体情趣衣"
+              },
+              "negative": {
+                "en": "unlined open garment, exposed breasts, exposed genitals",
+                "zh": "无内衬敞开式服装、裸露胸部、裸露生殖器"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "clothingNsfwMaterial",
+          "label": "材质",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "clothingNsfwMaterial-latex",
+              "label": "乳胶质感",
+              "description": "服饰具有平滑、高反光的乳胶表面",
+              "positive": {
+                "en": "high-gloss latex-look apparel",
+                "zh": "服饰呈平滑高反光的乳胶质感"
+              },
+              "negative": {
+                "en": "matte fabric with no reflective sheen",
+                "zh": "服饰为没有反光的哑光布料"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingNsfwMaterial-patent-leather",
+              "label": "漆皮质感",
+              "description": "服饰表面光亮并具有漆皮反射",
+              "positive": {
+                "en": "glossy patent-leather apparel with crisp highlights",
+                "zh": "服饰呈亮面漆皮质感并带清晰高光"
+              },
+              "negative": {
+                "en": "uncoated matte leather surface",
+                "zh": "皮革表面未经涂层且呈哑光"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingNsfwMaterial-mesh",
+              "label": "网眼拼接",
+              "description": "不透明服饰上拼接装饰性网眼布块",
+              "positive": {
+                "en": "opaque apparel with decorative mesh panels",
+                "zh": "不透明服饰拼接装饰性网眼布料"
+              },
+              "negative": {
+                "en": "solid fabric with no mesh panels",
+                "zh": "服饰为没有网眼拼接的整片面料"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingNsfwMaterial-coated-fabric",
+              "label": "涂层面料",
+              "description": "深色面料带均匀涂层与柔和反射",
+              "positive": {
+                "en": "dark coated fabric apparel with an even subtle reflective finish",
+                "zh": "深色涂层面料服饰表面均匀并带柔和反光"
+              },
+              "negative": {
+                "en": "uncoated natural fabric with a dry matte finish",
+                "zh": "未经涂层的天然面料呈干燥哑光质感"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingNsfwMaterial-velvet",
+              "label": "丝绒",
+              "description": "短绒表面吸收光线并呈现深沉色泽",
+              "positive": {
+                "en": "rich velvet apparel with a soft directional pile",
+                "zh": "服饰采用绒面柔软、色泽深沉的丝绒面料"
+              },
+              "negative": {
+                "en": "smooth reflective latex-like surface",
+                "zh": "服饰表面平滑并呈乳胶般反光"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingNsfwMaterial-metallic",
+              "label": "金属饰面",
+              "description": "局部采用金属色涂层或金属质感衣片",
+              "positive": {
+                "en": "apparel accented with metallic-finish panels",
+                "zh": "服饰局部点缀金属饰面衣片"
+              },
+              "negative": {
+                "en": "entirely matte textile with no metallic accents",
+                "zh": "服饰为没有金属装饰的全哑光纺织面料"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "clothingNsfwAccessory",
+          "label": "服饰配件",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "clothingNsfwAccessory-collar",
+              "label": "装饰颈圈",
+              "description": "颈部佩戴宽版装饰性颈圈",
+              "positive": {
+                "en": "wearing a wide decorative collar accessory",
+                "zh": "颈部佩戴宽版装饰性颈圈"
+              },
+              "negative": {
+                "en": "bare neck with no collar accessory",
+                "zh": "颈部没有装饰颈圈"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingNsfwAccessory-buckles",
+              "label": "金属扣带",
+              "description": "服装带有规整的金属扣与固定带",
+              "positive": {
+                "en": "apparel detailed with orderly metal buckles and straps",
+                "zh": "服饰带有规整的金属扣与固定带细节"
+              },
+              "negative": {
+                "en": "plain garment without buckles or straps",
+                "zh": "服饰没有金属扣或固定带"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingNsfwAccessory-wrist-cuffs",
+              "label": "装饰腕带",
+              "description": "手腕佩戴与服装呼应的宽版装饰腕带",
+              "positive": {
+                "en": "wearing matching wide decorative wrist cuffs as apparel accessories",
+                "zh": "手腕佩戴与服装呼应的宽版装饰腕带"
+              },
+              "negative": {
+                "en": "bare wrists without cuff accessories",
+                "zh": "手腕没有腕带配饰"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingNsfwAccessory-garter-straps",
+              "label": "装饰吊袜带",
+              "description": "腰部饰带与长袜之间以细带连接",
+              "positive": {
+                "en": "wearing decorative garter straps connecting a waist belt to stockings",
+                "zh": "穿由细带连接腰封与长袜的装饰吊袜带"
+              },
+              "negative": {
+                "en": "stockings without decorative garter straps",
+                "zh": "长袜没有装饰吊袜带连接"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingNsfwAccessory-ring-hardware",
+              "label": "金属环扣装饰",
+              "description": "服装上的金属环作为固定或装饰结构",
+              "positive": {
+                "en": "apparel accented with polished metal rings as garment hardware",
+                "zh": "服饰以抛光金属环作为固定或装饰结构"
+              },
+              "negative": {
+                "en": "fabric-only garment without metal ring hardware",
+                "zh": "服装只有布料结构，没有金属环扣"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingNsfwAccessory-chain-trim",
+              "label": "链条装饰",
+              "description": "细链条连接衣片并作为服装装饰",
+              "positive": {
+                "en": "garment decorated with fine chains linking clothing panels",
+                "zh": "服装以细链条连接衣片并形成装饰"
+              },
+              "negative": {
+                "en": "plain garment without chain details",
+                "zh": "服装没有链条细节"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "clothingNsfwSilhouette",
+          "label": "服饰廓形",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "clothingNsfwSilhouette-hourglass",
+              "label": "束腰曲线廓形",
+              "description": "束身结构收束腰线并强调服装曲线",
+              "positive": {
+                "en": "adult wearing structured clothing with a sharply defined cinched waist",
+                "zh": "成年人物穿着结构化束身服装，腰线明显收束"
+              },
+              "negative": {
+                "en": "loose shapeless garment without waist definition",
+                "zh": "服装宽松无形，没有腰线"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingNsfwSilhouette-second-skin",
+              "label": "第二层肌肤式贴身廓形",
+              "description": "不透明弹力衣料形成平整贴身外轮廓",
+              "positive": {
+                "en": "adult wearing opaque second-skin apparel with a smooth close-fitting silhouette",
+                "zh": "成年人物穿不透明弹力贴身服装，轮廓平整服帖"
+              },
+              "negative": {
+                "en": "transparent fabric, exposed skin, nudity",
+                "zh": "透明面料、大面积裸露、裸体"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingNsfwSilhouette-high-cut",
+              "label": "高衩连体衣廓形",
+              "description": "高腿线连体衣搭配不透明内衬与长袜",
+              "positive": {
+                "en": "adult wearing a high-cut fully lined bodysuit with opaque stockings",
+                "zh": "成年人物穿高腿线、内衬完整的连体衣并搭配不透明长袜"
+              },
+              "negative": {
+                "en": "exposed genitals, transparent fabric, nudity",
+                "zh": "裸露生殖器、透明面料、裸体"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingNsfwSilhouette-longline",
+              "label": "长线束身廓形",
+              "description": "胸衣向下延伸至腰胯，形成连续挺括线条",
+              "positive": {
+                "en": "adult wearing a longline structured corset extending from the bust to the hips",
+                "zh": "成年人物穿从胸线延伸至腰胯、线条挺括的长线束身衣"
+              },
+              "negative": {
+                "en": "short unstructured top with no shaping",
+                "zh": "短款且没有塑形结构的上衣"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "clothingNsfwFastening",
+          "label": "固定结构",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "clothingNsfwFastening-front-lacing",
+              "label": "正面交叉系带",
+              "description": "胸衣正面以规整交叉系带收合",
+              "positive": {
+                "en": "structured corset with neat crisscross front lacing",
+                "zh": "结构化胸衣正面以整齐交叉系带收合"
+              },
+              "negative": {
+                "en": "plain front with no lacing or fasteners",
+                "zh": "服装正面没有系带或固定件"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingNsfwFastening-side-buckles",
+              "label": "侧边调节扣",
+              "description": "腰侧或衣身侧边配有可调节金属扣",
+              "positive": {
+                "en": "garment with adjustable metal buckles along the sides",
+                "zh": "服装腰侧或衣身侧边配有可调节金属扣"
+              },
+              "negative": {
+                "en": "smooth sides without buckles or straps",
+                "zh": "服装侧边平整，没有扣件或束带"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingNsfwFastening-zip-front",
+              "label": "前中金属拉链",
+              "description": "服装前中有醒目的金属双向拉链",
+              "positive": {
+                "en": "full-coverage garment with a prominent two-way metal front zipper",
+                "zh": "全覆盖服装前中配有醒目的金属双向拉链"
+              },
+              "negative": {
+                "en": "hidden back closure with no front zipper",
+                "zh": "服装后方暗扣，前面没有拉链"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingNsfwFastening-ring-straps",
+              "label": "环扣连接束带",
+              "description": "皮革风束带通过金属环扣连接",
+              "positive": {
+                "en": "leather-look straps joined by polished metal ring hardware",
+                "zh": "皮革质感束带以抛光金属环扣连接"
+              },
+              "negative": {
+                "en": "plain unconnected straps without metal rings",
+                "zh": "束带彼此不连接且没有金属环扣"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "clothingNsfwFinish",
+          "label": "表面处理",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "clothingNsfwFinish-quilted",
+              "label": "菱格绗缝",
+              "description": "表面有整齐凸起的菱格绗缝纹理",
+              "positive": {
+                "en": "padded apparel with precise raised diamond quilting",
+                "zh": "服饰表面带整齐凸起的菱格绗缝纹理"
+              },
+              "negative": {
+                "en": "flat unquilted surface",
+                "zh": "表面平整，没有绗缝纹理"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingNsfwFinish-embossed",
+              "label": "压纹皮革",
+              "description": "皮革表面压有细密纹样",
+              "positive": {
+                "en": "embossed leather-look apparel with a subtle raised pattern",
+                "zh": "皮革质感服饰表面压有细密凸纹"
+              },
+              "negative": {
+                "en": "smooth plain surface without embossing",
+                "zh": "表面光滑素净，没有压纹"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingNsfwFinish-contrast-piping",
+              "label": "对比色包边",
+              "description": "深色服饰以亮色滚边勾勒剪裁线",
+              "positive": {
+                "en": "dark apparel outlined with contrasting glossy piping",
+                "zh": "深色服饰以对比亮色滚边勾勒剪裁线"
+              },
+              "negative": {
+                "en": "tonal edges without contrasting piping",
+                "zh": "服装边缘没有对比色滚边"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "clothingNsfwLayering",
+          "label": "叠穿方式",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "clothingNsfwLayering-harness-over-corset",
+              "label": "束带叠穿胸衣",
+              "description": "装饰束带穿在完整胸衣外层",
+              "positive": {
+                "en": "adult wearing decorative harness straps layered over a fully lined corset",
+                "zh": "成年人物在内衬完整的束身胸衣外叠穿装饰束带"
+              },
+              "negative": {
+                "en": "bare skin beneath straps, exposed breasts",
+                "zh": "束带下为裸露皮肤、裸露胸部"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingNsfwLayering-corset-over-shirt",
+              "label": "胸衣外搭衬衫",
+              "description": "结构胸衣外穿于合身衬衫或高领上衣",
+              "positive": {
+                "en": "adult wearing a structured corset layered over a fitted opaque shirt",
+                "zh": "成年人物在合身不透明衬衫或高领上衣外穿结构胸衣"
+              },
+              "negative": {
+                "en": "corset worn over bare torso",
+                "zh": "胸衣直接穿在裸露躯干上"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingNsfwLayering-coat-over-catsuit",
+              "label": "外套叠穿连体衣",
+              "description": "长外套搭配全覆盖紧身连体服",
+              "positive": {
+                "en": "adult wearing a dramatic long coat layered over a full-coverage fitted catsuit",
+                "zh": "成年人物以戏剧感长外套叠穿全覆盖贴身连体衣"
+              },
+              "negative": {
+                "en": "open coat with bare chest or exposed body",
+                "zh": "敞开外套并裸露胸部或身体"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingNsfwLayering-stockings-garters",
+              "label": "长袜与外穿吊袜带",
+              "description": "长袜外搭装饰性吊袜带与腰封",
+              "positive": {
+                "en": "adult wearing opaque stockings layered with decorative garter straps over a lined base garment",
+                "zh": "成年人物穿不透明长袜，并在内衬完整的底层服装外搭装饰吊袜带"
+              },
+              "negative": {
+                "en": "bare lower body, exposed genitals",
+                "zh": "下身裸露、裸露生殖器"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "clothingAdultCut",
+          "label": "性感剪裁",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "clothingAdultCut-side-slit",
+              "label": "侧开衩剪裁",
+              "description": "裙装侧边有适度开衩设计",
+              "positive": {
+                "en": "garment with a tasteful side slit in the skirt",
+                "zh": "裙装侧边采用得体的开衩剪裁"
+              },
+              "negative": {
+                "en": "closed skirt with no side slit",
+                "zh": "裙装侧边没有开衩"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingAdultCut-open-back",
+              "label": "露背剪裁",
+              "description": "上装或连衣裙背部采用开口设计",
+              "positive": {
+                "en": "garment with an elegant open-back cut",
+                "zh": "上装或连衣裙采用优雅的露背剪裁"
+              },
+              "negative": {
+                "en": "fully covered high-back design",
+                "zh": "服装采用完全遮盖的高背设计"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingAdultCut-sweetheart-neck",
+              "label": "心形领口",
+              "description": "胸前领缘形成柔和心形曲线",
+              "positive": {
+                "en": "garment with a softly shaped sweetheart neckline",
+                "zh": "服装领口呈柔和的心形曲线"
+              },
+              "negative": {
+                "en": "straight high neckline without a curved dip",
+                "zh": "服装为没有曲线凹口的平直高领"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingAdultCut-halter",
+              "label": "挂脖领口",
+              "description": "肩带绕颈固定并露出肩部线条",
+              "positive": {
+                "en": "garment with a halter neckline fastening behind the neck",
+                "zh": "服装采用绕颈固定、展现肩部线条的挂脖领口"
+              },
+              "negative": {
+                "en": "standard shoulder straps attached at both sides",
+                "zh": "服装采用两侧固定的常规肩带"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingAdultCut-wrap-front",
+              "label": "交叠裹身前襟",
+              "description": "前襟交叠并以腰带或系带固定",
+              "positive": {
+                "en": "garment with an overlapping wrap front secured at the waist",
+                "zh": "服装前襟交叠，并在腰部以腰带或系带固定"
+              },
+              "negative": {
+                "en": "closed straight front with no overlapping panels",
+                "zh": "服装前襟平直闭合，没有交叠衣片"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingAdultCut-lace-up-side",
+              "label": "侧边系带",
+              "description": "衣物侧缝以可见系带调整并装饰",
+              "positive": {
+                "en": "garment with decorative lace-up detailing along the side seams",
+                "zh": "服装侧缝带有可见的装饰性系带"
+              },
+              "negative": {
+                "en": "clean side seams without lacing",
+                "zh": "服装侧缝平整且没有系带"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "clothingAdultSet",
+          "label": "服装组合",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "clothingAdultSet-corset-stockings",
+              "label": "胸衣与长袜套装",
+              "description": "束身胸衣、腰封吊袜带和长袜协调成套",
+              "positive": {
+                "en": "adult wearing a coordinated corset, garter belt, and opaque stockings set",
+                "zh": "成年人物穿着搭配协调的束身胸衣、腰封吊袜带与不透明长袜套装"
+              },
+              "negative": {
+                "en": "bare torso, exposed breasts, exposed genitals",
+                "zh": "躯干裸露、裸露胸部、裸露生殖器"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingAdultSet-bra-briefs-garter",
+              "label": "文胸、内裤与吊袜带套装",
+              "description": "内衣三件套颜色与蕾丝细节统一",
+              "positive": {
+                "en": "adult wearing a matching bra, high-waisted briefs, garter belt, and stockings set",
+                "zh": "成年人物穿颜色与蕾丝细节统一的文胸、高腰内裤、吊袜带和长袜套装"
+              },
+              "negative": {
+                "en": "mismatched underwear, nudity, exposed genitals",
+                "zh": "内衣不成套、裸体、裸露生殖器"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingAdultSet-bodysuit-robe",
+              "label": "连体衣与罩袍套装",
+              "description": "贴身连体情趣衣外搭轻薄长罩袍",
+              "positive": {
+                "en": "adult wearing a fully lined lingerie bodysuit beneath a flowing open-front robe",
+                "zh": "成年人物在内衬完整的情趣连体衣外搭垂坠长罩袍"
+              },
+              "negative": {
+                "en": "bare body beneath an open robe, exposed breasts",
+                "zh": "敞开罩袍下身体裸露、裸露胸部"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingAdultSet-collar-cuffs",
+              "label": "颈圈与腕带搭配",
+              "description": "颈圈和腕带与全覆盖服装采用一致材质",
+              "positive": {
+                "en": "adult wearing a coordinated decorative collar and wrist cuffs with a fully covered outfit",
+                "zh": "成年人物穿全覆盖服装，并搭配材质统一的装饰颈圈与腕带"
+              },
+              "negative": {
+                "en": "bare chest, nudity, restraints attached to the body",
+                "zh": "胸部裸露、裸体、束缚物连接身体"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "clothingAdultNeckline",
+          "label": "服装领口",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "clothingAdultNeckline-plunge-mesh",
+              "label": "网纱拼接深V领",
+              "description": "深V轮廓由不透明衬片与网纱拼接保持遮盖",
+              "positive": {
+                "en": "adult garment with a deep V neckline filled with opaque mesh lining",
+                "zh": "成年人物服装采用深V领轮廓，并以不透明网纱衬片保持遮盖"
+              },
+              "negative": {
+                "en": "exposed cleavage, transparent unlined neckline",
+                "zh": "明显裸露胸沟、领口透明且没有内衬"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingAdultNeckline-strapless-sweetheart",
+              "label": "抹胸心形领",
+              "description": "无肩带心形领胸衣具有完整内衬",
+              "positive": {
+                "en": "adult wearing a fully lined strapless sweetheart-neckline corset",
+                "zh": "成年人物穿着内衬完整的无肩带心形领束身胸衣"
+              },
+              "negative": {
+                "en": "exposed breasts, wardrobe malfunction, nudity",
+                "zh": "裸露胸部、走光、裸体"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingAdultNeckline-halter-cutout",
+              "label": "挂脖镂空领",
+              "description": "挂脖领以布料镂空构成装饰，胸部保持遮盖",
+              "positive": {
+                "en": "adult garment with a halter neckline and decorative cutouts over fully covered panels",
+                "zh": "成年人物服装采用挂脖领与装饰镂空，胸部由完整衣片遮盖"
+              },
+              "negative": {
+                "en": "exposed breasts, unlined cutouts over intimate areas",
+                "zh": "裸露胸部、私密部位镂空且无内衬"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingAdultNeckline-high-collar",
+              "label": "高领贴身剪裁",
+              "description": "高领设计与贴身衣身形成克制反差",
+              "positive": {
+                "en": "adult wearing a fitted high-neck lingerie bodysuit with opaque coverage",
+                "zh": "成年人物穿着高领贴身剪裁、遮盖完整的情趣连体衣"
+              },
+              "negative": {
+                "en": "transparent bodice, exposed chest",
+                "zh": "上身透明、胸部裸露"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "clothingAdultTrim",
+          "label": "服装饰边",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "clothingAdultTrim-feather",
+              "label": "羽饰滚边",
+              "description": "羽毛饰边只点缀袖口或衣摆",
+              "positive": {
+                "en": "adult lingerie accented with feather trim along cuffs and hem",
+                "zh": "成年人物情趣服装仅在袖口与下摆点缀羽毛饰边"
+              },
+              "negative": {
+                "en": "full feather costume obscuring garment structure",
+                "zh": "羽毛完全覆盖服装结构的整套表演服"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingAdultTrim-satin-bow",
+              "label": "缎带蝴蝶结",
+              "description": "肩带、腰侧或胸衣中部装饰小型缎带结",
+              "positive": {
+                "en": "adult lingerie finished with small satin bows at the straps and waist",
+                "zh": "成年人物情趣服装在肩带与腰侧饰有小型缎带结"
+              },
+              "negative": {
+                "en": "oversized childish bows, juvenile styling",
+                "zh": "夸张幼态蝴蝶结、幼童化造型"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingAdultTrim-contrast-lace",
+              "label": "对比色蕾丝边",
+              "description": "蕾丝边与主面料形成鲜明色彩对比",
+              "positive": {
+                "en": "adult lingerie with contrasting lace edging against the main fabric",
+                "zh": "成年人物情趣服装以对比色蕾丝边衬托主体面料"
+              },
+              "negative": {
+                "en": "plain edges with no lace trim",
+                "zh": "服装边缘没有蕾丝饰边"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingAdultTrim-decorative-lacing",
+              "label": "装饰交叉系带",
+              "description": "系带作为闭合或装饰细节，底层仍完整遮盖",
+              "positive": {
+                "en": "adult garment with decorative crisscross lacing over fully covered panels",
+                "zh": "成年人物服装在完整遮盖的衣片上加入装饰性交叉系带"
+              },
+              "negative": {
+                "en": "open lacing that exposes intimate areas",
+                "zh": "系带敞开并裸露私密部位"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "clothingAdultSilhouette",
+          "label": "服装廓形",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "clothingAdultSilhouette-bodycon",
+              "label": "贴身曲线剪裁",
+              "description": "弹力不透明面料贴合身形但覆盖完整",
+              "positive": {
+                "en": "adult wearing an opaque bodycon garment with a close sculpted fit",
+                "zh": "成年人物穿不透明、贴合身形但遮盖完整的曲线剪裁服装"
+              },
+              "negative": {
+                "en": "transparent fabric, exposed intimate areas",
+                "zh": "透明面料、私密部位裸露"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingAdultSilhouette-empire-waist",
+              "label": "高腰娃娃裙廓形",
+              "description": "胸下高腰线连接轻柔外扩裙摆",
+              "positive": {
+                "en": "adult wearing a babydoll silhouette with an empire waist and softly flared skirt",
+                "zh": "成年人物穿胸下高腰线、裙摆轻柔外扩的娃娃裙廓形服装"
+              },
+              "negative": {
+                "en": "juvenile childlike styling, school uniform details",
+                "zh": "幼童化造型、校服元素"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingAdultSilhouette-longline-corset",
+              "label": "长线胸衣廓形",
+              "description": "胸衣向下延伸至胯部并搭配不透明底裤",
+              "positive": {
+                "en": "adult wearing a longline lingerie corset extending to the hips with opaque matching bottoms",
+                "zh": "成年人物穿延伸至胯部的长线情趣胸衣，并搭配不透明同款下装"
+              },
+              "negative": {
+                "en": "exposed genitals, incomplete outfit",
+                "zh": "裸露生殖器、服装不完整"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingAdultSilhouette-peplum-corset",
+              "label": "束身胸衣与短裙摆",
+              "description": "收腰胸衣下缘连接短而外扩的裙摆饰片",
+              "positive": {
+                "en": "adult wearing a cinched corset with a short flared peplum over opaque bottoms",
+                "zh": "成年人物穿收腰束身胸衣，胸衣下缘带外扩短裙摆并搭配不透明下装"
+              },
+              "negative": {
+                "en": "bare lower body, exposed genitals",
+                "zh": "下身裸露、裸露生殖器"
+              },
+              "exampleImage": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clothing-eccentric-group",
+      "title": "时尚",
+      "dimensions": [
+        {
+          "id": "clothingEccentricSilhouette",
+          "label": "前卫廓形",
+          "options": [
+            {
+              "id": "clothingEccentricSilhouette-sculptural",
+              "label": "雕塑感廓形",
+              "description": "衣物轮廓呈现不对称的立体体块",
+              "positive": {
+                "en": "wearing sculptural clothing with an asymmetrical three-dimensional silhouette",
+                "zh": "穿轮廓不对称、具有立体体块感的雕塑式服装"
+              },
+              "negative": {
+                "en": "conventional symmetrical fitted silhouette",
+                "zh": "服装为常规对称合身廓形"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingEccentricSilhouette-oversized",
+              "label": "超大体积廓形",
+              "description": "服装以明显超比例体积形成夸张外轮廓",
+              "positive": {
+                "en": "wearing oversized garments with exaggerated volume",
+                "zh": "穿以超比例体积形成夸张外轮廓的服装"
+              },
+              "negative": {
+                "en": "neatly fitted clothing following the body outline",
+                "zh": "服装合身并贴合身体外轮廓"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingEccentricSilhouette-trailing",
+              "label": "不对称拖尾",
+              "description": "服装一侧带有明显长短差异的拖尾",
+              "positive": {
+                "en": "garment with an asymmetrical trailing panel extending from one side",
+                "zh": "服装一侧延伸出长短不对称的拖尾衣片"
+              },
+              "negative": {
+                "en": "even hemline with no trailing panels",
+                "zh": "服装下摆整齐且没有拖尾衣片"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingEccentricSilhouette-cocoon",
+              "label": "茧形廓形",
+              "description": "肩部和下摆收窄、中段宽阔的茧形外轮廓",
+              "positive": {
+                "en": "wearing a cocoon-shaped garment with a rounded voluminous middle",
+                "zh": "穿中段宽阔、肩部与下摆收窄的茧形廓形服装"
+              },
+              "negative": {
+                "en": "straight narrow silhouette with no rounded volume",
+                "zh": "服装为没有圆润体积的窄直廓形"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingEccentricSilhouette-peplum-volume",
+              "label": "放射式裙摆",
+              "description": "腰部向外放射出夸张的层叠裙摆",
+              "positive": {
+                "en": "garment with an exaggerated radiating peplum extending from the waist",
+                "zh": "服装腰部向外放射出夸张的层叠裙摆"
+              },
+              "negative": {
+                "en": "smooth fitted waist with no flared panels",
+                "zh": "腰部合身平顺，没有外扩衣片"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingEccentricSilhouette-asymmetric-drape",
+              "label": "偏置垂坠廓形",
+              "description": "垂坠衣料集中在身体一侧形成不平衡外形",
+              "positive": {
+                "en": "wearing a garment with asymmetric draping concentrated on one side",
+                "zh": "穿垂坠衣料集中在身体一侧的不对称廓形服装"
+              },
+              "negative": {
+                "en": "evenly balanced draping on both sides",
+                "zh": "服装两侧垂坠分布均衡"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingEccentricSilhouette-geometric",
+              "label": "几何硬廓形",
+              "description": "外轮廓由清晰折角和几何体块构成",
+              "positive": {
+                "en": "wearing clothing with a sharply faceted geometric silhouette",
+                "zh": "穿外轮廓由清晰折角与几何体块构成的服装"
+              },
+              "negative": {
+                "en": "soft rounded silhouette without angular forms",
+                "zh": "服装轮廓柔和圆润，没有锐利几何形态"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "clothingEccentricStructure",
+          "label": "夸张结构",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "clothingEccentricStructure-structured-panels",
+              "label": "外凸结构衣片",
+              "description": "硬挺衣片从服装轮廓向外延伸",
+              "positive": {
+                "en": "outward-projecting structured panels integrated into the garment",
+                "zh": "服装结合向外凸出的硬挺结构衣片"
+              },
+              "negative": {
+                "en": "soft flat fabric without projecting structures",
+                "zh": "面料柔软平整，没有外凸结构"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingEccentricStructure-layered-collars",
+              "label": "层叠夸张领型",
+              "description": "领部由多层不同比例的结构组合",
+              "positive": {
+                "en": "wearing an exaggerated collar built from multiple layered forms",
+                "zh": "穿由多层不同形态组合而成的夸张领型"
+              },
+              "negative": {
+                "en": "simple flat collar with no layered construction",
+                "zh": "领部为没有层叠结构的简洁平领"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingEccentricStructure-detachable-panels",
+              "label": "可拆卸外层衣片",
+              "description": "服装配有明显独立的外层装饰衣片",
+              "positive": {
+                "en": "garment built with detachable-looking outer panels layered over the base",
+                "zh": "服装基础层外搭有层次分明、可拆式外层衣片"
+              },
+              "negative": {
+                "en": "single continuous garment without separate outer panels",
+                "zh": "服装为没有独立外层衣片的连续结构"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingEccentricStructure-sculpted-shoulders",
+              "label": "雕塑肩部结构",
+              "description": "肩部采用立体隆起或延伸的硬挺结构",
+              "positive": {
+                "en": "garment with sculpted raised shoulder structures extending beyond the natural shoulder line",
+                "zh": "服装肩部带有超出自然肩线的立体隆起或延伸结构"
+              },
+              "negative": {
+                "en": "natural soft shoulder line with no structured extensions",
+                "zh": "肩线自然柔软，没有外延结构"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingEccentricStructure-pleated-architecture",
+              "label": "建筑感褶裥",
+              "description": "褶裥形成清晰折面与建筑般的层次",
+              "positive": {
+                "en": "architectural pleats forming crisp folded planes in the garment",
+                "zh": "服装褶裥形成清晰折面与建筑般的立体层次"
+              },
+              "negative": {
+                "en": "soft gathers without crisp structured folds",
+                "zh": "服装只有柔软抽褶，没有硬挺折面"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingEccentricStructure-fringe",
+              "label": "超长流苏结构",
+              "description": "衣片边缘垂下长流苏并形成动态层次",
+              "positive": {
+                "en": "garment finished with unusually long layered fringe panels",
+                "zh": "服装边缘饰有超长、多层次的垂坠流苏"
+              },
+              "negative": {
+                "en": "clean garment edges without fringe",
+                "zh": "服装边缘整洁，没有流苏装饰"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "clothingEccentricMix",
+          "label": "非日常混搭",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "clothingEccentricMix-utility-evening",
+              "label": "机能与礼服混搭",
+              "description": "将实用机能口袋与礼服式面料组合",
+              "positive": {
+                "en": "unconventional outfit mixing utility pockets with formal eveningwear fabrics",
+                "zh": "服装将实用机能口袋与礼服式面料进行非日常混搭"
+              },
+              "negative": {
+                "en": "single consistent casual or formal clothing style",
+                "zh": "服装保持单一统一的休闲或正式风格"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingEccentricMix-sport-couture",
+              "label": "运动与高级时装混搭",
+              "description": "运动元素与精致高级时装剪裁并置",
+              "positive": {
+                "en": "avant-garde outfit combining sportswear details with couture tailoring",
+                "zh": "服装将运动细节与高级时装剪裁前卫并置"
+              },
+              "negative": {
+                "en": "ordinary sportswear without couture elements",
+                "zh": "服装为没有高级时装元素的普通运动装"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingEccentricMix-tailoring-knit",
+              "label": "正装与针织混搭",
+              "description": "挺括西装剪裁与手工感针织块面并置",
+              "positive": {
+                "en": "avant-garde outfit combining sharp tailoring with hand-knit panels",
+                "zh": "服装将挺括正装剪裁与手工感针织块面并置"
+              },
+              "negative": {
+                "en": "uniformly tailored suit without knit elements",
+                "zh": "服装为没有针织元素的统一西装剪裁"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingEccentricMix-transparent-denim",
+              "label": "牛仔与轻纱混搭",
+              "description": "粗犷牛仔衣片与轻柔薄纱叠穿",
+              "positive": {
+                "en": "unconventional outfit layering rugged denim panels with airy sheer overlay",
+                "zh": "服装将粗犷牛仔衣片与轻柔薄纱进行非日常叠搭"
+              },
+              "negative": {
+                "en": "single-material denim outfit without layered contrast",
+                "zh": "服装为没有材质对比叠搭的单一牛仔造型"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingEccentricMix-formal-workwear",
+              "label": "礼服与工装混搭",
+              "description": "礼服式裙摆与工装口袋及扣带组合",
+              "positive": {
+                "en": "avant-garde ensemble mixing formal gown fabric with workwear pockets and straps",
+                "zh": "服装将礼服面料与工装口袋、扣带前卫混搭"
+              },
+              "negative": {
+                "en": "conventional formal gown without utility details",
+                "zh": "服装为没有机能细节的常规礼服"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clothingEccentricMix-vintage-techwear",
+              "label": "复古与科技机能混搭",
+              "description": "古典装饰与现代机能面料和扣件并置",
+              "positive": {
+                "en": "unconventional outfit combining vintage ornament with technical fabric and hardware",
+                "zh": "服装将复古装饰与科技面料、机能扣件并置"
+              },
+              "negative": {
+                "en": "purely vintage outfit without technical elements",
+                "zh": "服装为没有科技元素的纯复古造型"
+              },
+              "exampleImage": null
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3988 @@
+{
+  "id": "avatar",
+  "label": "头像",
+  "description": "浏览并选择头像特征。",
+  "draft": false,
+  "groups": [
+    {
+      "id": "face-group",
+      "title": "脸部轮廓",
+      "dimensions": [
+        {
+          "id": "face",
+          "label": "脸形",
+          "options": [
+            {
+              "id": "face-oval",
+              "label": "椭圆脸",
+              "description": "比例均衡，轮廓柔和",
+              "positive": {
+                "en": "oval face",
+                "zh": "椭圆脸，比例均衡，轮廓柔和"
+              },
+              "negative": {
+                "en": "square face with a defined jawline, heart-shaped face with a tapered chin, round face with soft contours, elongated face, diamond-shaped face with prominent cheekbones, oblong face with a defined jaw, inverted triangle face shape",
+                "zh": "方形脸、心形脸、圆脸、长形脸、菱形脸、长方脸、倒三角脸"
+              },
+              "exampleImage": "images/avatar/face-oval.png"
+            },
+            {
+              "id": "face-square",
+              "label": "方形脸",
+              "description": "下颌清晰，轮廓有力量",
+              "positive": {
+                "en": "square face with a defined jawline",
+                "zh": "方形脸，下颌清晰，轮廓有力量"
+              },
+              "negative": {
+                "en": "oval face, heart-shaped face with a tapered chin, round face with soft contours, elongated face, diamond-shaped face with prominent cheekbones, oblong face with a defined jaw, inverted triangle face shape",
+                "zh": "椭圆脸、心形脸、圆脸、长形脸、菱形脸、长方脸、倒三角脸"
+              },
+              "exampleImage": "images/avatar/face-square-sketch.png"
+            },
+            {
+              "id": "face-heart",
+              "label": "心形脸",
+              "description": "额头较宽，下巴收窄",
+              "positive": {
+                "en": "heart-shaped face with a tapered chin",
+                "zh": "心形脸，额头较宽，下巴收窄"
+              },
+              "negative": {
+                "en": "oval face, square face with a defined jawline, round face with soft contours, elongated face, diamond-shaped face with prominent cheekbones, oblong face with a defined jaw, inverted triangle face shape",
+                "zh": "椭圆脸、方形脸、圆脸、长形脸、菱形脸、长方脸、倒三角脸"
+              },
+              "exampleImage": "images/avatar/face-heart-sketch.png"
+            },
+            {
+              "id": "face-round",
+              "label": "圆脸",
+              "description": "脸部线条圆润饱满",
+              "positive": {
+                "en": "round face with soft contours",
+                "zh": "圆脸，脸部线条圆润饱满"
+              },
+              "negative": {
+                "en": "oval face, square face with a defined jawline, heart-shaped face with a tapered chin, elongated face, diamond-shaped face with prominent cheekbones, oblong face with a defined jaw, inverted triangle face shape",
+                "zh": "椭圆脸、方形脸、心形脸、长形脸、菱形脸、长方脸、倒三角脸"
+              },
+              "exampleImage": "images/avatar/face-round-sketch.png"
+            },
+            {
+              "id": "face-long",
+              "label": "长形脸",
+              "description": "纵向比例修长",
+              "positive": {
+                "en": "elongated face",
+                "zh": "长形脸，纵向比例修长"
+              },
+              "negative": {
+                "en": "oval face, square face with a defined jawline, heart-shaped face with a tapered chin, round face with soft contours, diamond-shaped face with prominent cheekbones, oblong face with a defined jaw, inverted triangle face shape",
+                "zh": "椭圆脸、方形脸、心形脸、圆脸、菱形脸、长方脸、倒三角脸"
+              },
+              "exampleImage": "images/avatar/face-long-sketch.png"
+            },
+            {
+              "id": "face-diamond",
+              "label": "菱形脸",
+              "description": "颧骨突出，额头与下巴较窄",
+              "positive": {
+                "en": "diamond-shaped face with prominent cheekbones",
+                "zh": "菱形脸，颧骨突出，额头与下巴较窄"
+              },
+              "negative": {
+                "en": "oval face, square face with a defined jawline, heart-shaped face with a tapered chin, round face with soft contours, elongated face, oblong face with a defined jaw, inverted triangle face shape",
+                "zh": "椭圆脸、方形脸、心形脸、圆脸、长形脸、长方脸、倒三角脸"
+              },
+              "exampleImage": "images/avatar/face-diamond-sketch.png"
+            },
+            {
+              "id": "face-oblong",
+              "label": "长方脸",
+              "description": "脸长明显，下颌轮廓分明",
+              "positive": {
+                "en": "oblong face with a defined jaw",
+                "zh": "长方脸，脸长明显，下颌轮廓分明"
+              },
+              "negative": {
+                "en": "oval face, square face with a defined jawline, heart-shaped face with a tapered chin, round face with soft contours, elongated face, diamond-shaped face with prominent cheekbones, inverted triangle face shape",
+                "zh": "椭圆脸、方形脸、心形脸、圆脸、长形脸、菱形脸、倒三角脸"
+              },
+              "exampleImage": "images/avatar/face-oblong-sketch.png"
+            },
+            {
+              "id": "face-triangle",
+              "label": "倒三角脸",
+              "description": "额头较宽，下颌收窄",
+              "positive": {
+                "en": "inverted triangle face shape",
+                "zh": "倒三角脸，额头较宽，下颌收窄"
+              },
+              "negative": {
+                "en": "oval face, square face with a defined jawline, heart-shaped face with a tapered chin, round face with soft contours, elongated face, diamond-shaped face with prominent cheekbones, oblong face with a defined jaw",
+                "zh": "椭圆脸、方形脸、心形脸、圆脸、长形脸、菱形脸、长方脸"
+              },
+              "exampleImage": "images/avatar/face-triangle-sketch.png"
+            }
+          ]
+        },
+        {
+          "id": "faceProportion",
+          "label": "面部比例",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "proportion-delicate",
+              "label": "精致小脸",
+              "description": "五官集中，脸部整体比例小巧",
+              "positive": {
+                "en": "delicate small face with compact facial proportions",
+                "zh": "精致小脸，五官集中，脸部整体比例小巧"
+              },
+              "negative": {
+                "en": "balanced facial proportions with harmonious feature spacing, mature facial proportions with defined structure, youthful facial proportions with large eyes and a short chin, broad facial proportions with widely balanced features, narrow elongated facial proportions",
+                "zh": "标准比例、成熟比例、幼态比例、宽脸比例、窄脸比例"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "proportion-balanced",
+              "label": "标准比例",
+              "description": "三庭五眼均衡，五官分布协调",
+              "positive": {
+                "en": "balanced facial proportions with harmonious feature spacing",
+                "zh": "标准比例，三庭五眼均衡，五官分布协调"
+              },
+              "negative": {
+                "en": "delicate small face with compact facial proportions, mature facial proportions with defined structure, youthful facial proportions with large eyes and a short chin, broad facial proportions with widely balanced features, narrow elongated facial proportions",
+                "zh": "精致小脸、成熟比例、幼态比例、宽脸比例、窄脸比例"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "proportion-mature",
+              "label": "成熟比例",
+              "description": "眉眼与下颌比例更稳重立体",
+              "positive": {
+                "en": "mature facial proportions with defined structure",
+                "zh": "成熟比例，眉眼与下颌比例更稳重立体"
+              },
+              "negative": {
+                "en": "delicate small face with compact facial proportions, balanced facial proportions with harmonious feature spacing, youthful facial proportions with large eyes and a short chin, broad facial proportions with widely balanced features, narrow elongated facial proportions",
+                "zh": "精致小脸、标准比例、幼态比例、宽脸比例、窄脸比例"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "proportion-youthful",
+              "label": "幼态比例",
+              "description": "眼睛偏大，下巴短，脸部重心偏低",
+              "positive": {
+                "en": "youthful facial proportions with large eyes and a short chin",
+                "zh": "幼态比例，眼睛偏大，下巴短，脸部重心偏低"
+              },
+              "negative": {
+                "en": "delicate small face with compact facial proportions, balanced facial proportions with harmonious feature spacing, mature facial proportions with defined structure, broad facial proportions with widely balanced features, narrow elongated facial proportions",
+                "zh": "精致小脸、标准比例、成熟比例、宽脸比例、窄脸比例"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "proportion-wide",
+              "label": "宽脸比例",
+              "description": "面部横向较宽，五官分布舒展",
+              "positive": {
+                "en": "broad facial proportions with widely balanced features",
+                "zh": "宽脸比例，面部横向较宽，五官分布舒展"
+              },
+              "negative": {
+                "en": "delicate small face with compact facial proportions, balanced facial proportions with harmonious feature spacing, mature facial proportions with defined structure, youthful facial proportions with large eyes and a short chin, narrow elongated facial proportions",
+                "zh": "精致小脸、标准比例、成熟比例、幼态比例、窄脸比例"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "proportion-narrow",
+              "label": "窄脸比例",
+              "description": "面部横向收窄，轮廓显得修长",
+              "positive": {
+                "en": "narrow elongated facial proportions",
+                "zh": "窄脸比例，面部横向收窄，轮廓显得修长"
+              },
+              "negative": {
+                "en": "delicate small face with compact facial proportions, balanced facial proportions with harmonious feature spacing, mature facial proportions with defined structure, youthful facial proportions with large eyes and a short chin, broad facial proportions with widely balanced features",
+                "zh": "精致小脸、标准比例、成熟比例、幼态比例、宽脸比例"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "forehead",
+          "label": "额头",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "forehead-low",
+              "label": "窄额头",
+              "description": "额头横向较窄，发际线靠下",
+              "positive": {
+                "en": "narrow forehead with a low hairline",
+                "zh": "窄额头，额头横向较窄，发际线靠下"
+              },
+              "negative": {
+                "en": "broad open forehead, sloped forehead receding gently backward, smooth rounded forehead, subtle horizontal forehead lines",
+                "zh": "宽额头、后倾额头、圆润额头、额头细纹"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "forehead-wide",
+              "label": "宽额头",
+              "description": "额头开阔，横向宽度明显",
+              "positive": {
+                "en": "broad open forehead",
+                "zh": "宽额头，额头开阔，横向宽度明显"
+              },
+              "negative": {
+                "en": "narrow forehead with a low hairline, sloped forehead receding gently backward, smooth rounded forehead, subtle horizontal forehead lines",
+                "zh": "窄额头、后倾额头、圆润额头、额头细纹"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "forehead-sloped",
+              "label": "后倾额头",
+              "description": "额头侧面线条向后倾斜",
+              "positive": {
+                "en": "sloped forehead receding gently backward",
+                "zh": "后倾额头，额头侧面线条向后倾斜"
+              },
+              "negative": {
+                "en": "narrow forehead with a low hairline, broad open forehead, smooth rounded forehead, subtle horizontal forehead lines",
+                "zh": "窄额头、宽额头、圆润额头、额头细纹"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "forehead-rounded",
+              "label": "圆润额头",
+              "description": "额头弧面平滑，线条柔和",
+              "positive": {
+                "en": "smooth rounded forehead",
+                "zh": "圆润额头，额头弧面平滑，线条柔和"
+              },
+              "negative": {
+                "en": "narrow forehead with a low hairline, broad open forehead, sloped forehead receding gently backward, subtle horizontal forehead lines",
+                "zh": "窄额头、宽额头、后倾额头、额头细纹"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "forehead-furrow",
+              "label": "额头细纹",
+              "description": "额头有浅浅横向纹理，显露表情感",
+              "positive": {
+                "en": "subtle horizontal forehead lines",
+                "zh": "额头细纹，额头有浅浅横向纹理，显露表情感"
+              },
+              "negative": {
+                "en": "narrow forehead with a low hairline, broad open forehead, sloped forehead receding gently backward, smooth rounded forehead",
+                "zh": "窄额头、宽额头、后倾额头、圆润额头"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "cheekbone",
+          "label": "颧骨与面颊",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "cheekbone-soft",
+              "label": "柔和颧骨",
+              "description": "颧骨不突出，面中线条圆润",
+              "positive": {
+                "en": "softly contoured low cheekbones",
+                "zh": "柔和颧骨，颧骨不突出，面中线条圆润"
+              },
+              "negative": {
+                "en": "high prominent cheekbones with sculpted midface, wide cheekbones creating a strong facial silhouette, full rounded cheeks with soft volume, hollow cheeks beneath prominent cheekbones",
+                "zh": "高颧骨、宽颧骨、饱满面颊、凹陷面颊"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "cheekbone-high",
+              "label": "高颧骨",
+              "description": "颧骨位置偏高，面部轮廓立体",
+              "positive": {
+                "en": "high prominent cheekbones with sculpted midface",
+                "zh": "高颧骨，颧骨位置偏高，面部轮廓立体"
+              },
+              "negative": {
+                "en": "softly contoured low cheekbones, wide cheekbones creating a strong facial silhouette, full rounded cheeks with soft volume, hollow cheeks beneath prominent cheekbones",
+                "zh": "柔和颧骨、宽颧骨、饱满面颊、凹陷面颊"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "cheekbone-wide",
+              "label": "宽颧骨",
+              "description": "面中横向宽度明显，轮廓有张力",
+              "positive": {
+                "en": "wide cheekbones creating a strong facial silhouette",
+                "zh": "宽颧骨，面中横向宽度明显，轮廓有张力"
+              },
+              "negative": {
+                "en": "softly contoured low cheekbones, high prominent cheekbones with sculpted midface, full rounded cheeks with soft volume, hollow cheeks beneath prominent cheekbones",
+                "zh": "柔和颧骨、高颧骨、饱满面颊、凹陷面颊"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "cheek-full",
+              "label": "饱满面颊",
+              "description": "脸颊肉感充足，面部显得柔软",
+              "positive": {
+                "en": "full rounded cheeks with soft volume",
+                "zh": "饱满面颊，脸颊肉感充足，面部显得柔软"
+              },
+              "negative": {
+                "en": "softly contoured low cheekbones, high prominent cheekbones with sculpted midface, wide cheekbones creating a strong facial silhouette, hollow cheeks beneath prominent cheekbones",
+                "zh": "柔和颧骨、高颧骨、宽颧骨、凹陷面颊"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "cheek-hollow",
+              "label": "凹陷面颊",
+              "description": "颧骨下方内收，面部显得清瘦",
+              "positive": {
+                "en": "hollow cheeks beneath prominent cheekbones",
+                "zh": "凹陷面颊，颧骨下方内收，面部显得清瘦"
+              },
+              "negative": {
+                "en": "softly contoured low cheekbones, high prominent cheekbones with sculpted midface, wide cheekbones creating a strong facial silhouette, full rounded cheeks with soft volume",
+                "zh": "柔和颧骨、高颧骨、宽颧骨、饱满面颊"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "jawline",
+          "label": "下颌线",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "jaw-soft",
+              "label": "柔和下颌",
+              "description": "下颌角圆钝，轮廓过渡自然",
+              "positive": {
+                "en": "soft rounded jawline with smooth transitions",
+                "zh": "柔和下颌，下颌角圆钝，轮廓过渡自然"
+              },
+              "negative": {
+                "en": "defined sharp jawline, broad strong lower jaw, tapered jaw narrowing toward the chin",
+                "zh": "清晰下颌、宽下颌、收窄下颌"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "jaw-defined",
+              "label": "清晰下颌",
+              "description": "下颌线条利落，边界清楚",
+              "positive": {
+                "en": "defined sharp jawline",
+                "zh": "清晰下颌，下颌线条利落，边界清楚"
+              },
+              "negative": {
+                "en": "soft rounded jawline with smooth transitions, broad strong lower jaw, tapered jaw narrowing toward the chin",
+                "zh": "柔和下颌、宽下颌、收窄下颌"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "jaw-wide",
+              "label": "宽下颌",
+              "description": "下颌横向宽，脸部底部有力量感",
+              "positive": {
+                "en": "broad strong lower jaw",
+                "zh": "宽下颌，下颌横向宽，脸部底部有力量感"
+              },
+              "negative": {
+                "en": "soft rounded jawline with smooth transitions, defined sharp jawline, tapered jaw narrowing toward the chin",
+                "zh": "柔和下颌、清晰下颌、收窄下颌"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "jaw-tapered",
+              "label": "收窄下颌",
+              "description": "下颌向下巴逐渐收窄",
+              "positive": {
+                "en": "tapered jaw narrowing toward the chin",
+                "zh": "收窄下颌，下颌向下巴逐渐收窄"
+              },
+              "negative": {
+                "en": "soft rounded jawline with smooth transitions, defined sharp jawline, broad strong lower jaw",
+                "zh": "柔和下颌、清晰下颌、宽下颌"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "chin",
+          "label": "下巴",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "chin-round",
+              "label": "圆下巴",
+              "description": "下巴短圆，轮廓可爱柔和",
+              "positive": {
+                "en": "short rounded chin",
+                "zh": "圆下巴，下巴短圆，轮廓可爱柔和"
+              },
+              "negative": {
+                "en": "pointed tapered chin, elongated chin, subtle cleft in the chin, square chin with a broad flat lower contour, slightly recessed chin in profile",
+                "zh": "尖下巴、长下巴、下巴浅沟、方形下巴、后缩下巴"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "chin-pointed",
+              "label": "尖下巴",
+              "description": "下巴向前下方收尖",
+              "positive": {
+                "en": "pointed tapered chin",
+                "zh": "尖下巴，下巴向前下方收尖"
+              },
+              "negative": {
+                "en": "short rounded chin, elongated chin, subtle cleft in the chin, square chin with a broad flat lower contour, slightly recessed chin in profile",
+                "zh": "圆下巴、长下巴、下巴浅沟、方形下巴、后缩下巴"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "chin-long",
+              "label": "长下巴",
+              "description": "下巴纵向比例偏长",
+              "positive": {
+                "en": "elongated chin",
+                "zh": "长下巴，下巴纵向比例偏长"
+              },
+              "negative": {
+                "en": "short rounded chin, pointed tapered chin, subtle cleft in the chin, square chin with a broad flat lower contour, slightly recessed chin in profile",
+                "zh": "圆下巴、尖下巴、下巴浅沟、方形下巴、后缩下巴"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "chin-cleft",
+              "label": "下巴浅沟",
+              "description": "下巴中央有不明显的浅凹",
+              "positive": {
+                "en": "subtle cleft in the chin",
+                "zh": "下巴浅沟，下巴中央有不明显的浅凹"
+              },
+              "negative": {
+                "en": "short rounded chin, pointed tapered chin, elongated chin, square chin with a broad flat lower contour, slightly recessed chin in profile",
+                "zh": "圆下巴、尖下巴、长下巴、方形下巴、后缩下巴"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "chin-square",
+              "label": "方形下巴",
+              "description": "下巴底部较平，下颌衔接有力",
+              "positive": {
+                "en": "square chin with a broad flat lower contour",
+                "zh": "方形下巴，下巴底部较平，下颌衔接有力"
+              },
+              "negative": {
+                "en": "short rounded chin, pointed tapered chin, elongated chin, subtle cleft in the chin, slightly recessed chin in profile",
+                "zh": "圆下巴、尖下巴、长下巴、下巴浅沟、后缩下巴"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "chin-recessed",
+              "label": "后缩下巴",
+              "description": "下巴向后收，侧面轮廓较含蓄",
+              "positive": {
+                "en": "slightly recessed chin in profile",
+                "zh": "后缩下巴，下巴向后收，侧面轮廓较含蓄"
+              },
+              "negative": {
+                "en": "short rounded chin, pointed tapered chin, elongated chin, subtle cleft in the chin, square chin with a broad flat lower contour",
+                "zh": "圆下巴、尖下巴、长下巴、下巴浅沟、方形下巴"
+              },
+              "exampleImage": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "brows-group",
+      "title": "眉毛",
+      "dimensions": [
+        {
+          "id": "brows",
+          "label": "眉形",
+          "options": [
+            {
+              "id": "brow-arch",
+              "label": "柔和弯眉",
+              "description": "眉峰自然，气质亲和",
+              "positive": {
+                "en": "softly arched eyebrows",
+                "zh": "柔和弯眉，眉峰自然，气质亲和"
+              },
+              "negative": {
+                "en": "straight eyebrows, thick full eyebrows",
+                "zh": "平直眉、浓密眉"
+              },
+              "exampleImage": "images/avatar/brow-arch-sketch.png"
+            },
+            {
+              "id": "brow-straight",
+              "label": "平直眉",
+              "description": "眉形简洁，神态冷静",
+              "positive": {
+                "en": "straight eyebrows",
+                "zh": "平直眉，眉形简洁，神态冷静"
+              },
+              "negative": {
+                "en": "softly arched eyebrows, thick full eyebrows, thin arched eyebrows",
+                "zh": "柔和弯眉、浓密眉、细弯眉"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "brow-thick",
+              "label": "浓密眉",
+              "description": "眉毛粗而有存在感",
+              "positive": {
+                "en": "thick full eyebrows",
+                "zh": "浓密眉，眉毛粗而有存在感"
+              },
+              "negative": {
+                "en": "softly arched eyebrows, straight eyebrows, thin arched eyebrows, sharply angled eyebrows",
+                "zh": "柔和弯眉、平直眉、细弯眉、锐利眉峰"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "brow-thin",
+              "label": "细弯眉",
+              "description": "眉形纤细，弧度明显",
+              "positive": {
+                "en": "thin arched eyebrows",
+                "zh": "细弯眉，眉形纤细，弧度明显"
+              },
+              "negative": {
+                "en": "straight eyebrows, thick full eyebrows, sharply angled eyebrows, gently rounded eyebrows with a smooth arch",
+                "zh": "平直眉、浓密眉、锐利眉峰、圆弧眉"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "brow-angular",
+              "label": "锐利眉峰",
+              "description": "眉峰清楚，眉尾利落",
+              "positive": {
+                "en": "sharply angled eyebrows",
+                "zh": "锐利眉峰，眉峰清楚，眉尾利落"
+              },
+              "negative": {
+                "en": "thick full eyebrows, thin arched eyebrows, gently rounded eyebrows with a smooth arch, naturally sparse softly defined eyebrows",
+                "zh": "浓密眉、细弯眉、圆弧眉、稀疏眉"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "brow-rounded",
+              "label": "圆弧眉",
+              "description": "眉峰不明显，眉形平顺圆润",
+              "positive": {
+                "en": "gently rounded eyebrows with a smooth arch",
+                "zh": "圆弧眉，眉峰不明显，眉形平顺圆润"
+              },
+              "negative": {
+                "en": "thin arched eyebrows, sharply angled eyebrows, naturally sparse softly defined eyebrows, full untamed brows with visible natural hair strokes",
+                "zh": "细弯眉、锐利眉峰、稀疏眉、野生眉"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "brow-sparse",
+              "label": "稀疏眉",
+              "description": "眉毛颜色浅淡，毛流自然可见",
+              "positive": {
+                "en": "naturally sparse softly defined eyebrows",
+                "zh": "稀疏眉，眉毛颜色浅淡，毛流自然可见"
+              },
+              "negative": {
+                "en": "sharply angled eyebrows, gently rounded eyebrows with a smooth arch, full untamed brows with visible natural hair strokes, short eyebrows with a compact shape",
+                "zh": "锐利眉峰、圆弧眉、野生眉、短眉"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "brow-untamed",
+              "label": "野生眉",
+              "description": "眉毛浓密，毛流略显凌乱",
+              "positive": {
+                "en": "full untamed brows with visible natural hair strokes",
+                "zh": "野生眉，眉毛浓密，毛流略显凌乱"
+              },
+              "negative": {
+                "en": "gently rounded eyebrows with a smooth arch, naturally sparse softly defined eyebrows, short eyebrows with a compact shape, eyebrows with gently drooping outer tails",
+                "zh": "圆弧眉、稀疏眉、短眉、眉尾下垂"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "brow-short",
+              "label": "短眉",
+              "description": "眉尾较短，眉形集中在眼头上方",
+              "positive": {
+                "en": "short eyebrows with a compact shape",
+                "zh": "短眉，眉尾较短，眉形集中在眼头上方"
+              },
+              "negative": {
+                "en": "naturally sparse softly defined eyebrows, full untamed brows with visible natural hair strokes, eyebrows with gently drooping outer tails",
+                "zh": "稀疏眉、野生眉、眉尾下垂"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "brow-drooping",
+              "label": "眉尾下垂",
+              "description": "眉尾向下延伸，神情显得温顺",
+              "positive": {
+                "en": "eyebrows with gently drooping outer tails",
+                "zh": "眉尾下垂，眉尾向下延伸，神情显得温顺"
+              },
+              "negative": {
+                "en": "full untamed brows with visible natural hair strokes, short eyebrows with a compact shape",
+                "zh": "野生眉、短眉"
+              },
+              "exampleImage": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eyes-group",
+      "title": "眼睛",
+      "dimensions": [
+        {
+          "id": "eyes",
+          "label": "眼型",
+          "options": [
+            {
+              "id": "eyes-almond",
+              "label": "杏仁眼",
+              "description": "眼尾微挑，眼神清晰",
+              "positive": {
+                "en": "almond-shaped eyes",
+                "zh": "杏仁眼，眼尾微挑，眼神清晰"
+              },
+              "negative": {
+                "en": "large round expressive eyes, upturned eyes with lifted outer corners, gently downturned eyes, subtle hooded eyes, narrow elongated eyes, monolid eyes, deep-set eyes with defined eye sockets",
+                "zh": "圆润大眼、上挑眼、下垂眼、内双眼、细长眼、单眼皮、深眼窝"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "eyes-round",
+              "label": "圆润大眼",
+              "description": "眼睛明亮，情绪表达强",
+              "positive": {
+                "en": "large round expressive eyes",
+                "zh": "圆润大眼，眼睛明亮，情绪表达强"
+              },
+              "negative": {
+                "en": "almond-shaped eyes, upturned eyes with lifted outer corners, gently downturned eyes, subtle hooded eyes, narrow elongated eyes, monolid eyes, deep-set eyes with defined eye sockets",
+                "zh": "杏仁眼、上挑眼、下垂眼、内双眼、细长眼、单眼皮、深眼窝"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "eyes-upturned",
+              "label": "上挑眼",
+              "description": "眼尾自然上扬",
+              "positive": {
+                "en": "upturned eyes with lifted outer corners",
+                "zh": "上挑眼，眼尾自然上扬"
+              },
+              "negative": {
+                "en": "almond-shaped eyes, large round expressive eyes, gently downturned eyes, subtle hooded eyes, narrow elongated eyes, monolid eyes, deep-set eyes with defined eye sockets",
+                "zh": "杏仁眼、圆润大眼、下垂眼、内双眼、细长眼、单眼皮、深眼窝"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "eyes-downturned",
+              "label": "下垂眼",
+              "description": "眼尾略低，神态温和",
+              "positive": {
+                "en": "gently downturned eyes",
+                "zh": "下垂眼，眼尾略低，神态温和"
+              },
+              "negative": {
+                "en": "almond-shaped eyes, large round expressive eyes, upturned eyes with lifted outer corners, subtle hooded eyes, narrow elongated eyes, monolid eyes, deep-set eyes with defined eye sockets",
+                "zh": "杏仁眼、圆润大眼、上挑眼、内双眼、细长眼、单眼皮、深眼窝"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "eyes-hooded",
+              "label": "内双眼",
+              "description": "褶皱浅淡，眼型利落",
+              "positive": {
+                "en": "subtle hooded eyes",
+                "zh": "内双眼，褶皱浅淡，眼型利落"
+              },
+              "negative": {
+                "en": "almond-shaped eyes, large round expressive eyes, upturned eyes with lifted outer corners, gently downturned eyes, narrow elongated eyes, monolid eyes, deep-set eyes with defined eye sockets",
+                "zh": "杏仁眼、圆润大眼、上挑眼、下垂眼、细长眼、单眼皮、深眼窝"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "eyes-narrow",
+              "label": "细长眼",
+              "description": "横向舒展，眼裂偏长",
+              "positive": {
+                "en": "narrow elongated eyes",
+                "zh": "细长眼，横向舒展，眼裂偏长"
+              },
+              "negative": {
+                "en": "almond-shaped eyes, large round expressive eyes, upturned eyes with lifted outer corners, gently downturned eyes, subtle hooded eyes, monolid eyes, deep-set eyes with defined eye sockets",
+                "zh": "杏仁眼、圆润大眼、上挑眼、下垂眼、内双眼、单眼皮、深眼窝"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "eyes-monolid",
+              "label": "单眼皮",
+              "description": "眼皮平整，线条简洁",
+              "positive": {
+                "en": "monolid eyes",
+                "zh": "单眼皮，眼皮平整，线条简洁"
+              },
+              "negative": {
+                "en": "almond-shaped eyes, large round expressive eyes, upturned eyes with lifted outer corners, gently downturned eyes, subtle hooded eyes, narrow elongated eyes, deep-set eyes with defined eye sockets",
+                "zh": "杏仁眼、圆润大眼、上挑眼、下垂眼、内双眼、细长眼、深眼窝"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "eyes-deep",
+              "label": "深眼窝",
+              "description": "眉骨与眼窝层次明显",
+              "positive": {
+                "en": "deep-set eyes with defined eye sockets",
+                "zh": "深眼窝，眉骨与眼窝层次明显"
+              },
+              "negative": {
+                "en": "almond-shaped eyes, large round expressive eyes, upturned eyes with lifted outer corners, gently downturned eyes, subtle hooded eyes, narrow elongated eyes, monolid eyes",
+                "zh": "杏仁眼、圆润大眼、上挑眼、下垂眼、内双眼、细长眼、单眼皮"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "eyelid",
+          "label": "眼皮",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "eyelid-double",
+              "label": "明显双眼皮",
+              "description": "褶皱清晰，眼睛纵向开阔",
+              "positive": {
+                "en": "defined double eyelids with open eye shape",
+                "zh": "明显双眼皮，褶皱清晰，眼睛纵向开阔"
+              },
+              "negative": {
+                "en": "subtle inner double eyelid crease, heavy upper eyelids with a calm gaze, visible upper eyelid space above the iris, subtle asymmetry between the eyelids",
+                "zh": "内双褶皱、厚重眼皮、上眼睑外露、不对称眼皮"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "eyelid-inner",
+              "label": "内双褶皱",
+              "description": "褶皱隐约，眼型自然利落",
+              "positive": {
+                "en": "subtle inner double eyelid crease",
+                "zh": "内双褶皱，褶皱隐约，眼型自然利落"
+              },
+              "negative": {
+                "en": "defined double eyelids with open eye shape, heavy upper eyelids with a calm gaze, visible upper eyelid space above the iris, subtle asymmetry between the eyelids",
+                "zh": "明显双眼皮、厚重眼皮、上眼睑外露、不对称眼皮"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "eyelid-heavy",
+              "label": "厚重眼皮",
+              "description": "上眼睑覆盖感明显，神态沉静",
+              "positive": {
+                "en": "heavy upper eyelids with a calm gaze",
+                "zh": "厚重眼皮，上眼睑覆盖感明显，神态沉静"
+              },
+              "negative": {
+                "en": "defined double eyelids with open eye shape, subtle inner double eyelid crease, visible upper eyelid space above the iris, subtle asymmetry between the eyelids",
+                "zh": "明显双眼皮、内双褶皱、上眼睑外露、不对称眼皮"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "eyelid-exposed",
+              "label": "上眼睑外露",
+              "description": "眼睛睁开时上眼睑空间明显",
+              "positive": {
+                "en": "visible upper eyelid space above the iris",
+                "zh": "上眼睑外露，眼睛睁开时上眼睑空间明显"
+              },
+              "negative": {
+                "en": "defined double eyelids with open eye shape, subtle inner double eyelid crease, heavy upper eyelids with a calm gaze, subtle asymmetry between the eyelids",
+                "zh": "明显双眼皮、内双褶皱、厚重眼皮、不对称眼皮"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "eyelid-asym",
+              "label": "不对称眼皮",
+              "description": "左右眼褶皱略有差异，保留真实感",
+              "positive": {
+                "en": "subtle asymmetry between the eyelids",
+                "zh": "不对称眼皮，左右眼褶皱略有差异，保留真实感"
+              },
+              "negative": {
+                "en": "defined double eyelids with open eye shape, subtle inner double eyelid crease, heavy upper eyelids with a calm gaze, visible upper eyelid space above the iris",
+                "zh": "明显双眼皮、内双褶皱、厚重眼皮、上眼睑外露"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "eyelashes",
+          "label": "睫毛",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "lash-natural",
+              "label": "自然睫毛",
+              "description": "睫毛长度适中，妆感很低",
+              "positive": {
+                "en": "natural medium-length eyelashes",
+                "zh": "自然睫毛，睫毛长度适中，妆感很低"
+              },
+              "negative": {
+                "en": "long curled eyelashes, thick dense eyelashes, visible lower eyelashes adding eye definition, straight natural eyelashes with a gentle downward direction",
+                "zh": "纤长睫毛、浓密睫毛、下睫毛明显、自然下垂睫毛"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "lash-long",
+              "label": "纤长睫毛",
+              "description": "睫毛细长上翘，眼神更明亮",
+              "positive": {
+                "en": "long curled eyelashes",
+                "zh": "纤长睫毛，睫毛细长上翘，眼神更明亮"
+              },
+              "negative": {
+                "en": "natural medium-length eyelashes, thick dense eyelashes, visible lower eyelashes adding eye definition, straight natural eyelashes with a gentle downward direction",
+                "zh": "自然睫毛、浓密睫毛、下睫毛明显、自然下垂睫毛"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "lash-thick",
+              "label": "浓密睫毛",
+              "description": "睫毛根部浓密，眼缘更深",
+              "positive": {
+                "en": "thick dense eyelashes",
+                "zh": "浓密睫毛，睫毛根部浓密，眼缘更深"
+              },
+              "negative": {
+                "en": "natural medium-length eyelashes, long curled eyelashes, visible lower eyelashes adding eye definition, straight natural eyelashes with a gentle downward direction",
+                "zh": "自然睫毛、纤长睫毛、下睫毛明显、自然下垂睫毛"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "lash-lower",
+              "label": "下睫毛明显",
+              "description": "下眼睑睫毛清楚，眼型更有层次",
+              "positive": {
+                "en": "visible lower eyelashes adding eye definition",
+                "zh": "下睫毛明显，下眼睑睫毛清楚，眼型更有层次"
+              },
+              "negative": {
+                "en": "natural medium-length eyelashes, long curled eyelashes, thick dense eyelashes, straight natural eyelashes with a gentle downward direction",
+                "zh": "自然睫毛、纤长睫毛、浓密睫毛、自然下垂睫毛"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "lash-straight",
+              "label": "自然下垂睫毛",
+              "description": "睫毛方向偏直，妆感轻淡",
+              "positive": {
+                "en": "straight natural eyelashes with a gentle downward direction",
+                "zh": "自然下垂睫毛，睫毛方向偏直，妆感轻淡"
+              },
+              "negative": {
+                "en": "natural medium-length eyelashes, long curled eyelashes, thick dense eyelashes, visible lower eyelashes adding eye definition",
+                "zh": "自然睫毛、纤长睫毛、浓密睫毛、下睫毛明显"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "eyeSpacing",
+          "label": "眼距",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "eye-spacing-wide",
+              "label": "眼距偏宽",
+              "description": "双眼间距略大于常规比例",
+              "positive": {
+                "en": "wide-set eyes",
+                "zh": "眼距偏宽，双眼间距略大于常规比例"
+              },
+              "negative": {
+                "en": "close-set eyes, balanced eye spacing, distinctly wide-set eyes with generous spacing, closely set eyes with compact spacing, subtle natural asymmetry in eye spacing",
+                "zh": "眼距偏近、标准眼距、明显宽眼距、紧凑眼距、轻微眼距不对称"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "eye-spacing-close",
+              "label": "眼距偏近",
+              "description": "双眼间距紧凑集中",
+              "positive": {
+                "en": "close-set eyes",
+                "zh": "眼距偏近，双眼间距紧凑集中"
+              },
+              "negative": {
+                "en": "wide-set eyes, balanced eye spacing, distinctly wide-set eyes with generous spacing, closely set eyes with compact spacing, subtle natural asymmetry in eye spacing",
+                "zh": "眼距偏宽、标准眼距、明显宽眼距、紧凑眼距、轻微眼距不对称"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "eye-spacing-balanced",
+              "label": "标准眼距",
+              "description": "眼距与眼宽比例协调",
+              "positive": {
+                "en": "balanced eye spacing",
+                "zh": "标准眼距，眼距与眼宽比例协调"
+              },
+              "negative": {
+                "en": "wide-set eyes, close-set eyes, distinctly wide-set eyes with generous spacing, closely set eyes with compact spacing, subtle natural asymmetry in eye spacing",
+                "zh": "眼距偏宽、眼距偏近、明显宽眼距、紧凑眼距、轻微眼距不对称"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "spacing-wide",
+              "label": "明显宽眼距",
+              "description": "眼间距更宽，五官显得舒展",
+              "positive": {
+                "en": "distinctly wide-set eyes with generous spacing",
+                "zh": "明显宽眼距，眼间距更宽，五官显得舒展"
+              },
+              "negative": {
+                "en": "wide-set eyes, close-set eyes, balanced eye spacing, closely set eyes with compact spacing, subtle natural asymmetry in eye spacing",
+                "zh": "眼距偏宽、眼距偏近、标准眼距、紧凑眼距、轻微眼距不对称"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "spacing-close",
+              "label": "紧凑眼距",
+              "description": "双眼更靠近，面部中心感强",
+              "positive": {
+                "en": "closely set eyes with compact spacing",
+                "zh": "紧凑眼距，双眼更靠近，面部中心感强"
+              },
+              "negative": {
+                "en": "wide-set eyes, close-set eyes, balanced eye spacing, distinctly wide-set eyes with generous spacing, subtle natural asymmetry in eye spacing",
+                "zh": "眼距偏宽、眼距偏近、标准眼距、明显宽眼距、轻微眼距不对称"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "spacing-asym",
+              "label": "轻微眼距不对称",
+              "description": "双眼位置略有差异，保留自然感",
+              "positive": {
+                "en": "subtle natural asymmetry in eye spacing",
+                "zh": "轻微眼距不对称，双眼位置略有差异，保留自然感"
+              },
+              "negative": {
+                "en": "wide-set eyes, close-set eyes, balanced eye spacing, distinctly wide-set eyes with generous spacing, closely set eyes with compact spacing",
+                "zh": "眼距偏宽、眼距偏近、标准眼距、明显宽眼距、紧凑眼距"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "eyeColor",
+          "label": "瞳色",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "iris-blue",
+              "label": "灰蓝色",
+              "description": "低饱和冷调蓝灰瞳色",
+              "positive": {
+                "en": "muted blue-gray eyes",
+                "zh": "灰蓝色，低饱和冷调蓝灰瞳色"
+              },
+              "negative": {
+                "en": "deep warm brown eyes, muted moss green eyes, clear amber eyes, hazel eyes with warm brown and green tones, soft muted gray eyes, muted violet-gray eyes, heterochromia with two differently colored eyes",
+                "zh": "深棕色、苔绿色、琥珀色、榛果棕、雾灰色、灰紫色、异色瞳"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "iris-brown",
+              "label": "深棕色",
+              "description": "自然深棕，光线下透亮",
+              "positive": {
+                "en": "deep warm brown eyes",
+                "zh": "深棕色，自然深棕，光线下透亮"
+              },
+              "negative": {
+                "en": "muted blue-gray eyes, muted moss green eyes, clear amber eyes, hazel eyes with warm brown and green tones, soft muted gray eyes, muted violet-gray eyes, heterochromia with two differently colored eyes",
+                "zh": "灰蓝色、苔绿色、琥珀色、榛果棕、雾灰色、灰紫色、异色瞳"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "iris-green",
+              "label": "苔绿色",
+              "description": "柔和的灰绿瞳色",
+              "positive": {
+                "en": "muted moss green eyes",
+                "zh": "苔绿色，柔和的灰绿瞳色"
+              },
+              "negative": {
+                "en": "muted blue-gray eyes, deep warm brown eyes, clear amber eyes, hazel eyes with warm brown and green tones, soft muted gray eyes, muted violet-gray eyes, heterochromia with two differently colored eyes",
+                "zh": "灰蓝色、深棕色、琥珀色、榛果棕、雾灰色、灰紫色、异色瞳"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "iris-amber",
+              "label": "琥珀色",
+              "description": "明亮金棕色调",
+              "positive": {
+                "en": "clear amber eyes",
+                "zh": "琥珀色，明亮金棕色调"
+              },
+              "negative": {
+                "en": "muted blue-gray eyes, deep warm brown eyes, muted moss green eyes, hazel eyes with warm brown and green tones, soft muted gray eyes, muted violet-gray eyes, heterochromia with two differently colored eyes",
+                "zh": "灰蓝色、深棕色、苔绿色、榛果棕、雾灰色、灰紫色、异色瞳"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "iris-hazel",
+              "label": "榛果棕",
+              "description": "棕绿交融，带温暖的浅色层次",
+              "positive": {
+                "en": "hazel eyes with warm brown and green tones",
+                "zh": "榛果棕，棕绿交融，带温暖的浅色层次"
+              },
+              "negative": {
+                "en": "muted blue-gray eyes, deep warm brown eyes, muted moss green eyes, clear amber eyes, soft muted gray eyes, muted violet-gray eyes, heterochromia with two differently colored eyes",
+                "zh": "灰蓝色、深棕色、苔绿色、琥珀色、雾灰色、灰紫色、异色瞳"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "iris-gray",
+              "label": "雾灰色",
+              "description": "低饱和浅灰瞳色，清冷安静",
+              "positive": {
+                "en": "soft muted gray eyes",
+                "zh": "雾灰色，低饱和浅灰瞳色，清冷安静"
+              },
+              "negative": {
+                "en": "muted blue-gray eyes, deep warm brown eyes, muted moss green eyes, clear amber eyes, hazel eyes with warm brown and green tones, muted violet-gray eyes, heterochromia with two differently colored eyes",
+                "zh": "灰蓝色、深棕色、苔绿色、琥珀色、榛果棕、灰紫色、异色瞳"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "iris-violet",
+              "label": "灰紫色",
+              "description": "灰调紫色虹膜，非自然幻想色",
+              "positive": {
+                "en": "muted violet-gray eyes",
+                "zh": "灰紫色，灰调紫色虹膜，非自然幻想色"
+              },
+              "negative": {
+                "en": "muted blue-gray eyes, deep warm brown eyes, muted moss green eyes, clear amber eyes, hazel eyes with warm brown and green tones, soft muted gray eyes, heterochromia with two differently colored eyes",
+                "zh": "灰蓝色、深棕色、苔绿色、琥珀色、榛果棕、雾灰色、异色瞳"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "iris-heterochromia",
+              "label": "异色瞳",
+              "description": "左右眼虹膜颜色不同",
+              "positive": {
+                "en": "heterochromia with two differently colored eyes",
+                "zh": "异色瞳，左右眼虹膜颜色不同"
+              },
+              "negative": {
+                "en": "muted blue-gray eyes, deep warm brown eyes, muted moss green eyes, clear amber eyes, hazel eyes with warm brown and green tones, soft muted gray eyes, muted violet-gray eyes",
+                "zh": "灰蓝色、深棕色、苔绿色、琥珀色、榛果棕、雾灰色、灰紫色"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "pupil",
+          "label": "瞳孔",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "pupil-small",
+              "label": "小瞳孔",
+              "description": "虹膜面积较大，眼神更冷静",
+              "positive": {
+                "en": "small pupils with a large visible iris",
+                "zh": "小瞳孔，虹膜面积较大，眼神更冷静"
+              },
+              "negative": {
+                "en": "large pupils creating a soft approachable gaze, bright catchlights reflected in the pupils, distinct dark limbal ring around the iris, light limbal ring around clear bright irises",
+                "zh": "大瞳孔、高光瞳孔、外圈虹膜、浅色虹膜环"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "pupil-large",
+              "label": "大瞳孔",
+              "description": "瞳孔占比高，眼神更亲和",
+              "positive": {
+                "en": "large pupils creating a soft approachable gaze",
+                "zh": "大瞳孔，瞳孔占比高，眼神更亲和"
+              },
+              "negative": {
+                "en": "small pupils with a large visible iris, bright catchlights reflected in the pupils, distinct dark limbal ring around the iris, light limbal ring around clear bright irises",
+                "zh": "小瞳孔、高光瞳孔、外圈虹膜、浅色虹膜环"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "pupil-highlight",
+              "label": "高光瞳孔",
+              "description": "瞳孔带有清晰点状眼神光",
+              "positive": {
+                "en": "bright catchlights reflected in the pupils",
+                "zh": "高光瞳孔，瞳孔带有清晰点状眼神光"
+              },
+              "negative": {
+                "en": "small pupils with a large visible iris, large pupils creating a soft approachable gaze, distinct dark limbal ring around the iris, light limbal ring around clear bright irises",
+                "zh": "小瞳孔、大瞳孔、外圈虹膜、浅色虹膜环"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "pupil-ring",
+              "label": "外圈虹膜",
+              "description": "虹膜外缘有明显深色轮廓",
+              "positive": {
+                "en": "distinct dark limbal ring around the iris",
+                "zh": "外圈虹膜，虹膜外缘有明显深色轮廓"
+              },
+              "negative": {
+                "en": "small pupils with a large visible iris, large pupils creating a soft approachable gaze, bright catchlights reflected in the pupils, light limbal ring around clear bright irises",
+                "zh": "小瞳孔、大瞳孔、高光瞳孔、浅色虹膜环"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "pupil-ring-light",
+              "label": "浅色虹膜环",
+              "description": "虹膜外圈颜色较浅，眼神通透",
+              "positive": {
+                "en": "light limbal ring around clear bright irises",
+                "zh": "浅色虹膜环，虹膜外圈颜色较浅，眼神通透"
+              },
+              "negative": {
+                "en": "small pupils with a large visible iris, large pupils creating a soft approachable gaze, bright catchlights reflected in the pupils, distinct dark limbal ring around the iris",
+                "zh": "小瞳孔、大瞳孔、高光瞳孔、外圈虹膜"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "underEye",
+          "label": "眼下细节",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "under-eye-smooth",
+              "label": "平滑眼下",
+              "description": "眼下肌肤平整，几乎没有纹理",
+              "positive": {
+                "en": "smooth unlined under-eye area",
+                "zh": "平滑眼下，眼下肌肤平整，几乎没有纹理"
+              },
+              "negative": {
+                "en": "softly defined aegyo-sal under the eyes, subtle dark circles and tired under-eye shadows, moist reflective under-eye area with a tearful sheen, fine natural lines beneath the eyes",
+                "zh": "轻微卧蚕、淡淡黑眼圈、湿润眼下、眼下细纹"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "under-eye-puffy",
+              "label": "轻微卧蚕",
+              "description": "下眼睑有柔和饱满的卧蚕",
+              "positive": {
+                "en": "softly defined aegyo-sal under the eyes",
+                "zh": "轻微卧蚕，下眼睑有柔和饱满的卧蚕"
+              },
+              "negative": {
+                "en": "smooth unlined under-eye area, subtle dark circles and tired under-eye shadows, moist reflective under-eye area with a tearful sheen, fine natural lines beneath the eyes",
+                "zh": "平滑眼下、淡淡黑眼圈、湿润眼下、眼下细纹"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "under-eye-dark",
+              "label": "淡淡黑眼圈",
+              "description": "眼下带轻微阴影与疲惫感",
+              "positive": {
+                "en": "subtle dark circles and tired under-eye shadows",
+                "zh": "淡淡黑眼圈，眼下带轻微阴影与疲惫感"
+              },
+              "negative": {
+                "en": "smooth unlined under-eye area, softly defined aegyo-sal under the eyes, moist reflective under-eye area with a tearful sheen, fine natural lines beneath the eyes",
+                "zh": "平滑眼下、轻微卧蚕、湿润眼下、眼下细纹"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "under-eye-tear",
+              "label": "湿润眼下",
+              "description": "眼下带有泪光与湿润反射",
+              "positive": {
+                "en": "moist reflective under-eye area with a tearful sheen",
+                "zh": "湿润眼下，眼下带有泪光与湿润反射"
+              },
+              "negative": {
+                "en": "smooth unlined under-eye area, softly defined aegyo-sal under the eyes, subtle dark circles and tired under-eye shadows, fine natural lines beneath the eyes",
+                "zh": "平滑眼下、轻微卧蚕、淡淡黑眼圈、眼下细纹"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "under-eye-lines",
+              "label": "眼下细纹",
+              "description": "眼下有细微纹理，真实不磨皮",
+              "positive": {
+                "en": "fine natural lines beneath the eyes",
+                "zh": "眼下细纹，眼下有细微纹理，真实不磨皮"
+              },
+              "negative": {
+                "en": "smooth unlined under-eye area, softly defined aegyo-sal under the eyes, subtle dark circles and tired under-eye shadows, moist reflective under-eye area with a tearful sheen",
+                "zh": "平滑眼下、轻微卧蚕、淡淡黑眼圈、湿润眼下"
+              },
+              "exampleImage": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nose-group",
+      "title": "鼻形",
+      "dimensions": [
+        {
+          "id": "nose",
+          "label": "鼻形",
+          "options": [
+            {
+              "id": "nose-delicate",
+              "label": "秀气鼻形",
+              "description": "鼻梁顺直，鼻尖精致",
+              "positive": {
+                "en": "delicate straight nose",
+                "zh": "秀气鼻形，鼻梁顺直，鼻尖精致"
+              },
+              "negative": {
+                "en": "small rounded nose tip, high straight nose bridge",
+                "zh": "圆润鼻尖、高鼻梁"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "nose-button",
+              "label": "圆润鼻尖",
+              "description": "鼻尖短圆，线条柔和",
+              "positive": {
+                "en": "small rounded nose tip",
+                "zh": "圆润鼻尖，鼻尖短圆，线条柔和"
+              },
+              "negative": {
+                "en": "delicate straight nose, high straight nose bridge, aquiline nose with a distinct profile",
+                "zh": "秀气鼻形、高鼻梁、鹰钩鼻"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "nose-bridge",
+              "label": "高鼻梁",
+              "description": "鼻梁挺直，轮廓立体",
+              "positive": {
+                "en": "high straight nose bridge",
+                "zh": "高鼻梁，鼻梁挺直，轮廓立体"
+              },
+              "negative": {
+                "en": "delicate straight nose, small rounded nose tip, aquiline nose with a distinct profile, broad nose with rounded nostrils",
+                "zh": "秀气鼻形、圆润鼻尖、鹰钩鼻、宽鼻翼"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "nose-aquiline",
+              "label": "鹰钩鼻",
+              "description": "鼻梁略弯，轮廓鲜明",
+              "positive": {
+                "en": "aquiline nose with a distinct profile",
+                "zh": "鹰钩鼻，鼻梁略弯，轮廓鲜明"
+              },
+              "negative": {
+                "en": "small rounded nose tip, high straight nose bridge, broad nose with rounded nostrils, slightly upturned nose",
+                "zh": "圆润鼻尖、高鼻梁、宽鼻翼、微翘鼻尖"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "nose-wide",
+              "label": "宽鼻翼",
+              "description": "鼻翼饱满，鼻头圆润",
+              "positive": {
+                "en": "broad nose with rounded nostrils",
+                "zh": "宽鼻翼，鼻翼饱满，鼻头圆润"
+              },
+              "negative": {
+                "en": "high straight nose bridge, aquiline nose with a distinct profile, slightly upturned nose, prominent Roman nose with a high gently curved bridge",
+                "zh": "高鼻梁、鹰钩鼻、微翘鼻尖、罗马鼻"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "nose-upturned",
+              "label": "微翘鼻尖",
+              "description": "鼻尖轻轻上扬",
+              "positive": {
+                "en": "slightly upturned nose",
+                "zh": "微翘鼻尖，鼻尖轻轻上扬"
+              },
+              "negative": {
+                "en": "aquiline nose with a distinct profile, broad nose with rounded nostrils, prominent Roman nose with a high gently curved bridge, low softly defined nose bridge",
+                "zh": "鹰钩鼻、宽鼻翼、罗马鼻、低鼻梁"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "nose-roman",
+              "label": "罗马鼻",
+              "description": "鼻梁从额头延伸而下，线条高挺微弯",
+              "positive": {
+                "en": "prominent Roman nose with a high gently curved bridge",
+                "zh": "罗马鼻，鼻梁从额头延伸而下，线条高挺微弯"
+              },
+              "negative": {
+                "en": "broad nose with rounded nostrils, slightly upturned nose, low softly defined nose bridge, broad nose bridge with a strong frontal profile",
+                "zh": "宽鼻翼、微翘鼻尖、低鼻梁、宽鼻梁"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "nose-flat",
+              "label": "低鼻梁",
+              "description": "鼻梁高度较低，面部线条柔和",
+              "positive": {
+                "en": "low softly defined nose bridge",
+                "zh": "低鼻梁，鼻梁高度较低，面部线条柔和"
+              },
+              "negative": {
+                "en": "slightly upturned nose, prominent Roman nose with a high gently curved bridge, broad nose bridge with a strong frontal profile",
+                "zh": "微翘鼻尖、罗马鼻、宽鼻梁"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "nose-bridge-broad",
+              "label": "宽鼻梁",
+              "description": "鼻梁基部较宽，正面轮廓更有存在感",
+              "positive": {
+                "en": "broad nose bridge with a strong frontal profile",
+                "zh": "宽鼻梁，鼻梁基部较宽，正面轮廓更有存在感"
+              },
+              "negative": {
+                "en": "prominent Roman nose with a high gently curved bridge, low softly defined nose bridge",
+                "zh": "罗马鼻、低鼻梁"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "noseTip",
+          "label": "鼻尖",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "nose-tip-small",
+              "label": "小巧鼻尖",
+              "description": "鼻尖尺寸小，轮廓精致",
+              "positive": {
+                "en": "small delicate nose tip",
+                "zh": "小巧鼻尖，鼻尖尺寸小，轮廓精致"
+              },
+              "negative": {
+                "en": "rounded soft nose tip, defined sculpted nose tip with clear projection, slightly drooping nose tip",
+                "zh": "圆鼻头、立体鼻尖、下垂鼻尖"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "nose-tip-rounded",
+              "label": "圆鼻头",
+              "description": "鼻头圆润，鼻翼线条柔和",
+              "positive": {
+                "en": "rounded soft nose tip",
+                "zh": "圆鼻头，鼻头圆润，鼻翼线条柔和"
+              },
+              "negative": {
+                "en": "small delicate nose tip, defined sculpted nose tip with clear projection, slightly drooping nose tip",
+                "zh": "小巧鼻尖、立体鼻尖、下垂鼻尖"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "nose-tip-defined",
+              "label": "立体鼻尖",
+              "description": "鼻尖转折清晰，侧面轮廓突出",
+              "positive": {
+                "en": "defined sculpted nose tip with clear projection",
+                "zh": "立体鼻尖，鼻尖转折清晰，侧面轮廓突出"
+              },
+              "negative": {
+                "en": "small delicate nose tip, rounded soft nose tip, slightly drooping nose tip",
+                "zh": "小巧鼻尖、圆鼻头、下垂鼻尖"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "nose-tip-drooped",
+              "label": "下垂鼻尖",
+              "description": "鼻尖略向下，面部更成熟",
+              "positive": {
+                "en": "slightly drooping nose tip",
+                "zh": "下垂鼻尖，鼻尖略向下，面部更成熟"
+              },
+              "negative": {
+                "en": "small delicate nose tip, rounded soft nose tip, defined sculpted nose tip with clear projection",
+                "zh": "小巧鼻尖、圆鼻头、立体鼻尖"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "nostril",
+          "label": "鼻翼与鼻孔",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "nostril-narrow",
+              "label": "窄鼻翼",
+              "description": "鼻翼收窄，鼻孔形状细长",
+              "positive": {
+                "en": "narrow nostrils and slim nose wings",
+                "zh": "窄鼻翼，鼻翼收窄，鼻孔形状细长"
+              },
+              "negative": {
+                "en": "slightly flared nostrils and wider nose wings, rounded nostrils with a cute nose shape, subtle natural asymmetry between the nostrils",
+                "zh": "鼻翼外扩、圆鼻孔、轻微不对称"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "nostril-flared",
+              "label": "鼻翼外扩",
+              "description": "鼻翼向两侧张开，呼吸感明显",
+              "positive": {
+                "en": "slightly flared nostrils and wider nose wings",
+                "zh": "鼻翼外扩，鼻翼向两侧张开，呼吸感明显"
+              },
+              "negative": {
+                "en": "narrow nostrils and slim nose wings, rounded nostrils with a cute nose shape, subtle natural asymmetry between the nostrils",
+                "zh": "窄鼻翼、圆鼻孔、轻微不对称"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "nostril-round",
+              "label": "圆鼻孔",
+              "description": "鼻孔轮廓圆润，鼻头更可爱",
+              "positive": {
+                "en": "rounded nostrils with a cute nose shape",
+                "zh": "圆鼻孔，鼻孔轮廓圆润，鼻头更可爱"
+              },
+              "negative": {
+                "en": "narrow nostrils and slim nose wings, slightly flared nostrils and wider nose wings, subtle natural asymmetry between the nostrils",
+                "zh": "窄鼻翼、鼻翼外扩、轻微不对称"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "nostril-asym",
+              "label": "轻微不对称",
+              "description": "左右鼻翼有自然细微差异",
+              "positive": {
+                "en": "subtle natural asymmetry between the nostrils",
+                "zh": "轻微不对称，左右鼻翼有自然细微差异"
+              },
+              "negative": {
+                "en": "narrow nostrils and slim nose wings, slightly flared nostrils and wider nose wings, rounded nostrils with a cute nose shape",
+                "zh": "窄鼻翼、鼻翼外扩、圆鼻孔"
+              },
+              "exampleImage": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mouth-group",
+      "title": "嘴部",
+      "dimensions": [
+        {
+          "id": "mouth",
+          "label": "嘴形",
+          "options": [
+            {
+              "id": "mouth-soft",
+              "label": "柔和唇形",
+              "description": "唇峰自然，嘴角放松",
+              "positive": {
+                "en": "soft natural lips",
+                "zh": "柔和唇形，唇峰自然，嘴角放松"
+              },
+              "negative": {
+                "en": "full lips with a defined cupid’s bow, thin lips with a clean outline, defined cupid’s bow, wide mouth with relaxed corners, slightly downturned mouth, broad mouth with a wide expressive smile, subtle natural asymmetry in lip shape",
+                "zh": "饱满唇形、薄唇、明显唇峰、宽嘴形、下垂嘴角、宽阔唇形、不对称唇形"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "mouth-full",
+              "label": "饱满唇形",
+              "description": "上下唇厚度明显",
+              "positive": {
+                "en": "full lips with a defined cupid’s bow",
+                "zh": "饱满唇形，上下唇厚度明显"
+              },
+              "negative": {
+                "en": "soft natural lips, thin lips with a clean outline, defined cupid’s bow, wide mouth with relaxed corners, slightly downturned mouth, broad mouth with a wide expressive smile, subtle natural asymmetry in lip shape",
+                "zh": "柔和唇形、薄唇、明显唇峰、宽嘴形、下垂嘴角、宽阔唇形、不对称唇形"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "mouth-thin",
+              "label": "薄唇",
+              "description": "唇线清晰，轮廓克制",
+              "positive": {
+                "en": "thin lips with a clean outline",
+                "zh": "薄唇，唇线清晰，轮廓克制"
+              },
+              "negative": {
+                "en": "soft natural lips, full lips with a defined cupid’s bow, defined cupid’s bow, wide mouth with relaxed corners, slightly downturned mouth, broad mouth with a wide expressive smile, subtle natural asymmetry in lip shape",
+                "zh": "柔和唇形、饱满唇形、明显唇峰、宽嘴形、下垂嘴角、宽阔唇形、不对称唇形"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "mouth-cupid",
+              "label": "明显唇峰",
+              "description": "上唇唇峰线条清楚",
+              "positive": {
+                "en": "defined cupid’s bow",
+                "zh": "明显唇峰，上唇唇峰线条清楚"
+              },
+              "negative": {
+                "en": "soft natural lips, full lips with a defined cupid’s bow, thin lips with a clean outline, wide mouth with relaxed corners, slightly downturned mouth, broad mouth with a wide expressive smile, subtle natural asymmetry in lip shape",
+                "zh": "柔和唇形、饱满唇形、薄唇、宽嘴形、下垂嘴角、宽阔唇形、不对称唇形"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "mouth-wide",
+              "label": "宽嘴形",
+              "description": "嘴角横向舒展",
+              "positive": {
+                "en": "wide mouth with relaxed corners",
+                "zh": "宽嘴形，嘴角横向舒展"
+              },
+              "negative": {
+                "en": "soft natural lips, full lips with a defined cupid’s bow, thin lips with a clean outline, defined cupid’s bow, slightly downturned mouth, broad mouth with a wide expressive smile, subtle natural asymmetry in lip shape",
+                "zh": "柔和唇形、饱满唇形、薄唇、明显唇峰、下垂嘴角、宽阔唇形、不对称唇形"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "mouth-down",
+              "label": "下垂嘴角",
+              "description": "嘴角自然微垂",
+              "positive": {
+                "en": "slightly downturned mouth",
+                "zh": "下垂嘴角，嘴角自然微垂"
+              },
+              "negative": {
+                "en": "soft natural lips, full lips with a defined cupid’s bow, thin lips with a clean outline, defined cupid’s bow, wide mouth with relaxed corners, broad mouth with a wide expressive smile, subtle natural asymmetry in lip shape",
+                "zh": "柔和唇形、饱满唇形、薄唇、明显唇峰、宽嘴形、宽阔唇形、不对称唇形"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "mouth-wide-smile",
+              "label": "宽阔唇形",
+              "description": "嘴宽明显，笑容展开时更有张力",
+              "positive": {
+                "en": "broad mouth with a wide expressive smile",
+                "zh": "宽阔唇形，嘴宽明显，笑容展开时更有张力"
+              },
+              "negative": {
+                "en": "soft natural lips, full lips with a defined cupid’s bow, thin lips with a clean outline, defined cupid’s bow, wide mouth with relaxed corners, slightly downturned mouth, subtle natural asymmetry in lip shape",
+                "zh": "柔和唇形、饱满唇形、薄唇、明显唇峰、宽嘴形、下垂嘴角、不对称唇形"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "mouth-asymmetric",
+              "label": "不对称唇形",
+              "description": "上下唇厚度或嘴角略有自然差异",
+              "positive": {
+                "en": "subtle natural asymmetry in lip shape",
+                "zh": "不对称唇形，上下唇厚度或嘴角略有自然差异"
+              },
+              "negative": {
+                "en": "soft natural lips, full lips with a defined cupid’s bow, thin lips with a clean outline, defined cupid’s bow, wide mouth with relaxed corners, slightly downturned mouth, broad mouth with a wide expressive smile",
+                "zh": "柔和唇形、饱满唇形、薄唇、明显唇峰、宽嘴形、下垂嘴角、宽阔唇形"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "lipDetail",
+          "label": "唇部细节",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "lip-cupid-soft",
+              "label": "柔和唇峰",
+              "description": "唇峰不尖锐，曲线圆润自然",
+              "positive": {
+                "en": "soft rounded cupid’s bow",
+                "zh": "柔和唇峰，唇峰不尖锐，曲线圆润自然"
+              },
+              "negative": {
+                "en": "sharp defined cupid’s bow, fuller lower lip than upper lip, naturally upturned mouth corners, slightly downturned mouth corners at rest, well-defined philtrum between nose and upper lip",
+                "zh": "锐利唇峰、下唇更饱满、嘴角上扬、嘴角微垂、清晰人中"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "lip-cupid-sharp",
+              "label": "锐利唇峰",
+              "description": "上唇中央折角清楚，轮廓鲜明",
+              "positive": {
+                "en": "sharp defined cupid’s bow",
+                "zh": "锐利唇峰，上唇中央折角清楚，轮廓鲜明"
+              },
+              "negative": {
+                "en": "soft rounded cupid’s bow, fuller lower lip than upper lip, naturally upturned mouth corners, slightly downturned mouth corners at rest, well-defined philtrum between nose and upper lip",
+                "zh": "柔和唇峰、下唇更饱满、嘴角上扬、嘴角微垂、清晰人中"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "lip-lower-full",
+              "label": "下唇更饱满",
+              "description": "下唇厚度明显大于上唇",
+              "positive": {
+                "en": "fuller lower lip than upper lip",
+                "zh": "下唇更饱满，下唇厚度明显大于上唇"
+              },
+              "negative": {
+                "en": "soft rounded cupid’s bow, sharp defined cupid’s bow, naturally upturned mouth corners, slightly downturned mouth corners at rest, well-defined philtrum between nose and upper lip",
+                "zh": "柔和唇峰、锐利唇峰、嘴角上扬、嘴角微垂、清晰人中"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "lip-corners-up",
+              "label": "嘴角上扬",
+              "description": "放松状态下嘴角自然向上",
+              "positive": {
+                "en": "naturally upturned mouth corners",
+                "zh": "嘴角上扬，放松状态下嘴角自然向上"
+              },
+              "negative": {
+                "en": "soft rounded cupid’s bow, sharp defined cupid’s bow, fuller lower lip than upper lip, slightly downturned mouth corners at rest, well-defined philtrum between nose and upper lip",
+                "zh": "柔和唇峰、锐利唇峰、下唇更饱满、嘴角微垂、清晰人中"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "lip-corners-down",
+              "label": "嘴角微垂",
+              "description": "嘴角静态时略向下，神态偏忧郁",
+              "positive": {
+                "en": "slightly downturned mouth corners at rest",
+                "zh": "嘴角微垂，嘴角静态时略向下，神态偏忧郁"
+              },
+              "negative": {
+                "en": "soft rounded cupid’s bow, sharp defined cupid’s bow, fuller lower lip than upper lip, naturally upturned mouth corners, well-defined philtrum between nose and upper lip",
+                "zh": "柔和唇峰、锐利唇峰、下唇更饱满、嘴角上扬、清晰人中"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "lip-philtrum",
+              "label": "清晰人中",
+              "description": "鼻下至上唇的人中沟线条明显",
+              "positive": {
+                "en": "well-defined philtrum between nose and upper lip",
+                "zh": "清晰人中，鼻下至上唇的人中沟线条明显"
+              },
+              "negative": {
+                "en": "soft rounded cupid’s bow, sharp defined cupid’s bow, fuller lower lip than upper lip, naturally upturned mouth corners, slightly downturned mouth corners at rest",
+                "zh": "柔和唇峰、锐利唇峰、下唇更饱满、嘴角上扬、嘴角微垂"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "teeth",
+          "label": "牙齿",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "teeth-hidden",
+              "label": "不露齿",
+              "description": "闭唇或微抿，牙齿不露出",
+              "positive": {
+                "en": "closed lips with no visible teeth",
+                "zh": "不露齿，闭唇或微抿，牙齿不露出"
+              },
+              "negative": {
+                "en": "neat natural teeth visible in a smile, small pointed canine teeth showing in a smile, a subtle gap between the front teeth, slightly imperfect naturally aligned teeth",
+                "zh": "整齐牙齿、尖虎牙、门牙小缝、轻微牙齿错位"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "teeth-straight",
+              "label": "整齐牙齿",
+              "description": "笑时露出整齐自然的牙齿",
+              "positive": {
+                "en": "neat natural teeth visible in a smile",
+                "zh": "整齐牙齿，笑时露出整齐自然的牙齿"
+              },
+              "negative": {
+                "en": "closed lips with no visible teeth, small pointed canine teeth showing in a smile, a subtle gap between the front teeth, slightly imperfect naturally aligned teeth",
+                "zh": "不露齿、尖虎牙、门牙小缝、轻微牙齿错位"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "teeth-canine",
+              "label": "尖虎牙",
+              "description": "笑时露出一对小巧尖虎牙",
+              "positive": {
+                "en": "small pointed canine teeth showing in a smile",
+                "zh": "尖虎牙，笑时露出一对小巧尖虎牙"
+              },
+              "negative": {
+                "en": "closed lips with no visible teeth, neat natural teeth visible in a smile, a subtle gap between the front teeth, slightly imperfect naturally aligned teeth",
+                "zh": "不露齿、整齐牙齿、门牙小缝、轻微牙齿错位"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "teeth-gap",
+              "label": "门牙小缝",
+              "description": "两颗门牙之间有自然细缝",
+              "positive": {
+                "en": "a subtle gap between the front teeth",
+                "zh": "门牙小缝，两颗门牙之间有自然细缝"
+              },
+              "negative": {
+                "en": "closed lips with no visible teeth, neat natural teeth visible in a smile, small pointed canine teeth showing in a smile, slightly imperfect naturally aligned teeth",
+                "zh": "不露齿、整齐牙齿、尖虎牙、轻微牙齿错位"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "teeth-gap-small",
+              "label": "轻微牙齿错位",
+              "description": "牙齿排列自然，略有细小不齐",
+              "positive": {
+                "en": "slightly imperfect naturally aligned teeth",
+                "zh": "轻微牙齿错位，牙齿排列自然，略有细小不齐"
+              },
+              "negative": {
+                "en": "closed lips with no visible teeth, neat natural teeth visible in a smile, small pointed canine teeth showing in a smile, a subtle gap between the front teeth",
+                "zh": "不露齿、整齐牙齿、尖虎牙、门牙小缝"
+              },
+              "exampleImage": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hair-group",
+      "title": "发型",
+      "dimensions": [
+        {
+          "id": "hairLength",
+          "label": "头发长度",
+          "options": [
+            {
+              "id": "hair-short",
+              "label": "耳上短发",
+              "description": "发尾停在耳朵上方，轮廓利落",
+              "positive": {
+                "en": "short hair ending above the ears",
+                "zh": "耳上短发，发尾停在耳朵上方，轮廓利落"
+              },
+              "negative": {
+                "en": "chin-length hair, long hair reaching the chest, very long hair reaching the waist, very short cropped hair close to the scalp, short hair ending just below the ears, medium-length hair falling to the shoulders, extremely long hair reaching the hips",
+                "zh": "下巴长度、胸口长发、腰部长发、贴头超短发、耳下短发、肩部中发、臀部超长发"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "hair-medium",
+              "label": "下巴长度",
+              "description": "发尾落在下巴附近，轻盈好打理",
+              "positive": {
+                "en": "chin-length hair",
+                "zh": "下巴长度，发尾落在下巴附近，轻盈好打理"
+              },
+              "negative": {
+                "en": "short hair ending above the ears, long hair reaching the chest, very long hair reaching the waist, very short cropped hair close to the scalp, short hair ending just below the ears, medium-length hair falling to the shoulders, extremely long hair reaching the hips",
+                "zh": "耳上短发、胸口长发、腰部长发、贴头超短发、耳下短发、肩部中发、臀部超长发"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "hair-long",
+              "label": "胸口长发",
+              "description": "发丝延伸至胸口位置",
+              "positive": {
+                "en": "long hair reaching the chest",
+                "zh": "胸口长发，发丝延伸至胸口位置"
+              },
+              "negative": {
+                "en": "short hair ending above the ears, chin-length hair, very long hair reaching the waist, very short cropped hair close to the scalp, short hair ending just below the ears, medium-length hair falling to the shoulders, extremely long hair reaching the hips",
+                "zh": "耳上短发、下巴长度、腰部长发、贴头超短发、耳下短发、肩部中发、臀部超长发"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "hair-waist",
+              "label": "腰部长发",
+              "description": "发丝长度超过肩胛，垂至腰部",
+              "positive": {
+                "en": "very long hair reaching the waist",
+                "zh": "腰部长发，发丝长度超过肩胛，垂至腰部"
+              },
+              "negative": {
+                "en": "short hair ending above the ears, chin-length hair, long hair reaching the chest, very short cropped hair close to the scalp, short hair ending just below the ears, medium-length hair falling to the shoulders, extremely long hair reaching the hips",
+                "zh": "耳上短发、下巴长度、胸口长发、贴头超短发、耳下短发、肩部中发、臀部超长发"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "length-crop",
+              "label": "贴头超短发",
+              "description": "发长贴近头皮，耳朵与后颈露出",
+              "positive": {
+                "en": "very short cropped hair close to the scalp",
+                "zh": "贴头超短发，发长贴近头皮，耳朵与后颈露出"
+              },
+              "negative": {
+                "en": "short hair ending above the ears, chin-length hair, long hair reaching the chest, very long hair reaching the waist, short hair ending just below the ears, medium-length hair falling to the shoulders, extremely long hair reaching the hips",
+                "zh": "耳上短发、下巴长度、胸口长发、腰部长发、耳下短发、肩部中发、臀部超长发"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "length-ear",
+              "label": "耳下短发",
+              "description": "发尾落在耳朵下方，露出颈部",
+              "positive": {
+                "en": "short hair ending just below the ears",
+                "zh": "耳下短发，发尾落在耳朵下方，露出颈部"
+              },
+              "negative": {
+                "en": "short hair ending above the ears, chin-length hair, long hair reaching the chest, very long hair reaching the waist, very short cropped hair close to the scalp, medium-length hair falling to the shoulders, extremely long hair reaching the hips",
+                "zh": "耳上短发、下巴长度、胸口长发、腰部长发、贴头超短发、肩部中发、臀部超长发"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "length-shoulder",
+              "label": "肩部中发",
+              "description": "发尾自然落在肩膀位置",
+              "positive": {
+                "en": "medium-length hair falling to the shoulders",
+                "zh": "肩部中发，发尾自然落在肩膀位置"
+              },
+              "negative": {
+                "en": "short hair ending above the ears, chin-length hair, long hair reaching the chest, very long hair reaching the waist, very short cropped hair close to the scalp, short hair ending just below the ears, extremely long hair reaching the hips",
+                "zh": "耳上短发、下巴长度、胸口长发、腰部长发、贴头超短发、耳下短发、臀部超长发"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "length-hip",
+              "label": "臀部超长发",
+              "description": "发丝越过腰部，延伸至臀部附近",
+              "positive": {
+                "en": "extremely long hair reaching the hips",
+                "zh": "臀部超长发，发丝越过腰部，延伸至臀部附近"
+              },
+              "negative": {
+                "en": "short hair ending above the ears, chin-length hair, long hair reaching the chest, very long hair reaching the waist, very short cropped hair close to the scalp, short hair ending just below the ears, medium-length hair falling to the shoulders",
+                "zh": "耳上短发、下巴长度、胸口长发、腰部长发、贴头超短发、耳下短发、肩部中发"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "hair",
+          "label": "发型",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "hair-bob",
+              "label": "齐肩短发",
+              "description": "长度利落，发尾轻盈",
+              "positive": {
+                "en": "shoulder-length hair",
+                "zh": "齐肩短发，长度利落，发尾轻盈"
+              },
+              "negative": {
+                "en": "long loose wavy hair, layered pixie haircut, long straight hair",
+                "zh": "松散长卷发、精灵短发、顺直长发"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "hair-wave",
+              "label": "松散长卷发",
+              "description": "卷度自然，带有蓬松感",
+              "positive": {
+                "en": "long loose wavy hair",
+                "zh": "松散长卷发，卷度自然，带有蓬松感"
+              },
+              "negative": {
+                "en": "shoulder-length hair, layered pixie haircut, long straight hair",
+                "zh": "齐肩短发、精灵短发、顺直长发"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "hair-pixie",
+              "label": "精灵短发",
+              "description": "层次轻盈，露出耳廓",
+              "positive": {
+                "en": "layered pixie haircut",
+                "zh": "精灵短发，层次轻盈，露出耳廓"
+              },
+              "negative": {
+                "en": "shoulder-length hair, long loose wavy hair, long straight hair",
+                "zh": "齐肩短发、松散长卷发、顺直长发"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "hair-straight",
+              "label": "顺直长发",
+              "description": "发丝垂顺，轮廓简洁",
+              "positive": {
+                "en": "long straight hair",
+                "zh": "顺直长发，发丝垂顺，轮廓简洁"
+              },
+              "negative": {
+                "en": "shoulder-length hair, long loose wavy hair, layered pixie haircut",
+                "zh": "齐肩短发、松散长卷发、精灵短发"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "hairStyle",
+          "label": "发型结构",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "style-ponytail",
+              "label": "高马尾",
+              "description": "头发在头顶后方束起，露出脸部轮廓",
+              "positive": {
+                "en": "high ponytail exposing the face",
+                "zh": "高马尾，头发在头顶后方束起，露出脸部轮廓"
+              },
+              "negative": {
+                "en": "low bun at the nape of the neck, half-up half-down hairstyle",
+                "zh": "低发髻、半扎发"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "style-lowbun",
+              "label": "低发髻",
+              "description": "发髻贴近后颈，气质安静端庄",
+              "positive": {
+                "en": "low bun at the nape of the neck",
+                "zh": "低发髻，发髻贴近后颈，气质安静端庄"
+              },
+              "negative": {
+                "en": "high ponytail exposing the face, half-up half-down hairstyle, small detailed braids woven through the hair",
+                "zh": "高马尾、半扎发、细辫编发"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "style-halfup",
+              "label": "半扎发",
+              "description": "上半部分束起，下半部分自然披落",
+              "positive": {
+                "en": "half-up half-down hairstyle",
+                "zh": "半扎发，上半部分束起，下半部分自然披落"
+              },
+              "negative": {
+                "en": "high ponytail exposing the face, low bun at the nape of the neck, small detailed braids woven through the hair, straight blunt bangs covering the forehead",
+                "zh": "高马尾、低发髻、细辫编发、齐刘海"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "style-braids",
+              "label": "细辫编发",
+              "description": "发丝编成细小辫子，增加纹理感",
+              "positive": {
+                "en": "small detailed braids woven through the hair",
+                "zh": "细辫编发，发丝编成细小辫子，增加纹理感"
+              },
+              "negative": {
+                "en": "low bun at the nape of the neck, half-up half-down hairstyle, straight blunt bangs covering the forehead, curtain bangs framing the face",
+                "zh": "低发髻、半扎发、齐刘海、八字刘海"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "style-bangs",
+              "label": "齐刘海",
+              "description": "刘海横向覆盖额头，边缘整齐",
+              "positive": {
+                "en": "straight blunt bangs covering the forehead",
+                "zh": "齐刘海，刘海横向覆盖额头，边缘整齐"
+              },
+              "negative": {
+                "en": "half-up half-down hairstyle, small detailed braids woven through the hair, curtain bangs framing the face, slicked-back hair exposing the forehead",
+                "zh": "半扎发、细辫编发、八字刘海、背头"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "style-curtain",
+              "label": "八字刘海",
+              "description": "刘海从中间向两侧分开，修饰脸型",
+              "positive": {
+                "en": "curtain bangs framing the face",
+                "zh": "八字刘海，刘海从中间向两侧分开，修饰脸型"
+              },
+              "negative": {
+                "en": "small detailed braids woven through the hair, straight blunt bangs covering the forehead, slicked-back hair exposing the forehead, messy layered hairstyle with tousled volume",
+                "zh": "细辫编发、齐刘海、背头、凌乱层次"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "style-slicked",
+              "label": "背头",
+              "description": "头发向后梳理，额头与脸型完全露出",
+              "positive": {
+                "en": "slicked-back hair exposing the forehead",
+                "zh": "背头，头发向后梳理，额头与脸型完全露出"
+              },
+              "negative": {
+                "en": "straight blunt bangs covering the forehead, curtain bangs framing the face, messy layered hairstyle with tousled volume, French bob haircut with soft loose bends",
+                "zh": "齐刘海、八字刘海、凌乱层次、法式波波头"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "style-messy",
+              "label": "凌乱层次",
+              "description": "发丝错落蓬松，带有随性感",
+              "positive": {
+                "en": "messy layered hairstyle with tousled volume",
+                "zh": "凌乱层次，发丝错落蓬松，带有随性感"
+              },
+              "negative": {
+                "en": "curtain bangs framing the face, slicked-back hair exposing the forehead, French bob haircut with soft loose bends, shaggy wolf cut with short crown layers and longer back",
+                "zh": "八字刘海、背头、法式波波头、狼尾层次"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "style-french-bob",
+              "label": "法式波波头",
+              "description": "下巴长度搭配松散弧度与轻盈发尾",
+              "positive": {
+                "en": "French bob haircut with soft loose bends",
+                "zh": "法式波波头，下巴长度搭配松散弧度与轻盈发尾"
+              },
+              "negative": {
+                "en": "slicked-back hair exposing the forehead, messy layered hairstyle with tousled volume, shaggy wolf cut with short crown layers and longer back, intricate fishtail braid with visible woven texture",
+                "zh": "背头、凌乱层次、狼尾层次、鱼骨辫"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "style-shag",
+              "label": "狼尾层次",
+              "description": "顶部短层次与后部较长发尾形成对比",
+              "positive": {
+                "en": "shaggy wolf cut with short crown layers and longer back",
+                "zh": "狼尾层次，顶部短层次与后部较长发尾形成对比"
+              },
+              "negative": {
+                "en": "messy layered hairstyle with tousled volume, French bob haircut with soft loose bends, intricate fishtail braid with visible woven texture, symmetrical double buns high on the head",
+                "zh": "凌乱层次、法式波波头、鱼骨辫、双丸子头"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "style-fishtail",
+              "label": "鱼骨辫",
+              "description": "细密交错编织，发辫纹理清晰",
+              "positive": {
+                "en": "intricate fishtail braid with visible woven texture",
+                "zh": "鱼骨辫，细密交错编织，发辫纹理清晰"
+              },
+              "negative": {
+                "en": "French bob haircut with soft loose bends, shaggy wolf cut with short crown layers and longer back, symmetrical double buns high on the head, close-cropped buzz cut emphasizing the head shape",
+                "zh": "法式波波头、狼尾层次、双丸子头、寸头"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "style-double-bun",
+              "label": "双丸子头",
+              "description": "左右对称束成高位圆髻",
+              "positive": {
+                "en": "symmetrical double buns high on the head",
+                "zh": "双丸子头，左右对称束成高位圆髻"
+              },
+              "negative": {
+                "en": "shaggy wolf cut with short crown layers and longer back, intricate fishtail braid with visible woven texture, close-cropped buzz cut emphasizing the head shape, undercut hairstyle with shaved sides and longer top",
+                "zh": "狼尾层次、鱼骨辫、寸头、侧边剃短"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "style-buzz",
+              "label": "寸头",
+              "description": "极短贴头发型，突出头部轮廓",
+              "positive": {
+                "en": "close-cropped buzz cut emphasizing the head shape",
+                "zh": "寸头，极短贴头发型，突出头部轮廓"
+              },
+              "negative": {
+                "en": "intricate fishtail braid with visible woven texture, symmetrical double buns high on the head, undercut hairstyle with shaved sides and longer top, rounded bowl cut with a clean blunt fringe",
+                "zh": "鱼骨辫、双丸子头、侧边剃短、锅盖头"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "style-undercut",
+              "label": "侧边剃短",
+              "description": "两侧剃短，上方保留明显长度",
+              "positive": {
+                "en": "undercut hairstyle with shaved sides and longer top",
+                "zh": "侧边剃短，两侧剃短，上方保留明显长度"
+              },
+              "negative": {
+                "en": "symmetrical double buns high on the head, close-cropped buzz cut emphasizing the head shape, rounded bowl cut with a clean blunt fringe, neat slender dreadlocks with defined rope-like strands",
+                "zh": "双丸子头、寸头、锅盖头、细束脏辫"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "style-bowl",
+              "label": "锅盖头",
+              "description": "圆弧齐整的发型轮廓覆盖额头与两侧",
+              "positive": {
+                "en": "rounded bowl cut with a clean blunt fringe",
+                "zh": "锅盖头，圆弧齐整的发型轮廓覆盖额头与两侧"
+              },
+              "negative": {
+                "en": "close-cropped buzz cut emphasizing the head shape, undercut hairstyle with shaved sides and longer top, neat slender dreadlocks with defined rope-like strands",
+                "zh": "寸头、侧边剃短、细束脏辫"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "style-dreadlocks",
+              "label": "细束脏辫",
+              "description": "发束分明并编结成细长绳状纹理",
+              "positive": {
+                "en": "neat slender dreadlocks with defined rope-like strands",
+                "zh": "细束脏辫，发束分明并编结成细长绳状纹理"
+              },
+              "negative": {
+                "en": "undercut hairstyle with shaved sides and longer top, rounded bowl cut with a clean blunt fringe",
+                "zh": "侧边剃短、锅盖头"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "hairPart",
+          "label": "分缝",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "hair-part-middle",
+              "label": "中分",
+              "description": "发缝位于头顶中央，左右均匀分开",
+              "positive": {
+                "en": "center-parted hair",
+                "zh": "中分，发缝位于头顶中央，左右均匀分开"
+              },
+              "negative": {
+                "en": "deep side-parted hair, irregular zigzag hair part, softly tousled hair with no defined part, deep dramatic side part with asymmetrical volume, soft off-center hair part, natural crown whorl guiding the hair direction, voluminous hair with no visible part",
+                "zh": "偏分、锯齿分缝、无明显分缝、深侧分、微偏分、自然旋涡、蓬松无分缝"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "hair-part-side",
+              "label": "偏分",
+              "description": "发缝偏向一侧，形成斜向刘海",
+              "positive": {
+                "en": "deep side-parted hair",
+                "zh": "偏分，发缝偏向一侧，形成斜向刘海"
+              },
+              "negative": {
+                "en": "center-parted hair, irregular zigzag hair part, softly tousled hair with no defined part, deep dramatic side part with asymmetrical volume, soft off-center hair part, natural crown whorl guiding the hair direction, voluminous hair with no visible part",
+                "zh": "中分、锯齿分缝、无明显分缝、深侧分、微偏分、自然旋涡、蓬松无分缝"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "hair-part-zigzag",
+              "label": "锯齿分缝",
+              "description": "发缝不规则，发根带有层次",
+              "positive": {
+                "en": "irregular zigzag hair part",
+                "zh": "锯齿分缝，发缝不规则，发根带有层次"
+              },
+              "negative": {
+                "en": "center-parted hair, deep side-parted hair, softly tousled hair with no defined part, deep dramatic side part with asymmetrical volume, soft off-center hair part, natural crown whorl guiding the hair direction, voluminous hair with no visible part",
+                "zh": "中分、偏分、无明显分缝、深侧分、微偏分、自然旋涡、蓬松无分缝"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "hair-part-hidden",
+              "label": "无明显分缝",
+              "description": "发丝自然覆盖头顶，分缝不清楚",
+              "positive": {
+                "en": "softly tousled hair with no defined part",
+                "zh": "无明显分缝，发丝自然覆盖头顶，分缝不清楚"
+              },
+              "negative": {
+                "en": "center-parted hair, deep side-parted hair, irregular zigzag hair part, deep dramatic side part with asymmetrical volume, soft off-center hair part, natural crown whorl guiding the hair direction, voluminous hair with no visible part",
+                "zh": "中分、偏分、锯齿分缝、深侧分、微偏分、自然旋涡、蓬松无分缝"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "part-deep-side",
+              "label": "深侧分",
+              "description": "明显偏向一侧的分缝，发量形成不对称",
+              "positive": {
+                "en": "deep dramatic side part with asymmetrical volume",
+                "zh": "深侧分，明显偏向一侧的分缝，发量形成不对称"
+              },
+              "negative": {
+                "en": "center-parted hair, deep side-parted hair, irregular zigzag hair part, softly tousled hair with no defined part, soft off-center hair part, natural crown whorl guiding the hair direction, voluminous hair with no visible part",
+                "zh": "中分、偏分、锯齿分缝、无明显分缝、微偏分、自然旋涡、蓬松无分缝"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "part-offcenter",
+              "label": "微偏分",
+              "description": "分缝稍离中心，整体仍自然平衡",
+              "positive": {
+                "en": "soft off-center hair part",
+                "zh": "微偏分，分缝稍离中心，整体仍自然平衡"
+              },
+              "negative": {
+                "en": "center-parted hair, deep side-parted hair, irregular zigzag hair part, softly tousled hair with no defined part, deep dramatic side part with asymmetrical volume, natural crown whorl guiding the hair direction, voluminous hair with no visible part",
+                "zh": "中分、偏分、锯齿分缝、无明显分缝、深侧分、自然旋涡、蓬松无分缝"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "part-cowlick",
+              "label": "自然旋涡",
+              "description": "头顶发旋带动发丝自然分向两侧",
+              "positive": {
+                "en": "natural crown whorl guiding the hair direction",
+                "zh": "自然旋涡，头顶发旋带动发丝自然分向两侧"
+              },
+              "negative": {
+                "en": "center-parted hair, deep side-parted hair, irregular zigzag hair part, softly tousled hair with no defined part, deep dramatic side part with asymmetrical volume, soft off-center hair part, voluminous hair with no visible part",
+                "zh": "中分、偏分、锯齿分缝、无明显分缝、深侧分、微偏分、蓬松无分缝"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "part-no-part",
+              "label": "蓬松无分缝",
+              "description": "发根蓬松覆盖头顶，没有清晰发缝",
+              "positive": {
+                "en": "voluminous hair with no visible part",
+                "zh": "蓬松无分缝，发根蓬松覆盖头顶，没有清晰发缝"
+              },
+              "negative": {
+                "en": "center-parted hair, deep side-parted hair, irregular zigzag hair part, softly tousled hair with no defined part, deep dramatic side part with asymmetrical volume, soft off-center hair part, natural crown whorl guiding the hair direction",
+                "zh": "中分、偏分、锯齿分缝、无明显分缝、深侧分、微偏分、自然旋涡"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "hairTexture",
+          "label": "发质",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "hair-curly",
+              "label": "紧密卷发",
+              "description": "卷度细密，蓬松有弹性",
+              "positive": {
+                "en": "dense tight curls",
+                "zh": "紧密卷发，卷度细密，蓬松有弹性"
+              },
+              "negative": {
+                "en": "soft natural waves, voluminous coarse hair texture, fine silky hair texture, smooth sleek straight hair texture, soft voluminous large curls with bounce, defined tight coily hair with springy ringlets, natural slightly frizzy hair with fine flyaways",
+                "zh": "自然波浪、蓬松粗发、细软发质、柔顺直发、松软大卷、螺旋小卷、微毛躁质感"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "hair-wavy",
+              "label": "自然波浪",
+              "description": "松弛波纹，发丝有起伏",
+              "positive": {
+                "en": "soft natural waves",
+                "zh": "自然波浪，松弛波纹，发丝有起伏"
+              },
+              "negative": {
+                "en": "dense tight curls, voluminous coarse hair texture, fine silky hair texture, smooth sleek straight hair texture, soft voluminous large curls with bounce, defined tight coily hair with springy ringlets, natural slightly frizzy hair with fine flyaways",
+                "zh": "紧密卷发、蓬松粗发、细软发质、柔顺直发、松软大卷、螺旋小卷、微毛躁质感"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "hair-coarse",
+              "label": "蓬松粗发",
+              "description": "发量感强，纹理明显",
+              "positive": {
+                "en": "voluminous coarse hair texture",
+                "zh": "蓬松粗发，发量感强，纹理明显"
+              },
+              "negative": {
+                "en": "dense tight curls, soft natural waves, fine silky hair texture, smooth sleek straight hair texture, soft voluminous large curls with bounce, defined tight coily hair with springy ringlets, natural slightly frizzy hair with fine flyaways",
+                "zh": "紧密卷发、自然波浪、细软发质、柔顺直发、松软大卷、螺旋小卷、微毛躁质感"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "hair-fine",
+              "label": "细软发质",
+              "description": "发丝轻柔，顺滑贴合",
+              "positive": {
+                "en": "fine silky hair texture",
+                "zh": "细软发质，发丝轻柔，顺滑贴合"
+              },
+              "negative": {
+                "en": "dense tight curls, soft natural waves, voluminous coarse hair texture, smooth sleek straight hair texture, soft voluminous large curls with bounce, defined tight coily hair with springy ringlets, natural slightly frizzy hair with fine flyaways",
+                "zh": "紧密卷发、自然波浪、蓬松粗发、柔顺直发、松软大卷、螺旋小卷、微毛躁质感"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "texture-straight",
+              "label": "柔顺直发",
+              "description": "发丝平整顺滑，反光细腻",
+              "positive": {
+                "en": "smooth sleek straight hair texture",
+                "zh": "柔顺直发，发丝平整顺滑，反光细腻"
+              },
+              "negative": {
+                "en": "dense tight curls, soft natural waves, voluminous coarse hair texture, fine silky hair texture, soft voluminous large curls with bounce, defined tight coily hair with springy ringlets, natural slightly frizzy hair with fine flyaways",
+                "zh": "紧密卷发、自然波浪、蓬松粗发、细软发质、松软大卷、螺旋小卷、微毛躁质感"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "texture-loose-curl",
+              "label": "松软大卷",
+              "description": "大弧度卷曲，蓬松而有弹性",
+              "positive": {
+                "en": "soft voluminous large curls with bounce",
+                "zh": "松软大卷，大弧度卷曲，蓬松而有弹性"
+              },
+              "negative": {
+                "en": "dense tight curls, soft natural waves, voluminous coarse hair texture, fine silky hair texture, smooth sleek straight hair texture, defined tight coily hair with springy ringlets, natural slightly frizzy hair with fine flyaways",
+                "zh": "紧密卷发、自然波浪、蓬松粗发、细软发质、柔顺直发、螺旋小卷、微毛躁质感"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "texture-coily",
+              "label": "螺旋小卷",
+              "description": "紧密弹簧卷，卷束清晰可见",
+              "positive": {
+                "en": "defined tight coily hair with springy ringlets",
+                "zh": "螺旋小卷，紧密弹簧卷，卷束清晰可见"
+              },
+              "negative": {
+                "en": "dense tight curls, soft natural waves, voluminous coarse hair texture, fine silky hair texture, smooth sleek straight hair texture, soft voluminous large curls with bounce, natural slightly frizzy hair with fine flyaways",
+                "zh": "紧密卷发、自然波浪、蓬松粗发、细软发质、柔顺直发、松软大卷、微毛躁质感"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "texture-frizzy",
+              "label": "微毛躁质感",
+              "description": "发丝有自然飞翘与轻微毛躁",
+              "positive": {
+                "en": "natural slightly frizzy hair with fine flyaways",
+                "zh": "微毛躁质感，发丝有自然飞翘与轻微毛躁"
+              },
+              "negative": {
+                "en": "dense tight curls, soft natural waves, voluminous coarse hair texture, fine silky hair texture, smooth sleek straight hair texture, soft voluminous large curls with bounce, defined tight coily hair with springy ringlets",
+                "zh": "紧密卷发、自然波浪、蓬松粗发、细软发质、柔顺直发、松软大卷、螺旋小卷"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "hairColor",
+          "label": "发色",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "color-black",
+              "label": "自然黑",
+              "description": "深黑发色，带柔和光泽",
+              "positive": {
+                "en": "natural glossy black hair",
+                "zh": "自然黑，深黑发色，带柔和光泽"
+              },
+              "negative": {
+                "en": "warm chestnut brown hair, light golden blonde hair, cool silver-gray hair, rich auburn hair with subtle red undertones, bright copper hair with golden orange tones, blue-black hair with a cool blue sheen, soft muted pastel pink hair",
+                "zh": "栗棕色、浅金色、银灰色、红棕色、铜金色、蓝黑色、雾粉色"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "color-brown",
+              "label": "栗棕色",
+              "description": "温暖的深棕发色",
+              "positive": {
+                "en": "warm chestnut brown hair",
+                "zh": "栗棕色，温暖的深棕发色"
+              },
+              "negative": {
+                "en": "natural glossy black hair, light golden blonde hair, cool silver-gray hair, rich auburn hair with subtle red undertones, bright copper hair with golden orange tones, blue-black hair with a cool blue sheen, soft muted pastel pink hair",
+                "zh": "自然黑、浅金色、银灰色、红棕色、铜金色、蓝黑色、雾粉色"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "color-blonde",
+              "label": "浅金色",
+              "description": "明亮浅金发色",
+              "positive": {
+                "en": "light golden blonde hair",
+                "zh": "浅金色，明亮浅金发色"
+              },
+              "negative": {
+                "en": "natural glossy black hair, warm chestnut brown hair, cool silver-gray hair, rich auburn hair with subtle red undertones, bright copper hair with golden orange tones, blue-black hair with a cool blue sheen, soft muted pastel pink hair",
+                "zh": "自然黑、栗棕色、银灰色、红棕色、铜金色、蓝黑色、雾粉色"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "color-silver",
+              "label": "银灰色",
+              "description": "冷调银灰发色",
+              "positive": {
+                "en": "cool silver-gray hair",
+                "zh": "银灰色，冷调银灰发色"
+              },
+              "negative": {
+                "en": "natural glossy black hair, warm chestnut brown hair, light golden blonde hair, rich auburn hair with subtle red undertones, bright copper hair with golden orange tones, blue-black hair with a cool blue sheen, soft muted pastel pink hair",
+                "zh": "自然黑、栗棕色、浅金色、红棕色、铜金色、蓝黑色、雾粉色"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "color-auburn",
+              "label": "红棕色",
+              "description": "棕色底色中透出柔和红调",
+              "positive": {
+                "en": "rich auburn hair with subtle red undertones",
+                "zh": "红棕色，棕色底色中透出柔和红调"
+              },
+              "negative": {
+                "en": "natural glossy black hair, warm chestnut brown hair, light golden blonde hair, cool silver-gray hair, bright copper hair with golden orange tones, blue-black hair with a cool blue sheen, soft muted pastel pink hair",
+                "zh": "自然黑、栗棕色、浅金色、银灰色、铜金色、蓝黑色、雾粉色"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "color-copper",
+              "label": "铜金色",
+              "description": "明亮赤铜色，阳光下偏金橘",
+              "positive": {
+                "en": "bright copper hair with golden orange tones",
+                "zh": "铜金色，明亮赤铜色，阳光下偏金橘"
+              },
+              "negative": {
+                "en": "natural glossy black hair, warm chestnut brown hair, light golden blonde hair, cool silver-gray hair, rich auburn hair with subtle red undertones, blue-black hair with a cool blue sheen, soft muted pastel pink hair",
+                "zh": "自然黑、栗棕色、浅金色、银灰色、红棕色、蓝黑色、雾粉色"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "color-blueblack",
+              "label": "蓝黑色",
+              "description": "黑发中透出冷调蓝色光泽",
+              "positive": {
+                "en": "blue-black hair with a cool blue sheen",
+                "zh": "蓝黑色，黑发中透出冷调蓝色光泽"
+              },
+              "negative": {
+                "en": "natural glossy black hair, warm chestnut brown hair, light golden blonde hair, cool silver-gray hair, rich auburn hair with subtle red undertones, bright copper hair with golden orange tones, soft muted pastel pink hair",
+                "zh": "自然黑、栗棕色、浅金色、银灰色、红棕色、铜金色、雾粉色"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "color-pastel-pink",
+              "label": "雾粉色",
+              "description": "低饱和浅粉发色，柔和梦幻",
+              "positive": {
+                "en": "soft muted pastel pink hair",
+                "zh": "雾粉色，低饱和浅粉发色，柔和梦幻"
+              },
+              "negative": {
+                "en": "natural glossy black hair, warm chestnut brown hair, light golden blonde hair, cool silver-gray hair, rich auburn hair with subtle red undertones, bright copper hair with golden orange tones, blue-black hair with a cool blue sheen",
+                "zh": "自然黑、栗棕色、浅金色、银灰色、红棕色、铜金色、蓝黑色"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "hairline",
+          "label": "发际线",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "hairline-widow",
+              "label": "美人尖",
+              "description": "额前发际线中央微尖",
+              "positive": {
+                "en": "widow’s peak hairline",
+                "zh": "美人尖，额前发际线中央微尖"
+              },
+              "negative": {
+                "en": "soft rounded hairline, high hairline and open forehead, straight squared hairline with defined temples, slightly receded temples and mature hairline, soft baby hairs framing the hairline",
+                "zh": "圆润发际线、偏高发际线、方形发际线、额角后移、绒毛发际线"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "hairline-rounded",
+              "label": "圆润发际线",
+              "description": "额头边缘自然圆弧",
+              "positive": {
+                "en": "soft rounded hairline",
+                "zh": "圆润发际线，额头边缘自然圆弧"
+              },
+              "negative": {
+                "en": "widow’s peak hairline, high hairline and open forehead, straight squared hairline with defined temples, slightly receded temples and mature hairline, soft baby hairs framing the hairline",
+                "zh": "美人尖、偏高发际线、方形发际线、额角后移、绒毛发际线"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "hairline-high",
+              "label": "偏高发际线",
+              "description": "额头显得开阔",
+              "positive": {
+                "en": "high hairline and open forehead",
+                "zh": "偏高发际线，额头显得开阔"
+              },
+              "negative": {
+                "en": "widow’s peak hairline, soft rounded hairline, straight squared hairline with defined temples, slightly receded temples and mature hairline, soft baby hairs framing the hairline",
+                "zh": "美人尖、圆润发际线、方形发际线、额角后移、绒毛发际线"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "hairline-square",
+              "label": "方形发际线",
+              "description": "额角轮廓偏直，线条清晰",
+              "positive": {
+                "en": "straight squared hairline with defined temples",
+                "zh": "方形发际线，额角轮廓偏直，线条清晰"
+              },
+              "negative": {
+                "en": "widow’s peak hairline, soft rounded hairline, high hairline and open forehead, slightly receded temples and mature hairline, soft baby hairs framing the hairline",
+                "zh": "美人尖、圆润发际线、偏高发际线、额角后移、绒毛发际线"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "hairline-receded",
+              "label": "额角后移",
+              "description": "两侧额角略向后，发际线有成熟感",
+              "positive": {
+                "en": "slightly receded temples and mature hairline",
+                "zh": "额角后移，两侧额角略向后，发际线有成熟感"
+              },
+              "negative": {
+                "en": "widow’s peak hairline, soft rounded hairline, high hairline and open forehead, straight squared hairline with defined temples, soft baby hairs framing the hairline",
+                "zh": "美人尖、圆润发际线、偏高发际线、方形发际线、绒毛发际线"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "hairline-baby",
+              "label": "绒毛发际线",
+              "description": "额头边缘有细软碎发",
+              "positive": {
+                "en": "soft baby hairs framing the hairline",
+                "zh": "绒毛发际线，额头边缘有细软碎发"
+              },
+              "negative": {
+                "en": "widow’s peak hairline, soft rounded hairline, high hairline and open forehead, straight squared hairline with defined temples, slightly receded temples and mature hairline",
+                "zh": "美人尖、圆润发际线、偏高发际线、方形发际线、额角后移"
+              },
+              "exampleImage": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "skin-group",
+      "title": "肤色",
+      "dimensions": [
+        {
+          "id": "skinTone",
+          "label": "肤色",
+          "options": [
+            {
+              "id": "skin-fair",
+              "label": "冷白肤色",
+              "description": "浅色肌肤带冷调底色",
+              "positive": {
+                "en": "fair cool-toned skin",
+                "zh": "冷白肤色，浅色肌肤带冷调底色"
+              },
+              "negative": {
+                "en": "light warm-toned skin, medium olive skin tone, deep rich brown skin tone, natural medium skin with a neutral undertone, light peach-toned skin with a healthy flush, sun-kissed warm tan skin, deep ebony skin tone with rich undertones",
+                "zh": "暖调浅肤、橄榄肤色、深棕肤色、中性自然肤色、蜜桃肤色、日晒小麦色、深黑肤色"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "skin-warm",
+              "label": "暖调浅肤",
+              "description": "浅肤色带自然暖调",
+              "positive": {
+                "en": "light warm-toned skin",
+                "zh": "暖调浅肤，浅肤色带自然暖调"
+              },
+              "negative": {
+                "en": "fair cool-toned skin, medium olive skin tone, deep rich brown skin tone, natural medium skin with a neutral undertone, light peach-toned skin with a healthy flush, sun-kissed warm tan skin, deep ebony skin tone with rich undertones",
+                "zh": "冷白肤色、橄榄肤色、深棕肤色、中性自然肤色、蜜桃肤色、日晒小麦色、深黑肤色"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "skin-olive",
+              "label": "橄榄肤色",
+              "description": "中等深度的橄榄底色",
+              "positive": {
+                "en": "medium olive skin tone",
+                "zh": "橄榄肤色，中等深度的橄榄底色"
+              },
+              "negative": {
+                "en": "fair cool-toned skin, light warm-toned skin, deep rich brown skin tone, natural medium skin with a neutral undertone, light peach-toned skin with a healthy flush, sun-kissed warm tan skin, deep ebony skin tone with rich undertones",
+                "zh": "冷白肤色、暖调浅肤、深棕肤色、中性自然肤色、蜜桃肤色、日晒小麦色、深黑肤色"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "skin-deep",
+              "label": "深棕肤色",
+              "description": "深色肌肤带丰富暖调",
+              "positive": {
+                "en": "deep rich brown skin tone",
+                "zh": "深棕肤色，深色肌肤带丰富暖调"
+              },
+              "negative": {
+                "en": "fair cool-toned skin, light warm-toned skin, medium olive skin tone, natural medium skin with a neutral undertone, light peach-toned skin with a healthy flush, sun-kissed warm tan skin, deep ebony skin tone with rich undertones",
+                "zh": "冷白肤色、暖调浅肤、橄榄肤色、中性自然肤色、蜜桃肤色、日晒小麦色、深黑肤色"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "skin-neutral",
+              "label": "中性自然肤色",
+              "description": "明度适中，冷暖倾向不明显",
+              "positive": {
+                "en": "natural medium skin with a neutral undertone",
+                "zh": "中性自然肤色，明度适中，冷暖倾向不明显"
+              },
+              "negative": {
+                "en": "fair cool-toned skin, light warm-toned skin, medium olive skin tone, deep rich brown skin tone, light peach-toned skin with a healthy flush, sun-kissed warm tan skin, deep ebony skin tone with rich undertones",
+                "zh": "冷白肤色、暖调浅肤、橄榄肤色、深棕肤色、蜜桃肤色、日晒小麦色、深黑肤色"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "skin-peach",
+              "label": "蜜桃肤色",
+              "description": "浅肤色带微微粉调与红润感",
+              "positive": {
+                "en": "light peach-toned skin with a healthy flush",
+                "zh": "蜜桃肤色，浅肤色带微微粉调与红润感"
+              },
+              "negative": {
+                "en": "fair cool-toned skin, light warm-toned skin, medium olive skin tone, deep rich brown skin tone, natural medium skin with a neutral undertone, sun-kissed warm tan skin, deep ebony skin tone with rich undertones",
+                "zh": "冷白肤色、暖调浅肤、橄榄肤色、深棕肤色、中性自然肤色、日晒小麦色、深黑肤色"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "skin-tan",
+              "label": "日晒小麦色",
+              "description": "暖棕色调，带自然日晒痕迹",
+              "positive": {
+                "en": "sun-kissed warm tan skin",
+                "zh": "日晒小麦色，暖棕色调，带自然日晒痕迹"
+              },
+              "negative": {
+                "en": "fair cool-toned skin, light warm-toned skin, medium olive skin tone, deep rich brown skin tone, natural medium skin with a neutral undertone, light peach-toned skin with a healthy flush, deep ebony skin tone with rich undertones",
+                "zh": "冷白肤色、暖调浅肤、橄榄肤色、深棕肤色、中性自然肤色、蜜桃肤色、深黑肤色"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "skin-ebony",
+              "label": "深黑肤色",
+              "description": "深邃浓郁的深色肌肤色调",
+              "positive": {
+                "en": "deep ebony skin tone with rich undertones",
+                "zh": "深黑肤色，深邃浓郁的深色肌肤色调"
+              },
+              "negative": {
+                "en": "fair cool-toned skin, light warm-toned skin, medium olive skin tone, deep rich brown skin tone, natural medium skin with a neutral undertone, light peach-toned skin with a healthy flush, sun-kissed warm tan skin",
+                "zh": "冷白肤色、暖调浅肤、橄榄肤色、深棕肤色、中性自然肤色、蜜桃肤色、日晒小麦色"
+              },
+              "exampleImage": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "expression-group",
+      "title": "表情与视线",
+      "dimensions": [
+        {
+          "id": "expression",
+          "label": "表情",
+          "options": [
+            {
+              "id": "expression-smile",
+              "label": "浅笑",
+              "description": "嘴角轻扬，神态亲切",
+              "positive": {
+                "en": "gentle subtle smile",
+                "zh": "浅笑，嘴角轻扬，神态亲切"
+              },
+              "negative": {
+                "en": "calm neutral expression, serious focused expression",
+                "zh": "平静神情、严肃神情"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "expression-neutral",
+              "label": "平静神情",
+              "description": "面部放松，表情克制",
+              "positive": {
+                "en": "calm neutral expression",
+                "zh": "平静神情，面部放松，表情克制"
+              },
+              "negative": {
+                "en": "gentle subtle smile, serious focused expression, mildly surprised expression",
+                "zh": "浅笑、严肃神情、惊讶神情"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "expression-serious",
+              "label": "严肃神情",
+              "description": "眉眼专注，神态坚定",
+              "positive": {
+                "en": "serious focused expression",
+                "zh": "严肃神情，眉眼专注，神态坚定"
+              },
+              "negative": {
+                "en": "gentle subtle smile, calm neutral expression, mildly surprised expression, reddened teary eyes, sad and lost gaze, slightly downturned mouth, trying to remain composed",
+                "zh": "浅笑、平静神情、惊讶神情、哀伤泛红"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "expression-surprised",
+              "label": "惊讶神情",
+              "description": "眉毛抬起，眼睛微张",
+              "positive": {
+                "en": "mildly surprised expression",
+                "zh": "惊讶神情，眉毛抬起，眼睛微张"
+              },
+              "negative": {
+                "en": "calm neutral expression, serious focused expression, reddened teary eyes, sad and lost gaze, slightly downturned mouth, trying to remain composed, empty unfocused eyes, emotionally numb expression, relaxed facial muscles",
+                "zh": "平静神情、严肃神情、哀伤泛红、空洞麻木"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "expression-sad-red",
+              "label": "哀伤泛红",
+              "description": "眼眶泛红，嘴角下垂，努力维持平静",
+              "positive": {
+                "en": "reddened teary eyes, sad and lost gaze, slightly downturned mouth, trying to remain composed",
+                "zh": "哀伤泛红，眼眶泛红，嘴角下垂，努力维持平静"
+              },
+              "negative": {
+                "en": "serious focused expression, mildly surprised expression, empty unfocused eyes, emotionally numb expression, relaxed facial muscles, tears rolling down from the corners of the eyes, trembling lips, uncontrolled grief",
+                "zh": "严肃神情、惊讶神情、空洞麻木、泪水滑落"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "expression-numb",
+              "label": "空洞麻木",
+              "description": "眼神空洞无焦点，情感仿佛被抽离",
+              "positive": {
+                "en": "empty unfocused eyes, emotionally numb expression, relaxed facial muscles",
+                "zh": "空洞麻木，眼神空洞无焦点，情感仿佛被抽离"
+              },
+              "negative": {
+                "en": "mildly surprised expression, reddened teary eyes, sad and lost gaze, slightly downturned mouth, trying to remain composed, tears rolling down from the corners of the eyes, trembling lips, uncontrolled grief, watery eyes holding back tears, tightly pressed lips, restrained pain",
+                "zh": "惊讶神情、哀伤泛红、泪水滑落、隐忍不哭"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "expression-tears",
+              "label": "泪水滑落",
+              "description": "泪水从眼角滑落，嘴唇微微颤抖",
+              "positive": {
+                "en": "tears rolling down from the corners of the eyes, trembling lips, uncontrolled grief",
+                "zh": "泪水滑落，泪水从眼角滑落，嘴唇微微颤抖"
+              },
+              "negative": {
+                "en": "reddened teary eyes, sad and lost gaze, slightly downturned mouth, trying to remain composed, empty unfocused eyes, emotionally numb expression, relaxed facial muscles, watery eyes holding back tears, tightly pressed lips, restrained pain, head slightly lowered, sorrowful eyes, reddened nose, trembling lips, quiet sobbing",
+                "zh": "哀伤泛红、空洞麻木、隐忍不哭、低声啜泣"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "expression-holding-tears",
+              "label": "隐忍不哭",
+              "description": "眼眶湿润却强忍泪水，嘴唇紧抿",
+              "positive": {
+                "en": "watery eyes holding back tears, tightly pressed lips, restrained pain",
+                "zh": "隐忍不哭，眼眶湿润却强忍泪水，嘴唇紧抿"
+              },
+              "negative": {
+                "en": "empty unfocused eyes, emotionally numb expression, relaxed facial muscles, tears rolling down from the corners of the eyes, trembling lips, uncontrolled grief, head slightly lowered, sorrowful eyes, reddened nose, trembling lips, quiet sobbing, eyes tightly closed, furrowed brows, tense facial muscles, desperate helpless expression",
+                "zh": "空洞麻木、泪水滑落、低声啜泣、绝望闭眼"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "expression-sob",
+              "label": "低声啜泣",
+              "description": "头微低，鼻尖发红，嘴唇轻颤",
+              "positive": {
+                "en": "head slightly lowered, sorrowful eyes, reddened nose, trembling lips, quiet sobbing",
+                "zh": "低声啜泣，头微低，鼻尖发红，嘴唇轻颤"
+              },
+              "negative": {
+                "en": "tears rolling down from the corners of the eyes, trembling lips, uncontrolled grief, watery eyes holding back tears, tightly pressed lips, restrained pain, eyes tightly closed, furrowed brows, tense facial muscles, desperate helpless expression, crying uncontrollably with mouth open, tears streaming, complete emotional breakdown",
+                "zh": "泪水滑落、隐忍不哭、绝望闭眼、崩溃大哭"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "expression-desperate-closed",
+              "label": "绝望闭眼",
+              "description": "双眼紧闭，眉头紧锁，脸部肌肉绷紧",
+              "positive": {
+                "en": "eyes tightly closed, furrowed brows, tense facial muscles, desperate helpless expression",
+                "zh": "绝望闭眼，双眼紧闭，眉头紧锁，脸部肌肉绷紧"
+              },
+              "negative": {
+                "en": "watery eyes holding back tears, tightly pressed lips, restrained pain, head slightly lowered, sorrowful eyes, reddened nose, trembling lips, quiet sobbing, crying uncontrollably with mouth open, tears streaming, complete emotional breakdown, head lowered in silence, tears quietly falling, dim eyes, holding emotions in",
+                "zh": "隐忍不哭、低声啜泣、崩溃大哭、默默流泪"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "expression-breakdown",
+              "label": "崩溃大哭",
+              "description": "大口哭泣，泪水不断涌出，嘴巴张开",
+              "positive": {
+                "en": "crying uncontrollably with mouth open, tears streaming, complete emotional breakdown",
+                "zh": "崩溃大哭，大口哭泣，泪水不断涌出，嘴巴张开"
+              },
+              "negative": {
+                "en": "head slightly lowered, sorrowful eyes, reddened nose, trembling lips, quiet sobbing, eyes tightly closed, furrowed brows, tense facial muscles, desperate helpless expression, head lowered in silence, tears quietly falling, dim eyes, holding emotions in, pouting downturned mouth, aggrieved eyes, holding back tears",
+                "zh": "低声啜泣、绝望闭眼、默默流泪、委屈撇嘴"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "expression-silent-tears",
+              "label": "默默流泪",
+              "description": "低头不语，泪水悄然滑落，眼神黯淡",
+              "positive": {
+                "en": "head lowered in silence, tears quietly falling, dim eyes, holding emotions in",
+                "zh": "默默流泪，低头不语，泪水悄然滑落，眼神黯淡"
+              },
+              "negative": {
+                "en": "eyes tightly closed, furrowed brows, tense facial muscles, desperate helpless expression, crying uncontrollably with mouth open, tears streaming, complete emotional breakdown, pouting downturned mouth, aggrieved eyes, holding back tears, moved sorrowful gaze, tears welling up, nostalgic emotional expression",
+                "zh": "绝望闭眼、崩溃大哭、委屈撇嘴、触景生情"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "expression-pout",
+              "label": "委屈撇嘴",
+              "description": "嘴角向下撇，眼神委屈，像要哭又强忍",
+              "positive": {
+                "en": "pouting downturned mouth, aggrieved eyes, holding back tears",
+                "zh": "委屈撇嘴，嘴角向下撇，眼神委屈，像要哭又强忍"
+              },
+              "negative": {
+                "en": "crying uncontrollably with mouth open, tears streaming, complete emotional breakdown, head lowered in silence, tears quietly falling, dim eyes, holding emotions in, moved sorrowful gaze, tears welling up, nostalgic emotional expression, dilated pupils, widened eyes with visible sclera, raised eyebrows, startled expression",
+                "zh": "崩溃大哭、默默流泪、触景生情、瞳孔放大"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "expression-moved",
+              "label": "触景生情",
+              "description": "眼神被触动，泪水在眼眶中打转",
+              "positive": {
+                "en": "moved sorrowful gaze, tears welling up, nostalgic emotional expression",
+                "zh": "触景生情，眼神被触动，泪水在眼眶中打转"
+              },
+              "negative": {
+                "en": "head lowered in silence, tears quietly falling, dim eyes, holding emotions in, pouting downturned mouth, aggrieved eyes, holding back tears, dilated pupils, widened eyes with visible sclera, raised eyebrows, startled expression, extremely dilated pupils, stunned vacant stare, slightly open mouth, frozen in disbelief",
+                "zh": "默默流泪、委屈撇嘴、瞳孔放大、瞳孔地震"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "expression-dilated",
+              "label": "瞳孔放大",
+              "description": "瞳孔放大，眼白增多，眼睛圆睁",
+              "positive": {
+                "en": "dilated pupils, widened eyes with visible sclera, raised eyebrows, startled expression",
+                "zh": "瞳孔放大，瞳孔放大，眼白增多，眼睛圆睁"
+              },
+              "negative": {
+                "en": "pouting downturned mouth, aggrieved eyes, holding back tears, moved sorrowful gaze, tears welling up, nostalgic emotional expression, extremely dilated pupils, stunned vacant stare, slightly open mouth, frozen in disbelief, head recoiling in fear, raised knitted brows, terrified eyes, defensive reaction",
+                "zh": "委屈撇嘴、触景生情、瞳孔地震、惊恐后退"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "expression-shock",
+              "label": "瞳孔地震",
+              "description": "瞳孔极度放大，目光呆滞，嘴巴微张",
+              "positive": {
+                "en": "extremely dilated pupils, stunned vacant stare, slightly open mouth, frozen in disbelief",
+                "zh": "瞳孔地震，瞳孔极度放大，目光呆滞，嘴巴微张"
+              },
+              "negative": {
+                "en": "moved sorrowful gaze, tears welling up, nostalgic emotional expression, dilated pupils, widened eyes with visible sclera, raised eyebrows, startled expression, head recoiling in fear, raised knitted brows, terrified eyes, defensive reaction, tightly furrowed brows, trembling fearful eyes, quivering lips, pale tense face",
+                "zh": "触景生情、瞳孔放大、惊恐后退、战栗恐惧"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "expression-recoil",
+              "label": "惊恐后退",
+              "description": "头部下意识后缩，眉毛上扬并拧在一起",
+              "positive": {
+                "en": "head recoiling in fear, raised knitted brows, terrified eyes, defensive reaction",
+                "zh": "惊恐后退，头部下意识后缩，眉毛上扬并拧在一起"
+              },
+              "negative": {
+                "en": "dilated pupils, widened eyes with visible sclera, raised eyebrows, startled expression, extremely dilated pupils, stunned vacant stare, slightly open mouth, frozen in disbelief, tightly furrowed brows, trembling fearful eyes, quivering lips, pale tense face, highly raised eyebrows, wide eyes, slightly open mouth, incredulous frozen expression",
+                "zh": "瞳孔放大、瞳孔地震、战栗恐惧、难以置信"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "expression-trembling",
+              "label": "战栗恐惧",
+              "description": "眉心紧锁，眼神颤抖，嘴唇微颤",
+              "positive": {
+                "en": "tightly furrowed brows, trembling fearful eyes, quivering lips, pale tense face",
+                "zh": "战栗恐惧，眉心紧锁，眼神颤抖，嘴唇微颤"
+              },
+              "negative": {
+                "en": "extremely dilated pupils, stunned vacant stare, slightly open mouth, frozen in disbelief, head recoiling in fear, raised knitted brows, terrified eyes, defensive reaction, highly raised eyebrows, wide eyes, slightly open mouth, incredulous frozen expression, slightly furrowed brows, sharp sideways glance, narrowed wary eyes, pressed lips",
+                "zh": "瞳孔地震、惊恐后退、难以置信、怀疑警惕"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "expression-disbelief",
+              "label": "难以置信",
+              "description": "眉毛高扬，眼睛睁大，嘴巴微张",
+              "positive": {
+                "en": "highly raised eyebrows, wide eyes, slightly open mouth, incredulous frozen expression",
+                "zh": "难以置信，眉毛高扬，眼睛睁大，嘴巴微张"
+              },
+              "negative": {
+                "en": "head recoiling in fear, raised knitted brows, terrified eyes, defensive reaction, tightly furrowed brows, trembling fearful eyes, quivering lips, pale tense face, slightly furrowed brows, sharp sideways glance, narrowed wary eyes, pressed lips, gaze lowered and avoiding eye contact, uneasy guilty expression, tense mouth",
+                "zh": "惊恐后退、战栗恐惧、怀疑警惕、心虚躲闪"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "expression-suspicious",
+              "label": "怀疑警惕",
+              "description": "眉毛微皱，眼神锐利地看向一侧",
+              "positive": {
+                "en": "slightly furrowed brows, sharp sideways glance, narrowed wary eyes, pressed lips",
+                "zh": "怀疑警惕，眉毛微皱，眼神锐利地看向一侧"
+              },
+              "negative": {
+                "en": "tightly furrowed brows, trembling fearful eyes, quivering lips, pale tense face, highly raised eyebrows, wide eyes, slightly open mouth, incredulous frozen expression, gaze lowered and avoiding eye contact, uneasy guilty expression, tense mouth, slightly open mouth, raised brows, shaken fearful aftershock, not yet recovered",
+                "zh": "战栗恐惧、难以置信、心虚躲闪、惊吓后怕"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "expression-guilty",
+              "label": "心虚躲闪",
+              "description": "眼神下移，避免直视，表情不自然",
+              "positive": {
+                "en": "gaze lowered and avoiding eye contact, uneasy guilty expression, tense mouth",
+                "zh": "心虚躲闪，眼神下移，避免直视，表情不自然"
+              },
+              "negative": {
+                "en": "highly raised eyebrows, wide eyes, slightly open mouth, incredulous frozen expression, slightly furrowed brows, sharp sideways glance, narrowed wary eyes, pressed lips, slightly open mouth, raised brows, shaken fearful aftershock, not yet recovered, horrified vacant eyes, pale face, retracted neck, intense uncanny fear",
+                "zh": "难以置信、怀疑警惕、惊吓后怕、毛骨悚然"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "expression-aftershock",
+              "label": "惊吓后怕",
+              "description": "嘴巴微张，眉毛上挑，神情尚未平复",
+              "positive": {
+                "en": "slightly open mouth, raised brows, shaken fearful aftershock, not yet recovered",
+                "zh": "惊吓后怕，嘴巴微张，眉毛上挑，神情尚未平复"
+              },
+              "negative": {
+                "en": "slightly furrowed brows, sharp sideways glance, narrowed wary eyes, pressed lips, gaze lowered and avoiding eye contact, uneasy guilty expression, tense mouth, horrified vacant eyes, pale face, retracted neck, intense uncanny fear, vacant hopeless gaze, heavy eyelids, slack drooping face, defeated expression",
+                "zh": "怀疑警惕、心虚躲闪、毛骨悚然、绝望失神"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "expression-horrified",
+              "label": "毛骨悚然",
+              "description": "眼神惊恐而空洞，面色惨白，脖颈微缩",
+              "positive": {
+                "en": "horrified vacant eyes, pale face, retracted neck, intense uncanny fear",
+                "zh": "毛骨悚然，眼神惊恐而空洞，面色惨白，脖颈微缩"
+              },
+              "negative": {
+                "en": "gaze lowered and avoiding eye contact, uneasy guilty expression, tense mouth, slightly open mouth, raised brows, shaken fearful aftershock, not yet recovered, vacant hopeless gaze, heavy eyelids, slack drooping face, defeated expression, natural subtle smile, relaxed soft eyes, approachable friendly expression",
+                "zh": "心虚躲闪、惊吓后怕、绝望失神、自然微笑"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "expression-despair",
+              "label": "绝望失神",
+              "description": "目光涣散，眼睑沉重，面部松弛下垂",
+              "positive": {
+                "en": "vacant hopeless gaze, heavy eyelids, slack drooping face, defeated expression",
+                "zh": "绝望失神，目光涣散，眼睑沉重，面部松弛下垂"
+              },
+              "negative": {
+                "en": "slightly open mouth, raised brows, shaken fearful aftershock, not yet recovered, horrified vacant eyes, pale face, retracted neck, intense uncanny fear, natural subtle smile, relaxed soft eyes, approachable friendly expression, playful wink, one eye gently closed, lively eye and slight smile",
+                "zh": "惊吓后怕、毛骨悚然、自然微笑、俏皮眨眼"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "expression-natural-smile",
+              "label": "自然微笑",
+              "description": "嘴角自然上扬，眼神放松柔和",
+              "positive": {
+                "en": "natural subtle smile, relaxed soft eyes, approachable friendly expression",
+                "zh": "自然微笑，嘴角自然上扬，眼神放松柔和"
+              },
+              "negative": {
+                "en": "horrified vacant eyes, pale face, retracted neck, intense uncanny fear, vacant hopeless gaze, heavy eyelids, slack drooping face, defeated expression, playful wink, one eye gently closed, lively eye and slight smile, bright open-mouth laugh showing teeth, crescent-shaped smiling eyes, joyful face",
+                "zh": "毛骨悚然、绝望失神、俏皮眨眼、灿烂大笑"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "expression-wink",
+              "label": "俏皮眨眼",
+              "description": "一只眼睛轻眨，嘴角微微上扬",
+              "positive": {
+                "en": "playful wink, one eye gently closed, lively eye and slight smile",
+                "zh": "俏皮眨眼，一只眼睛轻眨，嘴角微微上扬"
+              },
+              "negative": {
+                "en": "vacant hopeless gaze, heavy eyelids, slack drooping face, defeated expression, natural subtle smile, relaxed soft eyes, approachable friendly expression, bright open-mouth laugh showing teeth, crescent-shaped smiling eyes, joyful face, crooked mischievous smirk, one corner of the mouth raised, sly playful eyes",
+                "zh": "绝望失神、自然微笑、灿烂大笑、坏笑 / 邪笑"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "expression-laugh",
+              "label": "灿烂大笑",
+              "description": "嘴巴张开露齿，眼睛弯成月牙",
+              "positive": {
+                "en": "bright open-mouth laugh showing teeth, crescent-shaped smiling eyes, joyful face",
+                "zh": "灿烂大笑，嘴巴张开露齿，眼睛弯成月牙"
+              },
+              "negative": {
+                "en": "natural subtle smile, relaxed soft eyes, approachable friendly expression, playful wink, one eye gently closed, lively eye and slight smile, crooked mischievous smirk, one corner of the mouth raised, sly playful eyes, tender loving gaze, warm focused eyes, slight affectionate smile",
+                "zh": "自然微笑、俏皮眨眼、坏笑 / 邪笑、甜蜜对视"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "expression-smirk",
+              "label": "坏笑 / 邪笑",
+              "description": "一侧嘴角上扬，眼神狡黠玩味",
+              "positive": {
+                "en": "crooked mischievous smirk, one corner of the mouth raised, sly playful eyes",
+                "zh": "坏笑 / 邪笑，一侧嘴角上扬，眼神狡黠玩味"
+              },
+              "negative": {
+                "en": "playful wink, one eye gently closed, lively eye and slight smile, bright open-mouth laugh showing teeth, crescent-shaped smiling eyes, joyful face, tender loving gaze, warm focused eyes, slight affectionate smile, clear bright innocent eyes, relaxed natural expression, childlike purity",
+                "zh": "俏皮眨眼、灿烂大笑、甜蜜对视、天真无邪"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "expression-loving-gaze",
+              "label": "甜蜜对视",
+              "description": "眼神专注温柔，带着爱意和欣赏",
+              "positive": {
+                "en": "tender loving gaze, warm focused eyes, slight affectionate smile",
+                "zh": "甜蜜对视，眼神专注温柔，带着爱意和欣赏"
+              },
+              "negative": {
+                "en": "bright open-mouth laugh showing teeth, crescent-shaped smiling eyes, joyful face, crooked mischievous smirk, one corner of the mouth raised, sly playful eyes, clear bright innocent eyes, relaxed natural expression, childlike purity, subtle satisfied smile, relaxed eyes, restrained smug self-confidence",
+                "zh": "灿烂大笑、坏笑 / 邪笑、天真无邪、暗爽得意"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "expression-innocent",
+              "label": "天真无邪",
+              "description": "眼睛清澈明亮，表情自然放松",
+              "positive": {
+                "en": "clear bright innocent eyes, relaxed natural expression, childlike purity",
+                "zh": "天真无邪，眼睛清澈明亮，表情自然放松"
+              },
+              "negative": {
+                "en": "crooked mischievous smirk, one corner of the mouth raised, sly playful eyes, tender loving gaze, warm focused eyes, slight affectionate smile, subtle satisfied smile, relaxed eyes, restrained smug self-confidence, tender indulgent smile, warm affectionate eyes, caring gentle expression",
+                "zh": "坏笑 / 邪笑、甜蜜对视、暗爽得意、宠溺笑"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "expression-secret-pride",
+              "label": "暗爽得意",
+              "description": "嘴角不易察觉上扬，眼神带着满足",
+              "positive": {
+                "en": "subtle satisfied smile, relaxed eyes, restrained smug self-confidence",
+                "zh": "暗爽得意，嘴角不易察觉上扬，眼神带着满足"
+              },
+              "negative": {
+                "en": "tender loving gaze, warm focused eyes, slight affectionate smile, clear bright innocent eyes, relaxed natural expression, childlike purity, tender indulgent smile, warm affectionate eyes, caring gentle expression, shy lowered head, downward gaze, slight smile, blushing cheeks",
+                "zh": "甜蜜对视、天真无邪、宠溺笑、羞涩低头"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "expression-tender",
+              "label": "宠溺笑",
+              "description": "眼神温柔，嘴角含笑，带着包容与疼爱",
+              "positive": {
+                "en": "tender indulgent smile, warm affectionate eyes, caring gentle expression",
+                "zh": "宠溺笑，眼神温柔，嘴角含笑，带着包容与疼爱"
+              },
+              "negative": {
+                "en": "clear bright innocent eyes, relaxed natural expression, childlike purity, subtle satisfied smile, relaxed eyes, restrained smug self-confidence, shy lowered head, downward gaze, slight smile, blushing cheeks, wry resigned smile, weary eyes, bittersweet helpless expression",
+                "zh": "天真无邪、暗爽得意、羞涩低头、苦笑 / 无奈笑"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "expression-shy",
+              "label": "羞涩低头",
+              "description": "轻轻低头，眼神向下，脸颊微红",
+              "positive": {
+                "en": "shy lowered head, downward gaze, slight smile, blushing cheeks",
+                "zh": "羞涩低头，轻轻低头，眼神向下，脸颊微红"
+              },
+              "negative": {
+                "en": "subtle satisfied smile, relaxed eyes, restrained smug self-confidence, tender indulgent smile, warm affectionate eyes, caring gentle expression, wry resigned smile, weary eyes, bittersweet helpless expression",
+                "zh": "暗爽得意、宠溺笑、苦笑 / 无奈笑"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "expression-wry",
+              "label": "苦笑 / 无奈笑",
+              "description": "嘴角牵扯出无奈的笑，眼神疲惫",
+              "positive": {
+                "en": "wry resigned smile, weary eyes, bittersweet helpless expression",
+                "zh": "苦笑 / 无奈笑，嘴角牵扯出无奈的笑，眼神疲惫"
+              },
+              "negative": {
+                "en": "tender indulgent smile, warm affectionate eyes, caring gentle expression, shy lowered head, downward gaze, slight smile, blushing cheeks",
+                "zh": "宠溺笑、羞涩低头"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "gaze",
+          "label": "视线",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "gaze-camera",
+              "label": "直视镜头",
+              "description": "视线与观看者相遇",
+              "positive": {
+                "en": "looking directly at the viewer",
+                "zh": "直视镜头，视线与观看者相遇"
+              },
+              "negative": {
+                "en": "gazing into the distance, gazing slightly downward, glancing to the side, looking upward with a curious hopeful gaze, eyes gently closed with a relaxed peaceful face, head slightly lowered with a sidelong upward glance, three-quarter profile looking beyond the frame",
+                "zh": "望向远处、微微低头、侧目凝视、仰视、闭眼、低头侧望、侧面望出"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "gaze-away",
+              "label": "望向远处",
+              "description": "视线越过镜头之外",
+              "positive": {
+                "en": "gazing into the distance",
+                "zh": "望向远处，视线越过镜头之外"
+              },
+              "negative": {
+                "en": "looking directly at the viewer, gazing slightly downward, glancing to the side, looking upward with a curious hopeful gaze, eyes gently closed with a relaxed peaceful face, head slightly lowered with a sidelong upward glance, three-quarter profile looking beyond the frame",
+                "zh": "直视镜头、微微低头、侧目凝视、仰视、闭眼、低头侧望、侧面望出"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "gaze-down",
+              "label": "微微低头",
+              "description": "视线向下，神态安静",
+              "positive": {
+                "en": "gazing slightly downward",
+                "zh": "微微低头，视线向下，神态安静"
+              },
+              "negative": {
+                "en": "looking directly at the viewer, gazing into the distance, glancing to the side, looking upward with a curious hopeful gaze, eyes gently closed with a relaxed peaceful face, head slightly lowered with a sidelong upward glance, three-quarter profile looking beyond the frame",
+                "zh": "直视镜头、望向远处、侧目凝视、仰视、闭眼、低头侧望、侧面望出"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "gaze-side",
+              "label": "侧目凝视",
+              "description": "目光转向一侧",
+              "positive": {
+                "en": "glancing to the side",
+                "zh": "侧目凝视，目光转向一侧"
+              },
+              "negative": {
+                "en": "looking directly at the viewer, gazing into the distance, gazing slightly downward, looking upward with a curious hopeful gaze, eyes gently closed with a relaxed peaceful face, head slightly lowered with a sidelong upward glance, three-quarter profile looking beyond the frame",
+                "zh": "直视镜头、望向远处、微微低头、仰视、闭眼、低头侧望、侧面望出"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "gaze-up",
+              "label": "仰视",
+              "description": "视线向上，带有期待或好奇感",
+              "positive": {
+                "en": "looking upward with a curious hopeful gaze",
+                "zh": "仰视，视线向上，带有期待或好奇感"
+              },
+              "negative": {
+                "en": "looking directly at the viewer, gazing into the distance, gazing slightly downward, glancing to the side, eyes gently closed with a relaxed peaceful face, head slightly lowered with a sidelong upward glance, three-quarter profile looking beyond the frame",
+                "zh": "直视镜头、望向远处、微微低头、侧目凝视、闭眼、低头侧望、侧面望出"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "gaze-closed",
+              "label": "闭眼",
+              "description": "双眼自然闭合，面部肌肉放松",
+              "positive": {
+                "en": "eyes gently closed with a relaxed peaceful face",
+                "zh": "闭眼，双眼自然闭合，面部肌肉放松"
+              },
+              "negative": {
+                "en": "looking directly at the viewer, gazing into the distance, gazing slightly downward, glancing to the side, looking upward with a curious hopeful gaze, head slightly lowered with a sidelong upward glance, three-quarter profile looking beyond the frame",
+                "zh": "直视镜头、望向远处、微微低头、侧目凝视、仰视、低头侧望、侧面望出"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "gaze-downside",
+              "label": "低头侧望",
+              "description": "头部稍低，目光从下方向侧方望出",
+              "positive": {
+                "en": "head slightly lowered with a sidelong upward glance",
+                "zh": "低头侧望，头部稍低，目光从下方向侧方望出"
+              },
+              "negative": {
+                "en": "looking directly at the viewer, gazing into the distance, gazing slightly downward, glancing to the side, looking upward with a curious hopeful gaze, eyes gently closed with a relaxed peaceful face, three-quarter profile looking beyond the frame",
+                "zh": "直视镜头、望向远处、微微低头、侧目凝视、仰视、闭眼、侧面望出"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "gaze-profile",
+              "label": "侧面望出",
+              "description": "头部转向侧面，视线越过画面边缘",
+              "positive": {
+                "en": "three-quarter profile looking beyond the frame",
+                "zh": "侧面望出，头部转向侧面，视线越过画面边缘"
+              },
+              "negative": {
+                "en": "looking directly at the viewer, gazing into the distance, gazing slightly downward, glancing to the side, looking upward with a curious hopeful gaze, eyes gently closed with a relaxed peaceful face, head slightly lowered with a sidelong upward glance",
+                "zh": "直视镜头、望向远处、微微低头、侧目凝视、仰视、闭眼、低头侧望"
+              },
+              "exampleImage": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ears-group",
+      "title": "耳朵",
+      "dimensions": [
+        {
+          "id": "ears",
+          "label": "耳朵",
+          "options": [
+            {
+              "id": "ear-small",
+              "label": "小巧耳朵",
+              "description": "耳廓贴近头部，比例小巧",
+              "positive": {
+                "en": "small ears close to the head",
+                "zh": "小巧耳朵，耳廓贴近头部，比例小巧"
+              },
+              "negative": {
+                "en": "slightly pointed elf-like ears, pierced ears with subtle earrings, rounded full earlobes, attached earlobes blending naturally into the face, slightly protruding ears with a gentle outward angle, well-defined upper ear cartilage with a slight outward contour",
+                "zh": "尖耳、耳洞与耳饰、圆润耳垂、贴附耳垂、微微招风耳、耳廓突出"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "ear-pointed",
+              "label": "尖耳",
+              "description": "耳尖微长，奇幻角色感",
+              "positive": {
+                "en": "slightly pointed elf-like ears",
+                "zh": "尖耳，耳尖微长，奇幻角色感"
+              },
+              "negative": {
+                "en": "small ears close to the head, pierced ears with subtle earrings, rounded full earlobes, attached earlobes blending naturally into the face, slightly protruding ears with a gentle outward angle, well-defined upper ear cartilage with a slight outward contour",
+                "zh": "小巧耳朵、耳洞与耳饰、圆润耳垂、贴附耳垂、微微招风耳、耳廓突出"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "ear-pierced",
+              "label": "耳洞与耳饰",
+              "description": "耳垂有耳洞，可搭配耳饰",
+              "positive": {
+                "en": "pierced ears with subtle earrings",
+                "zh": "耳洞与耳饰，耳垂有耳洞，可搭配耳饰"
+              },
+              "negative": {
+                "en": "small ears close to the head, slightly pointed elf-like ears, rounded full earlobes, attached earlobes blending naturally into the face, slightly protruding ears with a gentle outward angle, well-defined upper ear cartilage with a slight outward contour",
+                "zh": "小巧耳朵、尖耳、圆润耳垂、贴附耳垂、微微招风耳、耳廓突出"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "ear-lobed",
+              "label": "圆润耳垂",
+              "description": "耳垂饱满圆润，与面部线条协调",
+              "positive": {
+                "en": "rounded full earlobes",
+                "zh": "圆润耳垂，耳垂饱满圆润，与面部线条协调"
+              },
+              "negative": {
+                "en": "small ears close to the head, slightly pointed elf-like ears, pierced ears with subtle earrings, attached earlobes blending naturally into the face, slightly protruding ears with a gentle outward angle, well-defined upper ear cartilage with a slight outward contour",
+                "zh": "小巧耳朵、尖耳、耳洞与耳饰、贴附耳垂、微微招风耳、耳廓突出"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "ear-attached",
+              "label": "贴附耳垂",
+              "description": "耳垂与脸侧自然相连",
+              "positive": {
+                "en": "attached earlobes blending naturally into the face",
+                "zh": "贴附耳垂，耳垂与脸侧自然相连"
+              },
+              "negative": {
+                "en": "small ears close to the head, slightly pointed elf-like ears, pierced ears with subtle earrings, rounded full earlobes, slightly protruding ears with a gentle outward angle, well-defined upper ear cartilage with a slight outward contour",
+                "zh": "小巧耳朵、尖耳、耳洞与耳饰、圆润耳垂、微微招风耳、耳廓突出"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "ear-protruding",
+              "label": "微微招风耳",
+              "description": "耳廓轻轻向外展开，形成辨识度",
+              "positive": {
+                "en": "slightly protruding ears with a gentle outward angle",
+                "zh": "微微招风耳，耳廓轻轻向外展开，形成辨识度"
+              },
+              "negative": {
+                "en": "small ears close to the head, slightly pointed elf-like ears, pierced ears with subtle earrings, rounded full earlobes, attached earlobes blending naturally into the face, well-defined upper ear cartilage with a slight outward contour",
+                "zh": "小巧耳朵、尖耳、耳洞与耳饰、圆润耳垂、贴附耳垂、耳廓突出"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "ear-cuff",
+              "label": "耳廓突出",
+              "description": "耳廓上缘形状清楚且略向外",
+              "positive": {
+                "en": "well-defined upper ear cartilage with a slight outward contour",
+                "zh": "耳廓突出，耳廓上缘形状清楚且略向外"
+              },
+              "negative": {
+                "en": "small ears close to the head, slightly pointed elf-like ears, pierced ears with subtle earrings, rounded full earlobes, attached earlobes blending naturally into the face, slightly protruding ears with a gentle outward angle",
+                "zh": "小巧耳朵、尖耳、耳洞与耳饰、圆润耳垂、贴附耳垂、微微招风耳"
+              },
+              "exampleImage": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "facial-hair-group",
+      "title": "胡须",
+      "dimensions": [
+        {
+          "id": "facialHair",
+          "label": "胡须",
+          "options": [
+            {
+              "id": "facialhair-clean",
+              "label": "干净无胡须",
+              "description": "下颌与上唇保持清爽",
+              "positive": {
+                "en": "clean-shaven face",
+                "zh": "干净无胡须，下颌与上唇保持清爽"
+              },
+              "negative": {
+                "en": "light stubble along the jaw, neatly trimmed short mustache, neatly shaped small goatee on the chin, dense neatly trimmed short beard and mustache, long groomed beard with a defined outline, small soul patch beneath the lower lip",
+                "zh": "淡淡胡茬、短髭、小山羊胡、浓密短胡、修整长胡须、灵魂补丁胡"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "facialhair-stubble",
+              "label": "淡淡胡茬",
+              "description": "下颌有短而浅的胡茬",
+              "positive": {
+                "en": "light stubble along the jaw",
+                "zh": "淡淡胡茬，下颌有短而浅的胡茬"
+              },
+              "negative": {
+                "en": "clean-shaven face, neatly trimmed short mustache, neatly shaped small goatee on the chin, dense neatly trimmed short beard and mustache, long groomed beard with a defined outline, small soul patch beneath the lower lip",
+                "zh": "干净无胡须、短髭、小山羊胡、浓密短胡、修整长胡须、灵魂补丁胡"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "facialhair-moustache",
+              "label": "短髭",
+              "description": "上唇留有修整过的短须",
+              "positive": {
+                "en": "neatly trimmed short mustache",
+                "zh": "短髭，上唇留有修整过的短须"
+              },
+              "negative": {
+                "en": "clean-shaven face, light stubble along the jaw, neatly shaped small goatee on the chin, dense neatly trimmed short beard and mustache, long groomed beard with a defined outline, small soul patch beneath the lower lip",
+                "zh": "干净无胡须、淡淡胡茬、小山羊胡、浓密短胡、修整长胡须、灵魂补丁胡"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "facialhair-goatee",
+              "label": "小山羊胡",
+              "description": "下巴留短须，上唇保持干净",
+              "positive": {
+                "en": "neatly shaped small goatee on the chin",
+                "zh": "小山羊胡，下巴留短须，上唇保持干净"
+              },
+              "negative": {
+                "en": "clean-shaven face, light stubble along the jaw, neatly trimmed short mustache, dense neatly trimmed short beard and mustache, long groomed beard with a defined outline, small soul patch beneath the lower lip",
+                "zh": "干净无胡须、淡淡胡茬、短髭、浓密短胡、修整长胡须、灵魂补丁胡"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "facialhair-full",
+              "label": "浓密短胡",
+              "description": "下颌与上唇覆盖整齐浓密的短须",
+              "positive": {
+                "en": "dense neatly trimmed short beard and mustache",
+                "zh": "浓密短胡，下颌与上唇覆盖整齐浓密的短须"
+              },
+              "negative": {
+                "en": "clean-shaven face, light stubble along the jaw, neatly trimmed short mustache, neatly shaped small goatee on the chin, long groomed beard with a defined outline, small soul patch beneath the lower lip",
+                "zh": "干净无胡须、淡淡胡茬、短髭、小山羊胡、修整长胡须、灵魂补丁胡"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "facialhair-long",
+              "label": "修整长胡须",
+              "description": "下巴胡须留长并梳理出清楚轮廓",
+              "positive": {
+                "en": "long groomed beard with a defined outline",
+                "zh": "修整长胡须，下巴胡须留长并梳理出清楚轮廓"
+              },
+              "negative": {
+                "en": "clean-shaven face, light stubble along the jaw, neatly trimmed short mustache, neatly shaped small goatee on the chin, dense neatly trimmed short beard and mustache, small soul patch beneath the lower lip",
+                "zh": "干净无胡须、淡淡胡茬、短髭、小山羊胡、浓密短胡、灵魂补丁胡"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "facialhair-soulpatch",
+              "label": "灵魂补丁胡",
+              "description": "下唇下方保留一小撮短须",
+              "positive": {
+                "en": "small soul patch beneath the lower lip",
+                "zh": "灵魂补丁胡，下唇下方保留一小撮短须"
+              },
+              "negative": {
+                "en": "clean-shaven face, light stubble along the jaw, neatly trimmed short mustache, neatly shaped small goatee on the chin, dense neatly trimmed short beard and mustache, long groomed beard with a defined outline",
+                "zh": "干净无胡须、淡淡胡茬、短髭、小山羊胡、浓密短胡、修整长胡须"
+              },
+              "exampleImage": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "makeup-group",
+      "title": "妆容",
+      "dimensions": [
+        {
+          "id": "makeup",
+          "label": "妆容",
+          "options": [
+            {
+              "id": "makeup-none",
+              "label": "素颜感",
+              "description": "妆感极淡，保留自然特征",
+              "positive": {
+                "en": "minimal natural makeup",
+                "zh": "素颜感，妆感极淡，保留自然特征"
+              },
+              "negative": {
+                "en": "subtle fine eyeliner, soft neutral eyeshadow",
+                "zh": "细眼线、柔和眼影"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "makeup-liner",
+              "label": "细眼线",
+              "description": "沿睫毛根部勾勒眼型",
+              "positive": {
+                "en": "subtle fine eyeliner",
+                "zh": "细眼线，沿睫毛根部勾勒眼型"
+              },
+              "negative": {
+                "en": "minimal natural makeup, soft neutral eyeshadow, bold editorial makeup",
+                "zh": "素颜感、柔和眼影、浓郁妆容"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "makeup-shadow",
+              "label": "柔和眼影",
+              "description": "低饱和眼影增加眼部层次",
+              "positive": {
+                "en": "soft neutral eyeshadow",
+                "zh": "柔和眼影，低饱和眼影增加眼部层次"
+              },
+              "negative": {
+                "en": "minimal natural makeup, subtle fine eyeliner, bold editorial makeup, soft freckle makeup scattered across nose and cheeks",
+                "zh": "素颜感、细眼线、浓郁妆容、雀斑妆"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "makeup-bold",
+              "label": "浓郁妆容",
+              "description": "眼唇色彩鲜明，妆感完整",
+              "positive": {
+                "en": "bold editorial makeup",
+                "zh": "浓郁妆容，眼唇色彩鲜明，妆感完整"
+              },
+              "negative": {
+                "en": "subtle fine eyeliner, soft neutral eyeshadow, soft freckle makeup scattered across nose and cheeks, smoky eye makeup softly blended around the eyes",
+                "zh": "细眼线、柔和眼影、雀斑妆、烟熏眼妆"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "makeup-freckled",
+              "label": "雀斑妆",
+              "description": "鼻梁面颊点缀均匀的浅色雀斑",
+              "positive": {
+                "en": "soft freckle makeup scattered across nose and cheeks",
+                "zh": "雀斑妆，鼻梁面颊点缀均匀的浅色雀斑"
+              },
+              "negative": {
+                "en": "soft neutral eyeshadow, bold editorial makeup, smoky eye makeup softly blended around the eyes, glossy hydrated lips with a translucent sheen",
+                "zh": "柔和眼影、浓郁妆容、烟熏眼妆、水光唇妆"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "makeup-smoky",
+              "label": "烟熏眼妆",
+              "description": "眼周深色晕染，层次浓郁",
+              "positive": {
+                "en": "smoky eye makeup softly blended around the eyes",
+                "zh": "烟熏眼妆，眼周深色晕染，层次浓郁"
+              },
+              "negative": {
+                "en": "bold editorial makeup, soft freckle makeup scattered across nose and cheeks, glossy hydrated lips with a translucent sheen, editorial graphic eyeliner with clean geometric shapes",
+                "zh": "浓郁妆容、雀斑妆、水光唇妆、图形眼妆"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "makeup-gloss",
+              "label": "水光唇妆",
+              "description": "双唇带透明润泽的反光效果",
+              "positive": {
+                "en": "glossy hydrated lips with a translucent sheen",
+                "zh": "水光唇妆，双唇带透明润泽的反光效果"
+              },
+              "negative": {
+                "en": "soft freckle makeup scattered across nose and cheeks, smoky eye makeup softly blended around the eyes, editorial graphic eyeliner with clean geometric shapes, soft natural blush across the cheeks",
+                "zh": "雀斑妆、烟熏眼妆、图形眼妆、自然腮红"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "makeup-graphic",
+              "label": "图形眼妆",
+              "description": "眼周有清晰几何线条或彩色装饰",
+              "positive": {
+                "en": "editorial graphic eyeliner with clean geometric shapes",
+                "zh": "图形眼妆，眼周有清晰几何线条或彩色装饰"
+              },
+              "negative": {
+                "en": "smoky eye makeup softly blended around the eyes, glossy hydrated lips with a translucent sheen, soft natural blush across the cheeks",
+                "zh": "烟熏眼妆、水光唇妆、自然腮红"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "makeup-blush",
+              "label": "自然腮红",
+              "description": "面颊中央带柔和红润色彩",
+              "positive": {
+                "en": "soft natural blush across the cheeks",
+                "zh": "自然腮红，面颊中央带柔和红润色彩"
+              },
+              "negative": {
+                "en": "glossy hydrated lips with a translucent sheen, editorial graphic eyeliner with clean geometric shapes",
+                "zh": "水光唇妆、图形眼妆"
+              },
+              "exampleImage": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "face-detail-group",
+      "title": "面部细节",
+      "dimensions": [
+        {
+          "id": "detail",
+          "label": "面部细节",
+          "options": [
+            {
+              "id": "detail-freckle",
+              "label": "淡淡雀斑",
+              "description": "鼻梁与面颊的细小雀斑",
+              "positive": {
+                "en": "subtle freckles across the nose and cheeks",
+                "zh": "淡淡雀斑，鼻梁与面颊的细小雀斑"
+              },
+              "negative": {
+                "en": "natural skin texture, a small beauty mark on the cheek",
+                "zh": "自然肤质、面部小痣"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "detail-texture",
+              "label": "自然肤质",
+              "description": "保留真实肌理与细微纹理",
+              "positive": {
+                "en": "natural skin texture",
+                "zh": "自然肤质，保留真实肌理与细微纹理"
+              },
+              "negative": {
+                "en": "subtle freckles across the nose and cheeks, a small beauty mark on the cheek, a faint small facial scar",
+                "zh": "淡淡雀斑、面部小痣、细小疤痕"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "detail-mole",
+              "label": "面部小痣",
+              "description": "脸颊或眼下的标志性小痣",
+              "positive": {
+                "en": "a small beauty mark on the cheek",
+                "zh": "面部小痣，脸颊或眼下的标志性小痣"
+              },
+              "negative": {
+                "en": "subtle freckles across the nose and cheeks, natural skin texture, a faint small facial scar, subtle cheek dimples when smiling",
+                "zh": "淡淡雀斑、自然肤质、细小疤痕、浅酒窝"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "detail-scar",
+              "label": "细小疤痕",
+              "description": "一道淡淡的旧疤痕",
+              "positive": {
+                "en": "a faint small facial scar",
+                "zh": "细小疤痕，一道淡淡的旧疤痕"
+              },
+              "negative": {
+                "en": "natural skin texture, a small beauty mark on the cheek, subtle cheek dimples when smiling, subtle natural under-eye texture",
+                "zh": "自然肤质、面部小痣、浅酒窝、淡淡眼下纹理"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "detail-dimple",
+              "label": "浅酒窝",
+              "description": "微笑时脸颊出现浅窝",
+              "positive": {
+                "en": "subtle cheek dimples when smiling",
+                "zh": "浅酒窝，微笑时脸颊出现浅窝"
+              },
+              "negative": {
+                "en": "a small beauty mark on the cheek, a faint small facial scar, subtle natural under-eye texture, fine natural crow’s feet at the outer corners of the eyes",
+                "zh": "面部小痣、细小疤痕、淡淡眼下纹理、眼角细纹"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "detail-eyebags",
+              "label": "淡淡眼下纹理",
+              "description": "眼下保留细微自然纹理",
+              "positive": {
+                "en": "subtle natural under-eye texture",
+                "zh": "淡淡眼下纹理，眼下保留细微自然纹理"
+              },
+              "negative": {
+                "en": "a faint small facial scar, subtle cheek dimples when smiling, fine natural crow’s feet at the outer corners of the eyes, distinct natural vitiligo patches on the face",
+                "zh": "细小疤痕、浅酒窝、眼角细纹、浅色皮肤斑"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "detail-wrinkles",
+              "label": "眼角细纹",
+              "description": "眼角保留浅淡自然纹路",
+              "positive": {
+                "en": "fine natural crow’s feet at the outer corners of the eyes",
+                "zh": "眼角细纹，眼角保留浅淡自然纹路"
+              },
+              "negative": {
+                "en": "subtle cheek dimples when smiling, subtle natural under-eye texture, distinct natural vitiligo patches on the face, a distinctive natural birthmark on the face",
+                "zh": "浅酒窝、淡淡眼下纹理、浅色皮肤斑、胎记"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "detail-vitiligo",
+              "label": "浅色皮肤斑",
+              "description": "面部有不规则浅色皮肤区域",
+              "positive": {
+                "en": "distinct natural vitiligo patches on the face",
+                "zh": "浅色皮肤斑，面部有不规则浅色皮肤区域"
+              },
+              "negative": {
+                "en": "subtle natural under-eye texture, fine natural crow’s feet at the outer corners of the eyes, a distinctive natural birthmark on the face, subtle natural redness across the cheeks and nose",
+                "zh": "淡淡眼下纹理、眼角细纹、胎记、轻微泛红"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "detail-birthmark",
+              "label": "胎记",
+              "description": "面部一处明显但自然的胎记",
+              "positive": {
+                "en": "a distinctive natural birthmark on the face",
+                "zh": "胎记，面部一处明显但自然的胎记"
+              },
+              "negative": {
+                "en": "fine natural crow’s feet at the outer corners of the eyes, distinct natural vitiligo patches on the face, subtle natural redness across the cheeks and nose",
+                "zh": "眼角细纹、浅色皮肤斑、轻微泛红"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "detail-rosacea",
+              "label": "轻微泛红",
+              "description": "鼻翼与面颊有自然泛红",
+              "positive": {
+                "en": "subtle natural redness across the cheeks and nose",
+                "zh": "轻微泛红，鼻翼与面颊有自然泛红"
+              },
+              "negative": {
+                "en": "distinct natural vitiligo patches on the face, a distinctive natural birthmark on the face",
+                "zh": "浅色皮肤斑、胎记"
+              },
+              "exampleImage": null
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
