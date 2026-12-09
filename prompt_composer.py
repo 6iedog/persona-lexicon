@@ -36,19 +36,30 @@ def normalize_selection(libraries: list[dict], option_ids: list[str]) -> list[st
     for library in libraries:
         options = library.get("options", [])
         valid = {option["id"]: option for option in options}
-        for option_id in option_ids:
-            option = valid.get(option_id)
-            if option is None or option_id in selected or not _available(option, selected):
-                continue
-            selected = [
-                chosen_id for chosen_id in selected
-                if valid.get(chosen_id, {}).get("dimension") != option.get("dimension")
-            ]
-            selected.append(option_id)
-            selected = [
-                chosen_id for chosen_id in selected
-                if chosen_id not in valid or _available(valid[chosen_id], selected)
-            ]
+        pending = list(dict.fromkeys(option_id for option_id in option_ids if option_id in valid))
+        while pending:
+            deferred = []
+            changed = False
+            for option_id in pending:
+                option = valid[option_id]
+                if option_id in selected:
+                    continue
+                if not _available(option, selected):
+                    deferred.append(option_id)
+                    continue
+                selected = [
+                    chosen_id for chosen_id in selected
+                    if valid.get(chosen_id, {}).get("dimension") != option.get("dimension")
+                ]
+                selected.append(option_id)
+                selected = [
+                    chosen_id for chosen_id in selected
+                    if chosen_id not in valid or _available(valid[chosen_id], selected)
+                ]
+                changed = True
+            if not changed:
+                break
+            pending = deferred
     return selected
 
 
@@ -56,8 +67,9 @@ def compose_prompts(libraries: list[dict], option_ids: list[str], language: str)
     language = language if language in ("zh", "en") else "en"
     normalized = set(normalize_selection(libraries, option_ids))
     separator = "，" if language == "zh" else ", "
-    positive_parts = []
-    negative_parts = []
+    module_positive_parts = []
+    module_negative_parts = []
+    seen_negative = set()
     for library in libraries:
         options = library.get("options", [])
         selected = [option for option in options if option.get("id") in normalized and _available(option, normalized)]
@@ -69,9 +81,14 @@ def compose_prompts(libraries: list[dict], option_ids: list[str], language: str)
         prefix = (library.get("prefix") or {}).get(language)
         if library.get("id") != "avatar" and module_positive and prefix:
             module_positive.insert(0, prefix)
-        positive_parts.extend(module_positive)
+        if module_positive:
+            module_positive_parts.append(separator.join(module_positive))
+        module_negative = []
         for option in selected:
             text = (option.get("negative") or {}).get(language)
-            if text and text not in negative_parts:
-                negative_parts.append(text)
-    return separator.join(positive_parts), separator.join(negative_parts)
+            if text and text not in seen_negative:
+                module_negative.append(text)
+                seen_negative.add(text)
+        if module_negative:
+            module_negative_parts.append(separator.join(module_negative))
+    return "\n".join(module_positive_parts), "\n".join(module_negative_parts)

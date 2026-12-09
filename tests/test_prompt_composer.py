@@ -33,6 +33,7 @@ class PromptComposerTests(unittest.TestCase):
         items = [option("parent-a", "parent"), option("parent-b", "parent"), option("child-a", "child", requires="parent-a")]
         self.assertEqual(normalize_selection([library("x", items)], ["parent-a", "parent-b", "child-a"]), ["parent-b"])
         self.assertEqual(normalize_selection([library("x", items)], ["parent-a", "child-a"]), ["parent-a", "child-a"])
+        self.assertEqual(normalize_selection([library("x", items)], ["child-a", "parent-a"]), ["parent-a", "child-a"])
 
     def test_ignores_unknown_ids(self):
         self.assertEqual(normalize_selection([library("x", [option("known", "d")])], ["missing", "known"]), ["known"])
@@ -42,8 +43,8 @@ class PromptComposerTests(unittest.TestCase):
             library("avatar", [option("a", "a", "first", "bad")]),
             library("body", [option("b", "b", "second", "bad")], {"en": "body prefix", "zh": "身体"}),
         ]
-        self.assertEqual(compose_prompts(libs, ["b", "a"], "en"), ("first, body prefix, second", "bad"))
-        self.assertEqual(compose_prompts(libs, ["a", "b"], "zh"), ("中a，身体，中b", "负bad"))
+        self.assertEqual(compose_prompts(libs, ["b", "a"], "en"), ("first\nbody prefix, second", "bad"))
+        self.assertEqual(compose_prompts(libs, ["a", "b"], "zh"), ("中a\n身体，中b", "负bad"))
 
     def test_empty_selection_returns_empty_prompts(self):
         self.assertEqual(compose_prompts([library("avatar", [option("a", "a")])], [], "en"), ("", ""))
