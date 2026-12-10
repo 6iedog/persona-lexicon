@@ -18,7 +18,7 @@ class PersonaLexiconNode:
         return {
             "required": {
                 "option_ids": ("STRING", {"default": "[]", "multiline": True}),
-                "language": (["zh", "en"],),
+                "language": (["en", "zh"],),
             }
         }
 

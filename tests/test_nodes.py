@@ -13,16 +13,20 @@ class PersonaLexiconNodeTests(unittest.TestCase):
         inputs = PersonaLexiconNode.INPUT_TYPES()["required"]
         self.assertIn("option_ids", inputs)
         self.assertIn("language", inputs)
-        self.assertEqual(inputs["language"][0], ["zh", "en"])
+        self.assertEqual(inputs["language"][0], ["en", "zh"])
 
     def test_composes_valid_selection(self):
         node = PersonaLexiconNode()
-        option_ids = json.dumps(["face-oval", "body-slim"])
+        option_ids = json.dumps(["face-oval", "body-build-slim"])
 
-        positive, negative = node.compose(option_ids, "en")
+        positive, negative = node.compose(option_ids, "zh")
 
-        self.assertTrue(positive)
-        self.assertIsInstance(negative, str)
+        self.assertEqual(positive, "椭圆脸，比例均衡，轮廓柔和\n全身人物，纤细，整体围度较小，线条轻盈")
+        self.assertEqual(
+            negative,
+            "方形脸、心形脸、圆脸、长形脸、菱形脸、长方脸、倒三角脸\n"
+            "匀称偏瘦、标准匀称、运动型、曲线明显、柔软丰润、敦实、丰满体形",
+        )
 
     def test_empty_selection_returns_empty_prompts(self):
         self.assertEqual(PersonaLexiconNode().compose("[]", "en"), ("", ""))
