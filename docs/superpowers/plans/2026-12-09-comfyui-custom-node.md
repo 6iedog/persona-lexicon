@@ -88,7 +88,7 @@
 - Extension registers a button on the Persona Atlas node and opens a modal; `getComfyUILocale()` returns normalized `zh`, `en`, or `other` from the verified ComfyUI frontend locale API.
 - New nodes initialize language once from `getComfyUILocale()`; loaded nodes keep serialized state.
 
-- [ ] **Step 1: Verify the supported ComfyUI frontend extension API and locale source** against official current documentation/source; record tested minimum/maximum versions in README and the work order.
+- [ ] **Step 1: Verify the supported ComfyUI frontend extension API and locale source** against official current documentation/source; record tested minimum/maximum versions in README and the work order. The current frontend exposes the saved locale through `app.extensionManager.setting.get('Comfy.Locale')`; confirm availability in the selected minimum supported version before using it.
 - [ ] **Step 2: Write failing frontend tests** for locale mapping, persisted-language precedence, selections round-tripping through widget state, invalid IDs being omitted, and choosing a second option in the same dimension replacing the first.
 - [ ] **Step 3: Run the frontend tests and verify expected failures** before implementing extension behavior.
 - [ ] **Step 4: Implement locale initialization and workflow state hooks** using the verified extension API; ensure locale changes do not reset existing nodes.
@@ -119,4 +119,3 @@
 - [ ] **Step 2: Test a Chinese and an English ComfyUI locale**; verify new-node defaults map appropriately and already saved node language remains unchanged.
 - [ ] **Step 3: Test invalid/obsolete option IDs and dependency mismatch**; verify execution succeeds and outputs exclude invalid selections.
 - [ ] **Step 4: Record actual supported ComfyUI versions and test evidence** in README and `WO-064`; leave the work order open if a supported runtime is unavailable.
-
