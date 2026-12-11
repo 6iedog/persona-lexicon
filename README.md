@@ -27,12 +27,9 @@ npm run dev
 
 ## ComfyUI 自定义节点
 
-将本仓库放入 ComfyUI 的 `custom_nodes/persona-lexicon/`，在仓库目录运行以下命令。更新插件后重新构建，再重启 ComfyUI。
+推荐从 [GitHub Releases](https://github.com/6iedog/persona-lexicon/releases) 下载最新的 ComfyUI 插件压缩包，或使用 ComfyUI Manager 安装。将插件目录放入 ComfyUI 的 `custom_nodes/persona-lexicon/` 后重启 ComfyUI；用户不需要安装 Node.js、npm 或执行构建命令。
 
-```sh
-npm ci
-npm run build:comfyui
-```
+仓库中的 `web/dist/` 已包含可直接加载的前端构建产物。版本标签会由 GitHub Actions 自动构建并发布压缩包；`npm run build:comfyui` 仅供项目维护者在修改前端或词库后验证和更新发布产物。
 
 在 ComfyUI 中搜索并添加 **Persona Lexicon**。点击节点上的词库按钮，浏览头像、体形、姿势、服装、场景和画风，选择特征后点击「应用」。将 `positive` 和 `negative` 两个 `STRING` 输出分别连接到正向和负面文本输入，例如启用文本输入端口的 CLIP Text Encode 节点。运行工作流时，节点根据词库组合提示词。未选择特征时，两个端口均输出空字符串。
 
@@ -49,9 +46,11 @@ npm run build:comfyui
 ## 构建与发布
 
 - `npm run build` 生成供本地预览的 `dist/`。
-- `npm run build:comfyui` 生成自定义节点的 `web/dist/` 静态资源。
+- `npm run build:comfyui` 生成自定义节点的 `web/dist/` 静态资源（维护者/CI 使用，已生成产物随仓库发布）。
 - `npm run preview` 打开本地构建产物。
 - `npm run build:release` 生成发布构建；示例图不是发布前置条件。
+
+推送形如 `v0.2.0` 的版本标签会触发 ComfyUI 插件 Release 工作流，自动构建并上传可安装的 ZIP 压缩包。
 
 词库存放于 `src/data/` 下的六个模块 JSON 文件。已生成的示例图继续按现有引用展示；新增示例图制作已暂停，缺少图片不阻塞发布。
 

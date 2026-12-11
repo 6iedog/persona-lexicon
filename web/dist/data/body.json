@@ -1,0 +1,1225 @@
+{
+  "id": "body",
+  "label": "体形",
+  "description": "选择身高、体形与身体轮廓特征；示例图将由生图模型按选项生成。",
+  "draft": false,
+  "prefix": {
+    "en": "full body character",
+    "zh": "全身人物"
+  },
+  "groups": [
+    {
+      "id": "build-group",
+      "title": "整体体形",
+      "dimensions": [
+        {
+          "id": "build",
+          "label": "体形",
+          "options": [
+            {
+              "id": "body-build-slim",
+              "label": "纤细",
+              "description": "整体围度较小，线条轻盈",
+              "positive": {
+                "en": "slender body build with a light frame",
+                "zh": "纤细，整体围度较小，线条轻盈"
+              },
+              "negative": {
+                "en": "lean balanced body with low body fat, average balanced body proportions, athletic fit physique with toned muscles, curvy figure with soft defined contours, soft full-bodied figure with gentle contours, solid stocky build with a sturdy frame, fuller plus-size body with natural proportions",
+                "zh": "匀称偏瘦、标准匀称、运动型、曲线明显、柔软丰润、敦实、丰满体形"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "body-build-lean",
+              "label": "匀称偏瘦",
+              "description": "身形修长，脂肪感较少",
+              "positive": {
+                "en": "lean balanced body with low body fat",
+                "zh": "匀称偏瘦，身形修长，脂肪感较少"
+              },
+              "negative": {
+                "en": "slender body build with a light frame, average balanced body proportions, athletic fit physique with toned muscles, curvy figure with soft defined contours, soft full-bodied figure with gentle contours, solid stocky build with a sturdy frame, fuller plus-size body with natural proportions",
+                "zh": "纤细、标准匀称、运动型、曲线明显、柔软丰润、敦实、丰满体形"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "body-build-average",
+              "label": "标准匀称",
+              "description": "身形自然协调，比例均衡",
+              "positive": {
+                "en": "average balanced body proportions",
+                "zh": "标准匀称，身形自然协调，比例均衡"
+              },
+              "negative": {
+                "en": "slender body build with a light frame, lean balanced body with low body fat, athletic fit physique with toned muscles, curvy figure with soft defined contours, soft full-bodied figure with gentle contours, solid stocky build with a sturdy frame, fuller plus-size body with natural proportions",
+                "zh": "纤细、匀称偏瘦、运动型、曲线明显、柔软丰润、敦实、丰满体形"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "body-build-athletic",
+              "label": "运动型",
+              "description": "肌肉紧实，体态有力量感",
+              "positive": {
+                "en": "athletic fit physique with toned muscles",
+                "zh": "运动型，肌肉紧实，体态有力量感"
+              },
+              "negative": {
+                "en": "slender body build with a light frame, lean balanced body with low body fat, average balanced body proportions, curvy figure with soft defined contours, soft full-bodied figure with gentle contours, solid stocky build with a sturdy frame, fuller plus-size body with natural proportions",
+                "zh": "纤细、匀称偏瘦、标准匀称、曲线明显、柔软丰润、敦实、丰满体形"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "body-build-curvy",
+              "label": "曲线明显",
+              "description": "腰胯起伏清楚，线条柔和",
+              "positive": {
+                "en": "curvy figure with soft defined contours",
+                "zh": "曲线明显，腰胯起伏清楚，线条柔和"
+              },
+              "negative": {
+                "en": "slender body build with a light frame, lean balanced body with low body fat, average balanced body proportions, athletic fit physique with toned muscles, soft full-bodied figure with gentle contours, solid stocky build with a sturdy frame, fuller plus-size body with natural proportions",
+                "zh": "纤细、匀称偏瘦、标准匀称、运动型、柔软丰润、敦实、丰满体形"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "body-build-soft",
+              "label": "柔软丰润",
+              "description": "身体饱满柔和，肌肉线条不明显",
+              "positive": {
+                "en": "soft full-bodied figure with gentle contours",
+                "zh": "柔软丰润，身体饱满柔和，肌肉线条不明显"
+              },
+              "negative": {
+                "en": "slender body build with a light frame, lean balanced body with low body fat, average balanced body proportions, athletic fit physique with toned muscles, curvy figure with soft defined contours, solid stocky build with a sturdy frame, fuller plus-size body with natural proportions",
+                "zh": "纤细、匀称偏瘦、标准匀称、运动型、曲线明显、敦实、丰满体形"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "body-build-stocky",
+              "label": "敦实",
+              "description": "骨架与躯干厚实，整体稳重",
+              "positive": {
+                "en": "solid stocky build with a sturdy frame",
+                "zh": "敦实，骨架与躯干厚实，整体稳重"
+              },
+              "negative": {
+                "en": "slender body build with a light frame, lean balanced body with low body fat, average balanced body proportions, athletic fit physique with toned muscles, curvy figure with soft defined contours, soft full-bodied figure with gentle contours, fuller plus-size body with natural proportions",
+                "zh": "纤细、匀称偏瘦、标准匀称、运动型、曲线明显、柔软丰润、丰满体形"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "body-build-plus",
+              "label": "丰满体形",
+              "description": "身体围度丰满，体态自然舒展",
+              "positive": {
+                "en": "fuller plus-size body with natural proportions",
+                "zh": "丰满体形，身体围度丰满，体态自然舒展"
+              },
+              "negative": {
+                "en": "slender body build with a light frame, lean balanced body with low body fat, average balanced body proportions, athletic fit physique with toned muscles, curvy figure with soft defined contours, soft full-bodied figure with gentle contours, solid stocky build with a sturdy frame",
+                "zh": "纤细、匀称偏瘦、标准匀称、运动型、曲线明显、柔软丰润、敦实"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "frame",
+          "label": "骨架",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "frame-small",
+              "label": "小骨架",
+              "description": "骨骼关节纤细，整体框架轻巧",
+              "positive": {
+                "en": "small delicate bone structure",
+                "zh": "小骨架，骨骼关节纤细，整体框架轻巧"
+              },
+              "negative": {
+                "en": "medium balanced bone structure, large sturdy bone structure with broad joints, slender angular frame with visible bony landmarks",
+                "zh": "中等骨架、大骨架、骨感轮廓"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "frame-medium",
+              "label": "中等骨架",
+              "description": "骨架尺度适中，身体比例协调",
+              "positive": {
+                "en": "medium balanced bone structure",
+                "zh": "中等骨架，骨架尺度适中，身体比例协调"
+              },
+              "negative": {
+                "en": "small delicate bone structure, large sturdy bone structure with broad joints, slender angular frame with visible bony landmarks",
+                "zh": "小骨架、大骨架、骨感轮廓"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "frame-large",
+              "label": "大骨架",
+              "description": "关节与骨骼宽度较大，轮廓稳健",
+              "positive": {
+                "en": "large sturdy bone structure with broad joints",
+                "zh": "大骨架，关节与骨骼宽度较大，轮廓稳健"
+              },
+              "negative": {
+                "en": "small delicate bone structure, medium balanced bone structure, slender angular frame with visible bony landmarks",
+                "zh": "小骨架、中等骨架、骨感轮廓"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "frame-angular",
+              "label": "骨感轮廓",
+              "description": "骨点较明显，身体线条清瘦",
+              "positive": {
+                "en": "slender angular frame with visible bony landmarks",
+                "zh": "骨感轮廓，骨点较明显，身体线条清瘦"
+              },
+              "negative": {
+                "en": "small delicate bone structure, medium balanced bone structure, large sturdy bone structure with broad joints",
+                "zh": "小骨架、中等骨架、大骨架"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "distribution",
+          "label": "体积分布",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "distribution-upper",
+              "label": "上身集中",
+              "description": "体积感主要集中在胸肩与上臂",
+              "positive": {
+                "en": "fuller upper body with more volume in the chest and shoulders",
+                "zh": "上身集中，体积感主要集中在胸肩与上臂"
+              },
+              "negative": {
+                "en": "fuller lower body with more volume in the hips and thighs, evenly distributed body fullness, fuller midsection with natural waist and abdomen volume",
+                "zh": "下身集中、均匀分布、腰腹集中"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "distribution-lower",
+              "label": "下身集中",
+              "description": "体积感主要集中在臀胯与大腿",
+              "positive": {
+                "en": "fuller lower body with more volume in the hips and thighs",
+                "zh": "下身集中，体积感主要集中在臀胯与大腿"
+              },
+              "negative": {
+                "en": "fuller upper body with more volume in the chest and shoulders, evenly distributed body fullness, fuller midsection with natural waist and abdomen volume",
+                "zh": "上身集中、均匀分布、腰腹集中"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "distribution-even",
+              "label": "均匀分布",
+              "description": "身体体积感分布均衡",
+              "positive": {
+                "en": "evenly distributed body fullness",
+                "zh": "均匀分布，身体体积感分布均衡"
+              },
+              "negative": {
+                "en": "fuller upper body with more volume in the chest and shoulders, fuller lower body with more volume in the hips and thighs, fuller midsection with natural waist and abdomen volume",
+                "zh": "上身集中、下身集中、腰腹集中"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "distribution-midsection",
+              "label": "腰腹集中",
+              "description": "身体体积感主要集中在腰腹区域",
+              "positive": {
+                "en": "fuller midsection with natural waist and abdomen volume",
+                "zh": "腰腹集中，身体体积感主要集中在腰腹区域"
+              },
+              "negative": {
+                "en": "fuller upper body with more volume in the chest and shoulders, fuller lower body with more volume in the hips and thighs, evenly distributed body fullness",
+                "zh": "上身集中、下身集中、均匀分布"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "muscle",
+          "label": "肌肉线条",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "muscle-defined",
+              "label": "清晰肌肉",
+              "description": "肌肉分区明显，训练感强",
+              "positive": {
+                "en": "clearly defined muscular physique",
+                "zh": "清晰肌肉，肌肉分区明显，训练感强"
+              },
+              "negative": {
+                "en": "subtle natural muscle definition, smooth body contours with minimal visible muscle separation, lean endurance-athlete physique with compact toned muscles",
+                "zh": "轻微肌肉线条、平滑线条、耐力型体态"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "muscle-subtle",
+              "label": "轻微肌肉线条",
+              "description": "肌肉轮廓自然，不显夸张",
+              "positive": {
+                "en": "subtle natural muscle definition",
+                "zh": "轻微肌肉线条，肌肉轮廓自然，不显夸张"
+              },
+              "negative": {
+                "en": "clearly defined muscular physique, smooth body contours with minimal visible muscle separation, lean endurance-athlete physique with compact toned muscles",
+                "zh": "清晰肌肉、平滑线条、耐力型体态"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "muscle-smooth",
+              "label": "平滑线条",
+              "description": "肌肉分界柔和，整体线条顺滑",
+              "positive": {
+                "en": "smooth body contours with minimal visible muscle separation",
+                "zh": "平滑线条，肌肉分界柔和，整体线条顺滑"
+              },
+              "negative": {
+                "en": "clearly defined muscular physique, subtle natural muscle definition, lean endurance-athlete physique with compact toned muscles",
+                "zh": "清晰肌肉、轻微肌肉线条、耐力型体态"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "muscle-endurance",
+              "label": "耐力型体态",
+              "description": "精瘦紧实，肌肉不过分膨大",
+              "positive": {
+                "en": "lean endurance-athlete physique with compact toned muscles",
+                "zh": "耐力型体态，精瘦紧实，肌肉不过分膨大"
+              },
+              "negative": {
+                "en": "clearly defined muscular physique, subtle natural muscle definition, smooth body contours with minimal visible muscle separation",
+                "zh": "清晰肌肉、轻微肌肉线条、平滑线条"
+              },
+              "exampleImage": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "height-group",
+      "title": "身高与比例",
+      "dimensions": [
+        {
+          "id": "height",
+          "label": "身高",
+          "options": [
+            {
+              "id": "body-height-petite",
+              "label": "娇小身高",
+              "description": "整体身高偏矮，骨架小巧",
+              "positive": {
+                "en": "petite short stature with a small frame",
+                "zh": "娇小身高，整体身高偏矮，骨架小巧"
+              },
+              "negative": {
+                "en": "short stature with natural body proportions, average height, tall stature with long elegant proportions, very tall elongated stature, compact body proportions with a low center of gravity",
+                "zh": "偏矮、中等身高、高挑、修长高个、紧凑比例"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "body-height-short",
+              "label": "偏矮",
+              "description": "低于平均身高，比例自然",
+              "positive": {
+                "en": "short stature with natural body proportions",
+                "zh": "偏矮，低于平均身高，比例自然"
+              },
+              "negative": {
+                "en": "petite short stature with a small frame, average height, tall stature with long elegant proportions, very tall elongated stature, compact body proportions with a low center of gravity",
+                "zh": "娇小身高、中等身高、高挑、修长高个、紧凑比例"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "body-height-average",
+              "label": "中等身高",
+              "description": "身高处于常见范围",
+              "positive": {
+                "en": "average height",
+                "zh": "中等身高，身高处于常见范围"
+              },
+              "negative": {
+                "en": "petite short stature with a small frame, short stature with natural body proportions, tall stature with long elegant proportions, very tall elongated stature, compact body proportions with a low center of gravity",
+                "zh": "娇小身高、偏矮、高挑、修长高个、紧凑比例"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "body-height-tall",
+              "label": "高挑",
+              "description": "身高偏高，四肢比例修长",
+              "positive": {
+                "en": "tall stature with long elegant proportions",
+                "zh": "高挑，身高偏高，四肢比例修长"
+              },
+              "negative": {
+                "en": "petite short stature with a small frame, short stature with natural body proportions, average height, very tall elongated stature, compact body proportions with a low center of gravity",
+                "zh": "娇小身高、偏矮、中等身高、修长高个、紧凑比例"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "body-height-very-tall",
+              "label": "修长高个",
+              "description": "身高突出，整体纵向线条明显",
+              "positive": {
+                "en": "very tall elongated stature",
+                "zh": "修长高个，身高突出，整体纵向线条明显"
+              },
+              "negative": {
+                "en": "petite short stature with a small frame, short stature with natural body proportions, average height, tall stature with long elegant proportions, compact body proportions with a low center of gravity",
+                "zh": "娇小身高、偏矮、中等身高、高挑、紧凑比例"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "body-height-compact",
+              "label": "紧凑比例",
+              "description": "躯干与四肢比例集中，重心偏低",
+              "positive": {
+                "en": "compact body proportions with a low center of gravity",
+                "zh": "紧凑比例，躯干与四肢比例集中，重心偏低"
+              },
+              "negative": {
+                "en": "petite short stature with a small frame, short stature with natural body proportions, average height, tall stature with long elegant proportions, very tall elongated stature",
+                "zh": "娇小身高、偏矮、中等身高、高挑、修长高个"
+              },
+              "exampleImage": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shoulder-group",
+      "title": "肩颈",
+      "dimensions": [
+        {
+          "id": "shoulderWidth",
+          "label": "肩宽",
+          "options": [
+            {
+              "id": "shoulder-narrow",
+              "label": "窄肩",
+              "description": "肩宽较窄，轮廓轻巧",
+              "positive": {
+                "en": "narrow shoulders with a delicate frame",
+                "zh": "窄肩，肩宽较窄，轮廓轻巧"
+              },
+              "negative": {
+                "en": "balanced shoulder width in proportion to the hips, broad shoulders with a strong silhouette",
+                "zh": "平衡肩宽、宽肩"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "shoulder-balanced",
+              "label": "平衡肩宽",
+              "description": "肩部宽度与胯部协调",
+              "positive": {
+                "en": "balanced shoulder width in proportion to the hips",
+                "zh": "平衡肩宽，肩部宽度与胯部协调"
+              },
+              "negative": {
+                "en": "narrow shoulders with a delicate frame, broad shoulders with a strong silhouette",
+                "zh": "窄肩、宽肩"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "shoulder-broad",
+              "label": "宽肩",
+              "description": "肩部横向宽阔，轮廓有力量感",
+              "positive": {
+                "en": "broad shoulders with a strong silhouette",
+                "zh": "宽肩，肩部横向宽阔，轮廓有力量感"
+              },
+              "negative": {
+                "en": "narrow shoulders with a delicate frame, balanced shoulder width in proportion to the hips",
+                "zh": "窄肩、平衡肩宽"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "shoulderLine",
+          "label": "肩线",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "shoulder-sloped",
+              "label": "溜肩",
+              "description": "肩线从颈部向外自然下斜",
+              "positive": {
+                "en": "gently sloped shoulders",
+                "zh": "溜肩，肩线从颈部向外自然下斜"
+              },
+              "negative": {
+                "en": "straight squared shoulder line, soft rounded shoulder contours",
+                "zh": "平直肩线、圆肩线"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "shoulder-square",
+              "label": "平直肩线",
+              "description": "肩线横向舒展，转折清楚",
+              "positive": {
+                "en": "straight squared shoulder line",
+                "zh": "平直肩线，肩线横向舒展，转折清楚"
+              },
+              "negative": {
+                "en": "gently sloped shoulders, soft rounded shoulder contours",
+                "zh": "溜肩、圆肩线"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "shoulder-rounded",
+              "label": "圆肩线",
+              "description": "肩头圆润，线条柔和",
+              "positive": {
+                "en": "soft rounded shoulder contours",
+                "zh": "圆肩线，肩头圆润，线条柔和"
+              },
+              "negative": {
+                "en": "gently sloped shoulders, straight squared shoulder line",
+                "zh": "溜肩、平直肩线"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "neck",
+          "label": "颈部",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "neck-short",
+              "label": "短颈",
+              "description": "颈部纵向比例短，肩颈紧凑",
+              "positive": {
+                "en": "short neck with compact shoulder proportions",
+                "zh": "短颈，颈部纵向比例短，肩颈紧凑"
+              },
+              "negative": {
+                "en": "long elegant neck, thick strong neck with athletic definition, slender neck with delicate visible collarbones",
+                "zh": "修长颈部、结实颈部、纤细颈部"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "neck-long",
+              "label": "修长颈部",
+              "description": "颈部线条优雅，纵向比例明显",
+              "positive": {
+                "en": "long elegant neck",
+                "zh": "修长颈部，颈部线条优雅，纵向比例明显"
+              },
+              "negative": {
+                "en": "short neck with compact shoulder proportions, thick strong neck with athletic definition, slender neck with delicate visible collarbones",
+                "zh": "短颈、结实颈部、纤细颈部"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "neck-strong",
+              "label": "结实颈部",
+              "description": "颈部肌肉厚实，连接肩部有力",
+              "positive": {
+                "en": "thick strong neck with athletic definition",
+                "zh": "结实颈部，颈部肌肉厚实，连接肩部有力"
+              },
+              "negative": {
+                "en": "short neck with compact shoulder proportions, long elegant neck, slender neck with delicate visible collarbones",
+                "zh": "短颈、修长颈部、纤细颈部"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "neck-slender",
+              "label": "纤细颈部",
+              "description": "颈部线条轻盈，锁骨清晰",
+              "positive": {
+                "en": "slender neck with delicate visible collarbones",
+                "zh": "纤细颈部，颈部线条轻盈，锁骨清晰"
+              },
+              "negative": {
+                "en": "short neck with compact shoulder proportions, long elegant neck, thick strong neck with athletic definition",
+                "zh": "短颈、修长颈部、结实颈部"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "clavicle",
+          "label": "锁骨",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "clavicle-visible",
+              "label": "锁骨明显",
+              "description": "锁骨轮廓清楚，肩颈骨感",
+              "positive": {
+                "en": "prominent visible collarbones",
+                "zh": "锁骨明显，锁骨轮廓清楚，肩颈骨感"
+              },
+              "negative": {
+                "en": "softly defined collarbones with gentle shoulder transitions, broad horizontal collarbones creating a wide shoulder line",
+                "zh": "锁骨柔和、横向锁骨"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clavicle-soft",
+              "label": "锁骨柔和",
+              "description": "锁骨浅淡，肩颈过渡圆润",
+              "positive": {
+                "en": "softly defined collarbones with gentle shoulder transitions",
+                "zh": "锁骨柔和，锁骨浅淡，肩颈过渡圆润"
+              },
+              "negative": {
+                "en": "prominent visible collarbones, broad horizontal collarbones creating a wide shoulder line",
+                "zh": "锁骨明显、横向锁骨"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "clavicle-broad",
+              "label": "横向锁骨",
+              "description": "锁骨横向舒展，肩线显宽",
+              "positive": {
+                "en": "broad horizontal collarbones creating a wide shoulder line",
+                "zh": "横向锁骨，锁骨横向舒展，肩线显宽"
+              },
+              "negative": {
+                "en": "prominent visible collarbones, softly defined collarbones with gentle shoulder transitions",
+                "zh": "锁骨明显、锁骨柔和"
+              },
+              "exampleImage": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "torso-group",
+      "title": "躯干",
+      "dimensions": [
+        {
+          "id": "torsoShape",
+          "label": "躯干轮廓",
+          "options": [
+            {
+              "id": "torso-straight",
+              "label": "直筒躯干",
+              "description": "肩腰胯宽度接近，轮廓平直",
+              "positive": {
+                "en": "straight body silhouette with similar shoulder waist and hip widths",
+                "zh": "直筒躯干，肩腰胯宽度接近，轮廓平直"
+              },
+              "negative": {
+                "en": "hourglass torso with a clearly defined waist, inverted triangle torso with broad shoulders and a tapered waist, pear-shaped torso with fuller hips than shoulders",
+                "zh": "沙漏躯干、倒三角躯干、梨形躯干"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "torso-hourglass",
+              "label": "沙漏躯干",
+              "description": "肩胯饱满，腰部收窄明显",
+              "positive": {
+                "en": "hourglass torso with a clearly defined waist",
+                "zh": "沙漏躯干，肩胯饱满，腰部收窄明显"
+              },
+              "negative": {
+                "en": "straight body silhouette with similar shoulder waist and hip widths, inverted triangle torso with broad shoulders and a tapered waist, pear-shaped torso with fuller hips than shoulders",
+                "zh": "直筒躯干、倒三角躯干、梨形躯干"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "torso-vshape",
+              "label": "倒三角躯干",
+              "description": "肩部宽阔，向腰部逐渐收窄",
+              "positive": {
+                "en": "inverted triangle torso with broad shoulders and a tapered waist",
+                "zh": "倒三角躯干，肩部宽阔，向腰部逐渐收窄"
+              },
+              "negative": {
+                "en": "straight body silhouette with similar shoulder waist and hip widths, hourglass torso with a clearly defined waist, pear-shaped torso with fuller hips than shoulders",
+                "zh": "直筒躯干、沙漏躯干、梨形躯干"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "torso-pear",
+              "label": "梨形躯干",
+              "description": "胯部宽于肩部，重心偏下",
+              "positive": {
+                "en": "pear-shaped torso with fuller hips than shoulders",
+                "zh": "梨形躯干，胯部宽于肩部，重心偏下"
+              },
+              "negative": {
+                "en": "straight body silhouette with similar shoulder waist and hip widths, hourglass torso with a clearly defined waist, inverted triangle torso with broad shoulders and a tapered waist",
+                "zh": "直筒躯干、沙漏躯干、倒三角躯干"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "torsoLength",
+          "label": "躯干长度",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "torso-short",
+              "label": "短躯干",
+              "description": "肩至腰的纵向距离较短",
+              "positive": {
+                "en": "short torso proportions",
+                "zh": "短躯干，肩至腰的纵向距离较短"
+              },
+              "negative": {
+                "en": "long torso proportions",
+                "zh": "长躯干"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "torso-long",
+              "label": "长躯干",
+              "description": "肩至腰的纵向距离较长",
+              "positive": {
+                "en": "long torso proportions",
+                "zh": "长躯干，肩至腰的纵向距离较长"
+              },
+              "negative": {
+                "en": "short torso proportions",
+                "zh": "短躯干"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "chest",
+          "label": "胸廓",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "chest-flat",
+              "label": "平坦胸廓",
+              "description": "胸前轮廓平直，整体偏中性",
+              "positive": {
+                "en": "flat chest with a neutral natural torso contour",
+                "zh": "平坦胸廓，胸前轮廓平直，整体偏中性"
+              },
+              "negative": {
+                "en": "full chest with natural body proportions, defined pectoral muscles with a firm chest contour, soft natural chest contours",
+                "zh": "饱满胸廓、胸肌轮廓、柔和胸部线条"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "chest-full",
+              "label": "饱满胸廓",
+              "description": "胸前轮廓饱满，比例自然",
+              "positive": {
+                "en": "full chest with natural body proportions",
+                "zh": "饱满胸廓，胸前轮廓饱满，比例自然"
+              },
+              "negative": {
+                "en": "flat chest with a neutral natural torso contour, defined pectoral muscles with a firm chest contour, soft natural chest contours",
+                "zh": "平坦胸廓、胸肌轮廓、柔和胸部线条"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "chest-muscular",
+              "label": "胸肌轮廓",
+              "description": "胸部肌肉紧实，边缘清楚",
+              "positive": {
+                "en": "defined pectoral muscles with a firm chest contour",
+                "zh": "胸肌轮廓，胸部肌肉紧实，边缘清楚"
+              },
+              "negative": {
+                "en": "flat chest with a neutral natural torso contour, full chest with natural body proportions, soft natural chest contours",
+                "zh": "平坦胸廓、饱满胸廓、柔和胸部线条"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "chest-soft",
+              "label": "柔和胸部线条",
+              "description": "胸前线条自然柔和，不过度强调",
+              "positive": {
+                "en": "soft natural chest contours",
+                "zh": "柔和胸部线条，胸前线条自然柔和，不过度强调"
+              },
+              "negative": {
+                "en": "flat chest with a neutral natural torso contour, full chest with natural body proportions, defined pectoral muscles with a firm chest contour",
+                "zh": "平坦胸廓、饱满胸廓、胸肌轮廓"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "waist",
+          "label": "腰线",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "waist-defined",
+              "label": "腰线明显",
+              "description": "腰部收束清楚，曲线鲜明",
+              "positive": {
+                "en": "clearly defined narrow waist",
+                "zh": "腰线明显，腰部收束清楚，曲线鲜明"
+              },
+              "negative": {
+                "en": "natural straight waistline with subtle taper, high waist placement creating longer leg proportions, low waist placement with a longer torso",
+                "zh": "自然直腰、高腰比例、低腰比例"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "waist-straight",
+              "label": "自然直腰",
+              "description": "腰部线条平顺，收束不明显",
+              "positive": {
+                "en": "natural straight waistline with subtle taper",
+                "zh": "自然直腰，腰部线条平顺，收束不明显"
+              },
+              "negative": {
+                "en": "clearly defined narrow waist, high waist placement creating longer leg proportions, low waist placement with a longer torso",
+                "zh": "腰线明显、高腰比例、低腰比例"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "waist-high",
+              "label": "高腰比例",
+              "description": "腰线位置偏高，腿部显长",
+              "positive": {
+                "en": "high waist placement creating longer leg proportions",
+                "zh": "高腰比例，腰线位置偏高，腿部显长"
+              },
+              "negative": {
+                "en": "clearly defined narrow waist, natural straight waistline with subtle taper, low waist placement with a longer torso",
+                "zh": "腰线明显、自然直腰、低腰比例"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "waist-low",
+              "label": "低腰比例",
+              "description": "腰线位置偏低，躯干显长",
+              "positive": {
+                "en": "low waist placement with a longer torso",
+                "zh": "低腰比例，腰线位置偏低，躯干显长"
+              },
+              "negative": {
+                "en": "clearly defined narrow waist, natural straight waistline with subtle taper, high waist placement creating longer leg proportions",
+                "zh": "腰线明显、自然直腰、高腰比例"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "abdomen",
+          "label": "腹部",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "abdomen-flat",
+              "label": "平坦腹部",
+              "description": "腹部平顺，轮廓紧实",
+              "positive": {
+                "en": "flat toned abdomen",
+                "zh": "平坦腹部，腹部平顺，轮廓紧实"
+              },
+              "negative": {
+                "en": "soft natural abdomen with gentle fullness, subtle defined abdominal muscles, rounded full abdomen with a relaxed natural shape",
+                "zh": "柔软腹部、腹肌线条、圆润腹部"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "abdomen-soft",
+              "label": "柔软腹部",
+              "description": "腹部有自然柔软的起伏",
+              "positive": {
+                "en": "soft natural abdomen with gentle fullness",
+                "zh": "柔软腹部，腹部有自然柔软的起伏"
+              },
+              "negative": {
+                "en": "flat toned abdomen, subtle defined abdominal muscles, rounded full abdomen with a relaxed natural shape",
+                "zh": "平坦腹部、腹肌线条、圆润腹部"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "abdomen-defined",
+              "label": "腹肌线条",
+              "description": "腹部肌肉分区清楚但不过度夸张",
+              "positive": {
+                "en": "subtle defined abdominal muscles",
+                "zh": "腹肌线条，腹部肌肉分区清楚但不过度夸张"
+              },
+              "negative": {
+                "en": "flat toned abdomen, soft natural abdomen with gentle fullness, rounded full abdomen with a relaxed natural shape",
+                "zh": "平坦腹部、柔软腹部、圆润腹部"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "abdomen-full",
+              "label": "圆润腹部",
+              "description": "腹部饱满圆润，体态放松",
+              "positive": {
+                "en": "rounded full abdomen with a relaxed natural shape",
+                "zh": "圆润腹部，腹部饱满圆润，体态放松"
+              },
+              "negative": {
+                "en": "flat toned abdomen, soft natural abdomen with gentle fullness, subtle defined abdominal muscles",
+                "zh": "平坦腹部、柔软腹部、腹肌线条"
+              },
+              "exampleImage": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hip-group",
+      "title": "胯与臀",
+      "dimensions": [
+        {
+          "id": "hips",
+          "label": "胯部",
+          "options": [
+            {
+              "id": "hip-narrow",
+              "label": "窄胯",
+              "description": "胯部收窄，骨盆横向较小",
+              "positive": {
+                "en": "narrow hips with a compact pelvis",
+                "zh": "窄胯，胯部收窄，骨盆横向较小"
+              },
+              "negative": {
+                "en": "balanced hip width in proportion to the shoulders, wide hips with a broad pelvis, rounded hip contours flowing softly into the thighs, straight hip line with subtle curves",
+                "zh": "匀称胯宽、宽胯、圆润胯线、直胯线"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "hip-balanced",
+              "label": "匀称胯宽",
+              "description": "胯部宽度与肩腰自然协调",
+              "positive": {
+                "en": "balanced hip width in proportion to the shoulders",
+                "zh": "匀称胯宽，胯部宽度与肩腰自然协调"
+              },
+              "negative": {
+                "en": "narrow hips with a compact pelvis, wide hips with a broad pelvis, rounded hip contours flowing softly into the thighs, straight hip line with subtle curves",
+                "zh": "窄胯、宽胯、圆润胯线、直胯线"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "hip-wide",
+              "label": "宽胯",
+              "description": "骨盆横向较宽，腰胯对比明显",
+              "positive": {
+                "en": "wide hips with a broad pelvis",
+                "zh": "宽胯，骨盆横向较宽，腰胯对比明显"
+              },
+              "negative": {
+                "en": "narrow hips with a compact pelvis, balanced hip width in proportion to the shoulders, rounded hip contours flowing softly into the thighs, straight hip line with subtle curves",
+                "zh": "窄胯、匀称胯宽、圆润胯线、直胯线"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "hip-rounded",
+              "label": "圆润胯线",
+              "description": "胯部向大腿过渡饱满柔和",
+              "positive": {
+                "en": "rounded hip contours flowing softly into the thighs",
+                "zh": "圆润胯线，胯部向大腿过渡饱满柔和"
+              },
+              "negative": {
+                "en": "narrow hips with a compact pelvis, balanced hip width in proportion to the shoulders, wide hips with a broad pelvis, straight hip line with subtle curves",
+                "zh": "窄胯、匀称胯宽、宽胯、直胯线"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "hip-straight",
+              "label": "直胯线",
+              "description": "腰胯衔接平直，曲线较少",
+              "positive": {
+                "en": "straight hip line with subtle curves",
+                "zh": "直胯线，腰胯衔接平直，曲线较少"
+              },
+              "negative": {
+                "en": "narrow hips with a compact pelvis, balanced hip width in proportion to the shoulders, wide hips with a broad pelvis, rounded hip contours flowing softly into the thighs",
+                "zh": "窄胯、匀称胯宽、宽胯、圆润胯线"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "glutes",
+          "label": "臀部",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "glute-flat",
+              "label": "平直臀线",
+              "description": "臀部线条自然平缓",
+              "positive": {
+                "en": "naturally flat subtle glute contour",
+                "zh": "平直臀线，臀部线条自然平缓"
+              },
+              "negative": {
+                "en": "rounded full glute shape, firm athletic glutes with a lifted contour, soft naturally full glute shape",
+                "zh": "圆润臀形、紧实臀线、柔软臀形"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "glute-rounded",
+              "label": "圆润臀形",
+              "description": "臀部饱满圆润，轮廓柔和",
+              "positive": {
+                "en": "rounded full glute shape",
+                "zh": "圆润臀形，臀部饱满圆润，轮廓柔和"
+              },
+              "negative": {
+                "en": "naturally flat subtle glute contour, firm athletic glutes with a lifted contour, soft naturally full glute shape",
+                "zh": "平直臀线、紧实臀线、柔软臀形"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "glute-athletic",
+              "label": "紧实臀线",
+              "description": "臀部肌肉紧实，线条上提",
+              "positive": {
+                "en": "firm athletic glutes with a lifted contour",
+                "zh": "紧实臀线，臀部肌肉紧实，线条上提"
+              },
+              "negative": {
+                "en": "naturally flat subtle glute contour, rounded full glute shape, soft naturally full glute shape",
+                "zh": "平直臀线、圆润臀形、柔软臀形"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "glute-soft",
+              "label": "柔软臀形",
+              "description": "臀部饱满而自然柔软",
+              "positive": {
+                "en": "soft naturally full glute shape",
+                "zh": "柔软臀形，臀部饱满而自然柔软"
+              },
+              "negative": {
+                "en": "naturally flat subtle glute contour, rounded full glute shape, firm athletic glutes with a lifted contour",
+                "zh": "平直臀线、圆润臀形、紧实臀线"
+              },
+              "exampleImage": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "limbs-group",
+      "title": "四肢",
+      "dimensions": [
+        {
+          "id": "legLength",
+          "label": "腿长比例",
+          "options": [
+            {
+              "id": "legs-long",
+              "label": "长腿比例",
+              "description": "腿部纵向比例突出，身形显高",
+              "positive": {
+                "en": "long legs with elongated proportions",
+                "zh": "长腿比例，腿部纵向比例突出，身形显高"
+              },
+              "negative": {
+                "en": "balanced leg-to-torso proportions, shorter leg proportions with a low center of gravity",
+                "zh": "均衡腿长、短腿比例"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "legs-balanced",
+              "label": "均衡腿长",
+              "description": "腿长与躯干比例自然协调",
+              "positive": {
+                "en": "balanced leg-to-torso proportions",
+                "zh": "均衡腿长，腿长与躯干比例自然协调"
+              },
+              "negative": {
+                "en": "long legs with elongated proportions, shorter leg proportions with a low center of gravity",
+                "zh": "长腿比例、短腿比例"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "legs-short",
+              "label": "短腿比例",
+              "description": "腿部比例偏短，重心自然偏低",
+              "positive": {
+                "en": "shorter leg proportions with a low center of gravity",
+                "zh": "短腿比例，腿部比例偏短，重心自然偏低"
+              },
+              "negative": {
+                "en": "long legs with elongated proportions, balanced leg-to-torso proportions",
+                "zh": "长腿比例、均衡腿长"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "legLine",
+          "label": "腿部线条",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "legs-muscular",
+              "label": "结实腿部",
+              "description": "大腿小腿肌肉线条紧实",
+              "positive": {
+                "en": "strong toned legs with defined muscle",
+                "zh": "结实腿部，大腿小腿肌肉线条紧实"
+              },
+              "negative": {
+                "en": "soft rounded leg contours with gentle definition",
+                "zh": "柔和腿部线条"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "legs-soft",
+              "label": "柔和腿部线条",
+              "description": "腿部轮廓圆润，肌肉感较弱",
+              "positive": {
+                "en": "soft rounded leg contours with gentle definition",
+                "zh": "柔和腿部线条，腿部轮廓圆润，肌肉感较弱"
+              },
+              "negative": {
+                "en": "strong toned legs with defined muscle",
+                "zh": "结实腿部"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "arms",
+          "label": "手臂",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "arms-slender",
+              "label": "纤细手臂",
+              "description": "上臂与前臂线条轻盈",
+              "positive": {
+                "en": "slender arms with delicate contours",
+                "zh": "纤细手臂，上臂与前臂线条轻盈"
+              },
+              "negative": {
+                "en": "toned arms with subtle muscle definition, strong muscular arms with powerful proportions, soft rounded arms with natural fullness",
+                "zh": "紧实手臂、有力手臂、柔软手臂"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "arms-toned",
+              "label": "紧实手臂",
+              "description": "手臂肌肉有轻微清晰度",
+              "positive": {
+                "en": "toned arms with subtle muscle definition",
+                "zh": "紧实手臂，手臂肌肉有轻微清晰度"
+              },
+              "negative": {
+                "en": "slender arms with delicate contours, strong muscular arms with powerful proportions, soft rounded arms with natural fullness",
+                "zh": "纤细手臂、有力手臂、柔软手臂"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "arms-strong",
+              "label": "有力手臂",
+              "description": "上臂厚实，力量感明显",
+              "positive": {
+                "en": "strong muscular arms with powerful proportions",
+                "zh": "有力手臂，上臂厚实，力量感明显"
+              },
+              "negative": {
+                "en": "slender arms with delicate contours, toned arms with subtle muscle definition, soft rounded arms with natural fullness",
+                "zh": "纤细手臂、紧实手臂、柔软手臂"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "arms-soft",
+              "label": "柔软手臂",
+              "description": "手臂线条圆润自然",
+              "positive": {
+                "en": "soft rounded arms with natural fullness",
+                "zh": "柔软手臂，手臂线条圆润自然"
+              },
+              "negative": {
+                "en": "slender arms with delicate contours, toned arms with subtle muscle definition, strong muscular arms with powerful proportions",
+                "zh": "纤细手臂、紧实手臂、有力手臂"
+              },
+              "exampleImage": null
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

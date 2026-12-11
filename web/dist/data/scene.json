@@ -1,0 +1,1410 @@
+{
+  "id": "scene",
+  "label": "场景",
+  "description": "可以先选地点，再按需要补充时段、天气、光线和取景。",
+  "draft": false,
+  "groups": [
+    {
+      "id": "scene-location-group",
+      "title": "地点与年代",
+      "dimensions": [
+        {
+          "id": "sceneLocation",
+          "label": "地点",
+          "options": [
+            {
+              "id": "sceneLocation-studio",
+              "label": "摄影棚",
+              "description": "摄影棚内有干净的无缝背景",
+              "positive": {
+                "en": "in a studio with a seamless backdrop",
+                "zh": "摄影棚内有干净的无缝背景"
+              },
+              "negative": {
+                "en": "cluttered room furnishings",
+                "zh": "杂乱房间陈设"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "sceneLocation-living-room",
+              "label": "客厅",
+              "description": "室内摆有沙发、茶几和家居陈设",
+              "positive": {
+                "en": "in a living room furnished with a sofa and coffee table",
+                "zh": "室内摆有沙发、茶几和家居陈设"
+              },
+              "negative": {
+                "en": "commercial storefronts",
+                "zh": "商业店面"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "sceneLocation-cafe",
+              "label": "咖啡馆",
+              "description": "室内摆有小桌椅和咖啡吧台",
+              "positive": {
+                "en": "inside a café with small tables and a coffee counter",
+                "zh": "室内摆有小桌椅和咖啡吧台"
+              },
+              "negative": {
+                "en": "warehouse storage racks",
+                "zh": "仓库货架"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "sceneLocation-library",
+              "label": "图书馆",
+              "description": "高书架和阅览桌围合室内空间",
+              "positive": {
+                "en": "in a library lined with tall bookshelves and reading tables",
+                "zh": "高书架和阅览桌围合室内空间"
+              },
+              "negative": {
+                "en": "empty industrial shelving",
+                "zh": "空置工业货架"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "sceneLocation-station",
+              "label": "车站站台",
+              "description": "站台边缘与轨道向远处延伸",
+              "positive": {
+                "en": "on a station platform with tracks receding into the distance",
+                "zh": "站台边缘与轨道向远处延伸"
+              },
+              "negative": {
+                "en": "cars parked across the platform",
+                "zh": "站台上停满汽车"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "sceneLocation-alley",
+              "label": "城市街巷",
+              "description": "窄街两旁是连续的店面和建筑立面",
+              "positive": {
+                "en": "in a narrow city alley lined with shops and building façades",
+                "zh": "窄街两旁是连续的店面和建筑立面"
+              },
+              "negative": {
+                "en": "wide multilane highway",
+                "zh": "宽阔的多车道公路"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "sceneLocation-roof",
+              "label": "城市楼顶",
+              "description": "从屋顶边缘望见远处的城市天际线",
+              "positive": {
+                "en": "on a rooftop overlooking a city skyline",
+                "zh": "从屋顶边缘望见远处的城市天际线"
+              },
+              "negative": {
+                "en": "low enclosed ceiling",
+                "zh": "封闭低矮的天花板"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "sceneLocation-courtyard",
+              "label": "庭院",
+              "description": "院墙与铺地围出半封闭空间",
+              "positive": {
+                "en": "in a courtyard enclosed by walls and paved paths",
+                "zh": "院墙与铺地围出半封闭空间"
+              },
+              "negative": {
+                "en": "uninterrupted open highway",
+                "zh": "一望无际的公路"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "sceneLocation-forest",
+              "label": "林地",
+              "description": "树干错落，林冠遮住部分天空",
+              "positive": {
+                "en": "in a woodland with staggered tree trunks and a partial canopy",
+                "zh": "树干错落，林冠遮住部分天空"
+              },
+              "negative": {
+                "en": "treeless open terrain",
+                "zh": "没有树的开阔地面"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "sceneLocation-meadow",
+              "label": "草甸",
+              "description": "低草与零散野花铺展到远处",
+              "positive": {
+                "en": "in an open meadow of low grass and scattered wildflowers",
+                "zh": "低草与零散野花铺展到远处"
+              },
+              "negative": {
+                "en": "dense building façades",
+                "zh": "密集的建筑立面"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "sceneLocation-shore",
+              "label": "海岸",
+              "description": "海面、潮线和岸边沿地平线展开",
+              "positive": {
+                "en": "on a shoreline with waves and a visible tide line",
+                "zh": "海面、潮线和岸边沿地平线展开"
+              },
+              "negative": {
+                "en": "fully enclosed indoor walls",
+                "zh": "完全封闭的室内墙壁"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "sceneLocation-mountain",
+              "label": "山地",
+              "description": "坡面起伏，远处有层叠山脊",
+              "positive": {
+                "en": "in mountainous terrain with sloping ground and layered ridges",
+                "zh": "坡面起伏，远处有层叠山脊"
+              },
+              "negative": {
+                "en": "flat uninterrupted terrain",
+                "zh": "完全平坦的地势"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "sceneLocation-desert",
+              "label": "沙漠",
+              "description": "沙丘和风纹构成开阔地表",
+              "positive": {
+                "en": "in an open desert with dunes and wind-rippled sand",
+                "zh": "沙丘和风纹构成开阔地表"
+              },
+              "negative": {
+                "en": "dense ground vegetation",
+                "zh": "密集的地被植物"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "sceneLocation-snowfield",
+              "label": "雪原",
+              "description": "开阔地面被连续积雪覆盖",
+              "positive": {
+                "en": "in an open snowfield with continuous ground cover",
+                "zh": "开阔地面被连续积雪覆盖"
+              },
+              "negative": {
+                "en": "patches of bare dry ground",
+                "zh": "成片裸露的干地"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "sceneEra",
+          "label": "年代线索",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "sceneEra-preindustrial",
+              "label": "前工业时代",
+              "description": "建筑和器物带手工建造痕迹",
+              "positive": {
+                "en": "pre-industrial setting with hand-built structures and fixtures",
+                "zh": "建筑和器物带手工建造痕迹"
+              },
+              "negative": {
+                "en": "modern electronic screens and machinery",
+                "zh": "现代电子屏幕和机械设备"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "sceneEra-early20",
+              "label": "二十世纪初",
+              "description": "建筑细部和陈设带二十世纪初特征",
+              "positive": {
+                "en": "early twentieth-century architecture and fixtures",
+                "zh": "建筑细部和陈设带二十世纪初特征"
+              },
+              "negative": {
+                "en": "late twentieth-century digital signage",
+                "zh": "二十世纪后期的数字标牌"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "sceneEra-late20",
+              "label": "二十世纪末",
+              "description": "用模拟设备和复古招牌体现二十世纪末",
+              "positive": {
+                "en": "late twentieth-century setting with analog devices and period signs",
+                "zh": "用模拟设备和复古招牌体现二十世纪末"
+              },
+              "negative": {
+                "en": "modern touchscreen kiosks",
+                "zh": "现代触屏终端"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "sceneEra-present",
+              "label": "当代",
+              "description": "建筑、标牌和器物符合现代日常环境",
+              "positive": {
+                "en": "present-day setting with contemporary architecture and fixtures",
+                "zh": "建筑、标牌和器物符合现代日常环境"
+              },
+              "negative": {
+                "en": "overtly antique or futuristic fixtures",
+                "zh": "明显古旧或未来化的设施"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "sceneEra-future",
+              "label": "近未来",
+              "description": "新材料、设施和交互界面呈近未来设计",
+              "positive": {
+                "en": "near-future setting with advanced materials and interfaces",
+                "zh": "新材料、设施和交互界面呈近未来设计"
+              },
+              "negative": {
+                "en": "exclusively antique fixtures",
+                "zh": "全套古旧设施"
+              },
+              "exampleImage": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene-time-group",
+      "title": "时段与季节",
+      "dimensions": [
+        {
+          "id": "sceneTime",
+          "label": "时段",
+          "options": [
+            {
+              "id": "sceneTime-dawn",
+              "label": "黎明",
+              "description": "日出前地平线开始亮起",
+              "positive": {
+                "en": "at dawn before sunrise, with the horizon beginning to brighten",
+                "zh": "日出前地平线开始亮起"
+              },
+              "negative": {
+                "en": "overhead midday sun",
+                "zh": "正午高悬的太阳"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "sceneTime-morning",
+              "label": "清晨",
+              "description": "日出后太阳位置较低",
+              "positive": {
+                "en": "in the early morning shortly after sunrise",
+                "zh": "日出后太阳位置较低"
+              },
+              "negative": {
+                "en": "night-dark sky",
+                "zh": "漆黑夜空"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "sceneTime-noon",
+              "label": "正午",
+              "description": "太阳升到较高的位置",
+              "positive": {
+                "en": "at noon with the sun high in the sky",
+                "zh": "太阳升到较高的位置"
+              },
+              "negative": {
+                "en": "low evening sun",
+                "zh": "低垂的傍晚太阳"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "sceneTime-afternoon",
+              "label": "午后",
+              "description": "太阳越过最高点，仍有明显日光",
+              "positive": {
+                "en": "in the afternoon with daylight still strong",
+                "zh": "太阳越过最高点，仍有明显日光"
+              },
+              "negative": {
+                "en": "sun fully below the horizon",
+                "zh": "太阳完全落到地平线下"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "sceneTime-dusk",
+              "label": "傍晚",
+              "description": "天色渐暗，地平线仍有余光",
+              "positive": {
+                "en": "at dusk with fading light near the horizon",
+                "zh": "天色渐暗，地平线仍有余光"
+              },
+              "negative": {
+                "en": "bright overhead midday light",
+                "zh": "明亮的正午顶光"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "sceneTime-blue-hour",
+              "label": "蓝调时刻",
+              "description": "日落后天空还保留蓝色微光",
+              "positive": {
+                "en": "during blue hour with dim blue twilight in the sky",
+                "zh": "日落后天空还保留蓝色微光"
+              },
+              "negative": {
+                "en": "bright golden sunlight",
+                "zh": "明亮的金色阳光"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "sceneTime-night",
+              "label": "深夜",
+              "description": "天空呈暗色，主要可见局部光源",
+              "positive": {
+                "en": "late at night under a dark sky",
+                "zh": "天空呈暗色，主要可见局部光源"
+              },
+              "negative": {
+                "en": "daylit sky",
+                "zh": "有日光的天空"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "sceneSeason",
+          "label": "季节",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "sceneSeason-spring",
+              "label": "春季",
+              "description": "以嫩芽和早花表现春季",
+              "positive": {
+                "en": "spring setting with new leaves and early blossoms",
+                "zh": "以嫩芽和早花表现春季"
+              },
+              "negative": {
+                "en": "pervasive autumn leaf litter",
+                "zh": "到处散落的秋叶"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "sceneSeason-summer",
+              "label": "夏季",
+              "description": "以茂盛绿叶和繁密植被表现夏季",
+              "positive": {
+                "en": "summer setting with lush foliage and full vegetation",
+                "zh": "以茂盛绿叶和繁密植被表现夏季"
+              },
+              "negative": {
+                "en": "widespread frost on plants",
+                "zh": "植被大面积结霜"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "sceneSeason-autumn",
+              "label": "秋季",
+              "description": "以变色树叶与落叶表现秋季",
+              "positive": {
+                "en": "autumn setting with changing leaves and leaf litter",
+                "zh": "以变色树叶与落叶表现秋季"
+              },
+              "negative": {
+                "en": "fresh spring blossoms",
+                "zh": "新鲜的春季花朵"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "sceneSeason-winter",
+              "label": "冬季",
+              "description": "以休眠植被与冬季地表表现冬季",
+              "positive": {
+                "en": "winter setting with dormant vegetation",
+                "zh": "以休眠植被与冬季地表表现冬季"
+              },
+              "negative": {
+                "en": "lush midsummer foliage",
+                "zh": "茂盛的盛夏绿叶"
+              },
+              "exampleImage": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene-weather-group",
+      "title": "天气与能见度",
+      "dimensions": [
+        {
+          "id": "sceneWeather",
+          "label": "天气",
+          "options": [
+            {
+              "id": "sceneWeather-clear",
+              "label": "晴朗",
+              "description": "天空云量少，空气通透",
+              "positive": {
+                "en": "clear weather with little cloud cover",
+                "zh": "天空云量少，空气通透"
+              },
+              "negative": {
+                "en": "dense overcast clouds",
+                "zh": "厚重的阴云"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "sceneWeather-overcast",
+              "label": "阴天",
+              "description": "连续云幕遮住天空",
+              "positive": {
+                "en": "overcast weather under a continuous cloud layer",
+                "zh": "连续云幕遮住天空"
+              },
+              "negative": {
+                "en": "clear cloudless sky",
+                "zh": "无云晴空"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "sceneWeather-drizzle",
+              "label": "细雨",
+              "description": "空气中可见细小雨丝和湿润表面",
+              "positive": {
+                "en": "light drizzle with fine rain streaks and damp surfaces",
+                "zh": "空气中可见细小雨丝和湿润表面"
+              },
+              "negative": {
+                "en": "heavy torrential rain",
+                "zh": "猛烈倾盆雨"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "sceneWeather-downpour",
+              "label": "大雨",
+              "description": "密集雨线落下，地面溅起水花",
+              "positive": {
+                "en": "heavy rain with dense streaks and ground splashes",
+                "zh": "密集雨线落下，地面溅起水花"
+              },
+              "negative": {
+                "en": "dry pavement and surfaces",
+                "zh": "干燥路面与物体表面"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "sceneWeather-fog",
+              "label": "雾天",
+              "description": "悬浮水汽遮淡远景",
+              "positive": {
+                "en": "foggy weather with distant forms softened by suspended mist",
+                "zh": "悬浮水汽遮淡远景"
+              },
+              "negative": {
+                "en": "crystal-clear distant scenery",
+                "zh": "完全清晰的远景"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "sceneWeather-snow",
+              "label": "降雪",
+              "description": "空中有雪花缓慢落下",
+              "positive": {
+                "en": "falling snowflakes visible in the air",
+                "zh": "空中有雪花缓慢落下"
+              },
+              "negative": {
+                "en": "liquid rain streaks",
+                "zh": "液态雨线"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "sceneWeather-storm",
+              "label": "雷雨",
+              "description": "暗云笼罩，降雨中可见闪电",
+              "positive": {
+                "en": "thunderstorm with dark clouds and flashes of lightning",
+                "zh": "暗云笼罩，降雨中可见闪电"
+              },
+              "negative": {
+                "en": "settled cloudless weather",
+                "zh": "平静的无云天气"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "sceneWeather-wind",
+              "label": "大风",
+              "description": "风吹动树枝和环境中松散物体",
+              "positive": {
+                "en": "strong wind bending branches and moving loose debris",
+                "zh": "风吹动树枝和环境中松散物体"
+              },
+              "negative": {
+                "en": "completely still foliage",
+                "zh": "完全静止的树叶"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "sceneVisibility",
+          "label": "远处能见度",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "sceneVisibility-clear",
+              "label": "远景清晰",
+              "description": "远处轮廓与细部仍可辨认",
+              "positive": {
+                "en": "high visibility with well-defined distant forms",
+                "zh": "远处轮廓与细部仍可辨认"
+              },
+              "negative": {
+                "en": "distant objects obscured by haze",
+                "zh": "远处物体被雾霭遮挡"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "sceneVisibility-light-haze",
+              "label": "轻微朦胧",
+              "description": "远处反差轻微降低，轮廓仍清楚",
+              "positive": {
+                "en": "light atmospheric haze that gently reduces distant contrast",
+                "zh": "远处反差轻微降低，轮廓仍清楚"
+              },
+              "negative": {
+                "en": "opaque fog hiding distant silhouettes",
+                "zh": "浓雾遮住远处剪影"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "sceneVisibility-low",
+              "label": "低能见度",
+              "description": "仅近处轮廓明确，远处细节难辨",
+              "positive": {
+                "en": "low visibility with distant details obscured",
+                "zh": "仅近处轮廓明确，远处细节难辨"
+              },
+              "negative": {
+                "en": "sharply defined distant details",
+                "zh": "锐利清楚的远处细节"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "sceneVisibility-layered",
+              "label": "逐层淡出",
+              "description": "多层远景的轮廓随距离逐步变淡",
+              "positive": {
+                "en": "distance layers fading progressively into the atmosphere",
+                "zh": "多层远景的轮廓随距离逐步变淡"
+              },
+              "negative": {
+                "en": "uniform contrast at every distance",
+                "zh": "所有距离的反差均匀"
+              },
+              "exampleImage": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene-light-group",
+      "title": "光线",
+      "dimensions": [
+        {
+          "id": "sceneLightSource",
+          "label": "主光来源",
+          "options": [
+            {
+              "id": "sceneLightSource-sun",
+              "label": "阳光",
+              "description": "太阳提供主要照明",
+              "positive": {
+                "en": "sunlight as the main light source",
+                "zh": "太阳提供主要照明"
+              },
+              "negative": {
+                "en": "dominant artificial lighting",
+                "zh": "人工光主导"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "sceneLightSource-window",
+              "label": "窗光",
+              "description": "自然光从窗户进入室内",
+              "positive": {
+                "en": "daylight entering through a window as the main light",
+                "zh": "自然光从窗户进入室内"
+              },
+              "negative": {
+                "en": "closed opaque window blocking all daylight",
+                "zh": "封闭不透光的窗户遮住全部日光"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "sceneLightSource-moon",
+              "label": "月光",
+              "description": "户外主要由微弱月光照亮",
+              "positive": {
+                "en": "faint moonlight as the main light source",
+                "zh": "户外主要由微弱月光照亮"
+              },
+              "negative": {
+                "en": "strong daylight illumination",
+                "zh": "强烈日光照明"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "sceneLightSource-streetlights",
+              "label": "路灯",
+              "description": "环境由沿路灯具局部照亮",
+              "positive": {
+                "en": "streetlamp illumination casting pools of light along the street",
+                "zh": "环境由沿路灯具局部照亮"
+              },
+              "negative": {
+                "en": "unlit street with the lamps switched off",
+                "zh": "路灯关闭的无照明街道"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "sceneLightSource-neon",
+              "label": "霓虹灯",
+              "description": "发光灯管或标牌照亮周围",
+              "positive": {
+                "en": "neon signage illuminating nearby surfaces",
+                "zh": "发光灯管或标牌照亮周围"
+              },
+              "negative": {
+                "en": "unlit neon signage",
+                "zh": "未点亮的霓虹标牌"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "sceneLightSource-lamps",
+              "label": "室内灯具",
+              "description": "吊灯或台灯提供主要照明",
+              "positive": {
+                "en": "indoor fixtures and lamps providing the main illumination",
+                "zh": "吊灯或台灯提供主要照明"
+              },
+              "negative": {
+                "en": "daylight dominating the room",
+                "zh": "日光主导室内"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "sceneLightSource-softbox",
+              "label": "柔光箱",
+              "description": "大面积柔光箱照亮场地",
+              "positive": {
+                "en": "large studio softbox as the main light",
+                "zh": "大面积柔光箱照亮场地"
+              },
+              "negative": {
+                "en": "small exposed bare bulb as the main light",
+                "zh": "裸露的小灯泡作为主光"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "sceneLightDirection",
+          "label": "主光方向",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "sceneLightDirection-front",
+              "label": "顺光",
+              "description": "主光大致来自镜头一侧",
+              "positive": {
+                "en": "front lighting from near the camera direction",
+                "zh": "主光大致来自镜头一侧"
+              },
+              "negative": {
+                "en": "dominant backlight",
+                "zh": "逆光主导"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "sceneLightDirection-side",
+              "label": "侧光",
+              "description": "主光从场景一侧掠过",
+              "positive": {
+                "en": "directional side lighting",
+                "zh": "主光从场景一侧掠过"
+              },
+              "negative": {
+                "en": "flat frontal illumination",
+                "zh": "平坦的正面照明"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "sceneLightDirection-back",
+              "label": "逆光",
+              "description": "主光从背后打向镜头方向",
+              "positive": {
+                "en": "backlighting from behind the subject",
+                "zh": "主光从背后打向镜头方向"
+              },
+              "negative": {
+                "en": "dominant front lighting",
+                "zh": "顺光主导"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "sceneLightDirection-top",
+              "label": "顶光",
+              "description": "主光从上方照向下方",
+              "positive": {
+                "en": "overhead lighting directed downward",
+                "zh": "主光从上方照向下方"
+              },
+              "negative": {
+                "en": "main light directed upward from below",
+                "zh": "主光从下向上照射"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "sceneLightDirection-low",
+              "label": "低位光",
+              "description": "主光从下方往上照",
+              "positive": {
+                "en": "low-positioned lighting directed upward",
+                "zh": "主光从下方往上照"
+              },
+              "negative": {
+                "en": "dominant overhead lighting",
+                "zh": "上方主光主导"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "sceneLightQuality",
+          "label": "光线软硬",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "sceneLightQuality-soft",
+              "label": "柔光",
+              "description": "阴影边缘有宽缓过渡",
+              "positive": {
+                "en": "soft light with broad gradual shadow edges",
+                "zh": "阴影边缘有宽缓过渡"
+              },
+              "negative": {
+                "en": "sharp hard-edged shadows",
+                "zh": "轮廓锐利的硬阴影"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "sceneLightQuality-hard",
+              "label": "硬光",
+              "description": "阴影交界清楚，过渡窄",
+              "positive": {
+                "en": "hard light with crisp narrow shadow edges",
+                "zh": "阴影交界清楚，过渡窄"
+              },
+              "negative": {
+                "en": "heavily diffused shadow boundaries",
+                "zh": "高度柔化的阴影边缘"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "sceneLightQuality-diffuse",
+              "label": "均匀漫射",
+              "description": "光从宽广范围散射，阴影较淡",
+              "positive": {
+                "en": "even diffuse illumination with faint shadows",
+                "zh": "光从宽广范围散射，阴影较淡"
+              },
+              "negative": {
+                "en": "strong concentrated beam with hard shadows",
+                "zh": "强集中光束和硬阴影"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "sceneLightQuality-mottled",
+              "label": "斑驳光",
+              "description": "光经遮挡形成间断亮斑",
+              "positive": {
+                "en": "dappled light with irregular patches of illumination",
+                "zh": "光经遮挡形成间断亮斑"
+              },
+              "negative": {
+                "en": "uniform illumination without light patches",
+                "zh": "没有亮斑的均匀照明"
+              },
+              "exampleImage": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene-depth-group",
+      "title": "空间与环境元素",
+      "dimensions": [
+        {
+          "id": "sceneDepth",
+          "label": "空间纵深",
+          "options": [
+            {
+              "id": "sceneDepth-shallow",
+              "label": "浅空间",
+              "description": "背景与主体之间的距离较短",
+              "positive": {
+                "en": "shallow physical space with the background close to the subject",
+                "zh": "背景与主体之间的距离较短"
+              },
+              "negative": {
+                "en": "long uninterrupted views into the distance",
+                "zh": "不受遮挡的远距离视野"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "sceneDepth-deep",
+              "label": "深空间",
+              "description": "场景延伸到远处，远近距离清楚",
+              "positive": {
+                "en": "deep physical space extending visibly into the distance",
+                "zh": "场景延伸到远处，远近距离清楚"
+              },
+              "negative": {
+                "en": "background pressed close to the subject",
+                "zh": "背景紧贴主体"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "sceneDepth-layered",
+              "label": "多层空间",
+              "description": "前景、中景与远处背景均可辨认",
+              "positive": {
+                "en": "distinct foreground, middle ground and background layers",
+                "zh": "前景、中景与远处背景均可辨认"
+              },
+              "negative": {
+                "en": "merged space without distinguishable layers",
+                "zh": "缺乏可辨层次的空间"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "sceneForeground",
+          "label": "前景元素",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "sceneForeground-clean",
+              "label": "前景留空",
+              "description": "镜头附近不放置显眼物件",
+              "positive": {
+                "en": "open foreground without prominent objects",
+                "zh": "镜头附近不放置显眼物件"
+              },
+              "negative": {
+                "en": "large objects blocking the near field",
+                "zh": "大型物体遮挡近景"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "sceneForeground-foliage",
+              "label": "近处枝叶",
+              "description": "镜头附近有枝叶掠过画面边缘",
+              "positive": {
+                "en": "nearby branches and leaves along the frame edges",
+                "zh": "镜头附近有枝叶掠过画面边缘"
+              },
+              "negative": {
+                "en": "dense foliage blocking the entire subject",
+                "zh": "密集枝叶完全遮挡主体"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "sceneForeground-reflections",
+              "label": "地面积水倒影",
+              "description": "近处水洼反射周围灯光与轮廓",
+              "positive": {
+                "en": "foreground puddles reflecting nearby light and silhouettes",
+                "zh": "近处水洼反射周围灯光与轮廓"
+              },
+              "negative": {
+                "en": "dry matte ground in the foreground",
+                "zh": "干燥哑光的前景地面"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "sceneForeground-doorway",
+              "label": "门框边缘",
+              "description": "镜头从附近门框间望入场景",
+              "positive": {
+                "en": "nearby doorway framing the scene",
+                "zh": "镜头从附近门框间望入场景"
+              },
+              "negative": {
+                "en": "doorway blocking the entire view",
+                "zh": "门框完全挡住视野"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "sceneForeground-near-object",
+              "label": "近处物件",
+              "description": "局部物件从画面近端进入",
+              "positive": {
+                "en": "a nearby object entering part of the foreground",
+                "zh": "局部物件从画面近端进入"
+              },
+              "negative": {
+                "en": "foreground objects covering the entire frame",
+                "zh": "前景物件占满全幅"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "sceneBackground",
+          "label": "背景元素",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "sceneBackground-plain",
+              "label": "简洁背景",
+              "description": "主体背后只有少量可辨轮廓",
+              "positive": {
+                "en": "simple background with few visible shapes",
+                "zh": "主体背后只有少量可辨轮廓"
+              },
+              "negative": {
+                "en": "busy background clutter",
+                "zh": "繁杂的背景"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "sceneBackground-facades",
+              "label": "建筑立面",
+              "description": "远处有成排建筑的窗格与轮廓",
+              "positive": {
+                "en": "background building façades with visible windows",
+                "zh": "远处有成排建筑的窗格与轮廓"
+              },
+              "negative": {
+                "en": "open horizon without buildings",
+                "zh": "没有建筑的开阔地平线"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "sceneBackground-tree-line",
+              "label": "树线",
+              "description": "远处树梢形成连续的边缘",
+              "positive": {
+                "en": "distant tree line defining the horizon",
+                "zh": "远处树梢形成连续的边缘"
+              },
+              "negative": {
+                "en": "bare horizon without vegetation",
+                "zh": "无植被的裸露地平线"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "sceneBackground-horizon",
+              "label": "开阔地平线",
+              "description": "远处地面或水面与天空分界清楚",
+              "positive": {
+                "en": "unobstructed distant horizon",
+                "zh": "远处地面或水面与天空分界清楚"
+              },
+              "negative": {
+                "en": "tall foreground structures blocking the horizon",
+                "zh": "高大近处建筑遮挡地平线"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "sceneBackground-city-lights",
+              "label": "远处城市灯点",
+              "description": "背景有零散窗灯和道路照明",
+              "positive": {
+                "en": "scattered window lights and streetlights in the distant city",
+                "zh": "背景有零散窗灯和道路照明"
+              },
+              "negative": {
+                "en": "unlit city background",
+                "zh": "没有灯光的城市背景"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "sceneDensity",
+          "label": "背景元素密度",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "sceneDensity-sparse",
+              "label": "稀疏",
+              "description": "背景物件少，间隔明显",
+              "positive": {
+                "en": "sparse background elements with ample spacing",
+                "zh": "背景物件少，间隔明显"
+              },
+              "negative": {
+                "en": "densely packed background elements",
+                "zh": "密集堆叠的背景元素"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "sceneDensity-moderate",
+              "label": "适中",
+              "description": "背景有适量可辨物件",
+              "positive": {
+                "en": "moderate density of recognizable background elements",
+                "zh": "背景有适量可辨物件"
+              },
+              "negative": {
+                "en": "extremely cluttered background",
+                "zh": "极端杂乱的背景"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "sceneDensity-dense",
+              "label": "密集",
+              "description": "多层物件排列紧凑",
+              "positive": {
+                "en": "dense arrangement of layered background elements",
+                "zh": "多层物件排列紧凑"
+              },
+              "negative": {
+                "en": "large empty gaps in the background",
+                "zh": "背景留有大片空缺"
+              },
+              "exampleImage": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene-framing-group",
+      "title": "取景与构图",
+      "dimensions": [
+        {
+          "id": "sceneShot",
+          "label": "景别",
+          "options": [
+            {
+              "id": "sceneShot-detail",
+              "label": "特写",
+              "description": "画面集中于主体局部",
+              "positive": {
+                "en": "tight close-up on a detail of the subject",
+                "zh": "画面集中于主体局部"
+              },
+              "negative": {
+                "en": "full-body framing",
+                "zh": "全身取景"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "sceneShot-close",
+              "label": "近景",
+              "description": "主要呈现头肩与少量周围环境",
+              "positive": {
+                "en": "head-and-shoulders close shot",
+                "zh": "主要呈现头肩与少量周围环境"
+              },
+              "negative": {
+                "en": "distant subject occupying a tiny part of the frame",
+                "zh": "主体在远处只占画面极小部分"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "sceneShot-medium",
+              "label": "中景",
+              "description": "纳入腰部以上和一部分环境",
+              "positive": {
+                "en": "waist-up medium shot with some surrounding context",
+                "zh": "纳入腰部以上和一部分环境"
+              },
+              "negative": {
+                "en": "extreme close-up cutting out the torso",
+                "zh": "裁掉躯干的极近特写"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "sceneShot-three-quarter",
+              "label": "中全景",
+              "description": "从头部拍到膝盖附近",
+              "positive": {
+                "en": "three-quarter shot framed from head to knees",
+                "zh": "从头部拍到膝盖附近"
+              },
+              "negative": {
+                "en": "tight head-only framing",
+                "zh": "只取头部的紧特写"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "sceneShot-full",
+              "label": "全景",
+              "description": "完整纳入主体全身并保留周边",
+              "positive": {
+                "en": "full-body shot with room around the subject",
+                "zh": "完整纳入主体全身并保留周边"
+              },
+              "negative": {
+                "en": "cropped head or feet",
+                "zh": "头部或脚部被裁切"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "sceneShot-wide",
+              "label": "远景",
+              "description": "环境占主导，主体在画中比例较小",
+              "positive": {
+                "en": "wide establishing shot with the subject small in the environment",
+                "zh": "环境占主导，主体在画中比例较小"
+              },
+              "negative": {
+                "en": "subject filling most of the frame",
+                "zh": "主体占画面大部分"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "sceneAngle",
+          "label": "机位角度",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "sceneAngle-level",
+              "label": "平视",
+              "description": "镜头在眼睛高度附近水平拍摄",
+              "positive": {
+                "en": "eye-level camera angle",
+                "zh": "镜头在眼睛高度附近水平拍摄"
+              },
+              "negative": {
+                "en": "steep upward or downward camera angle",
+                "zh": "明显仰拍或俯拍"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "sceneAngle-low",
+              "label": "低角度仰拍",
+              "description": "镜头低于主体并朝上",
+              "positive": {
+                "en": "low camera angle looking upward",
+                "zh": "镜头低于主体并朝上"
+              },
+              "negative": {
+                "en": "downward camera angle",
+                "zh": "向下拍摄的机位"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "sceneAngle-high",
+              "label": "高角度俯拍",
+              "description": "镜头高于主体并朝下",
+              "positive": {
+                "en": "high camera angle looking downward",
+                "zh": "镜头高于主体并朝下"
+              },
+              "negative": {
+                "en": "upward camera angle",
+                "zh": "向上拍摄的机位"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "sceneAngle-overhead",
+              "label": "垂直俯视",
+              "description": "镜头从正上方垂直向下",
+              "positive": {
+                "en": "direct overhead top-down view",
+                "zh": "镜头从正上方垂直向下"
+              },
+              "negative": {
+                "en": "eye-level horizontal view",
+                "zh": "眼睛高度的水平视角"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "sceneAngle-ground",
+              "label": "贴地视角",
+              "description": "机位靠近地面，尽量与地平面平行",
+              "positive": {
+                "en": "ground-level camera close to the surface",
+                "zh": "机位靠近地面，尽量与地平面平行"
+              },
+              "negative": {
+                "en": "high elevated viewpoint",
+                "zh": "高处俯视机位"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "sceneComposition",
+          "label": "构图",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "sceneComposition-center",
+              "label": "居中",
+              "description": "主体靠近画面几何中心",
+              "positive": {
+                "en": "centered composition with the subject near the frame center",
+                "zh": "主体靠近画面几何中心"
+              },
+              "negative": {
+                "en": "subject pushed against the frame edge",
+                "zh": "主体紧贴画面边缘"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "sceneComposition-thirds",
+              "label": "三分法",
+              "description": "主体靠近三分线或其交点",
+              "positive": {
+                "en": "rule-of-thirds composition with the subject near a third-line intersection",
+                "zh": "主体靠近三分线或其交点"
+              },
+              "negative": {
+                "en": "strictly centered subject placement",
+                "zh": "主体严格放在中心"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "sceneComposition-symmetry",
+              "label": "轴对称",
+              "description": "主要元素围绕中轴对称分布",
+              "positive": {
+                "en": "symmetrical composition around a central axis",
+                "zh": "主要元素围绕中轴对称分布"
+              },
+              "negative": {
+                "en": "strongly asymmetric layout",
+                "zh": "明显不对称的布局"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "sceneComposition-leading",
+              "label": "引导线",
+              "description": "路径或结构线将视线导向主体",
+              "positive": {
+                "en": "leading lines guiding the eye toward the subject",
+                "zh": "路径或结构线将视线导向主体"
+              },
+              "negative": {
+                "en": "lines pulling attention away from the subject",
+                "zh": "线条把视线拉离主体"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "sceneComposition-negative",
+              "label": "留白",
+              "description": "主体旁保留一块较大的干净空间",
+              "positive": {
+                "en": "composition with generous negative space beside the subject",
+                "zh": "主体旁保留一块较大的干净空间"
+              },
+              "negative": {
+                "en": "visual clutter filling the open space",
+                "zh": "杂乱物件填满留白"
+              },
+              "exampleImage": null
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

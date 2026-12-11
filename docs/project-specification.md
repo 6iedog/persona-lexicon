@@ -5,7 +5,7 @@
 | 版本 | 首版（MVP） |
 | 状态 | 首版范围已确认；部分模块内容待逐项确认 |
 | 目标 | 让用户通过结构化选项组合人物文生图提示词 |
-| 关联文档 | [领域术语表](domain-glossary.md)、[首版产品范围决策记录](decisions/2026-11-21-v1-product-scope.md)、[体形属性拆分决策记录](decisions/2026-11-22-body-dimension-split.md)、[画风决策记录](decisions/2026-11-22-style-library.md)、[多人姿势基础姿态决策记录](decisions/2026-11-22-multi-person-pose-options.md)、[姿势词库确认记录](decisions/2026-11-22-pose-library-confirmed.md)、[服装特殊类别决策记录](decisions/2026-11-23-clothing-special-categories.md)、[NSFW 合并决策记录](decisions/2026-11-23-merge-adult-apparel-into-nsfw.md)、[递归词库结构决策记录](decisions/2026-11-23-split-module-data-and-recursive-dimensions.md)、[第一级维度 Tabs 决策记录](decisions/2026-11-23-primary-dimensions-tabs.md)、[服装特征分组 Tabs 决策记录](decisions/2026-12-07-clothing-feature-tabs.md)、[模块标题与说明决策记录](decisions/2026-11-22-module-intro-copy.md)、[示例图与发布顺序决策记录](decisions/2026-11-22-example-image-release.md)、[示例图范围变更决策记录](decisions/2026-12-01-cancel-option-example-images.md)、[工单中心](work-orders.md) |
+| 关联文档 | [领域术语表](domain-glossary.md)、[首版产品范围决策记录](decisions/2026-11-21-v1-product-scope.md)、[体形属性拆分决策记录](decisions/2026-11-22-body-dimension-split.md)、[画风决策记录](decisions/2026-11-22-style-library.md)、[多人姿势基础姿态决策记录](decisions/2026-11-22-multi-person-pose-options.md)、[姿势词库确认记录](decisions/2026-11-22-pose-library-confirmed.md)、[服装特殊类别决策记录](decisions/2026-11-23-clothing-special-categories.md)、[NSFW 合并决策记录](decisions/2026-11-23-merge-adult-apparel-into-nsfw.md)、[递归词库结构决策记录](decisions/2026-11-23-split-module-data-and-recursive-dimensions.md)、[第一级维度 Tabs 决策记录](decisions/2026-11-23-primary-dimensions-tabs.md)、[服装特征分组 Tabs 决策记录](decisions/2026-12-07-clothing-feature-tabs.md)、[模块标题与说明决策记录](decisions/2026-11-22-module-intro-copy.md)、[示例图与发布顺序决策记录](decisions/2026-11-22-example-image-release.md)、[示例图范围变更决策记录](decisions/2026-12-01-cancel-option-example-images.md)、[ComfyUI 插件免构建发布决策记录](decisions/2026-12-11-comfyui-release-packaging.md)、[工单中心](work-orders.md) |
 
 新增规格时，按对应章节的表格追加行；功能需求使用下一个可用的 `FR-NN` 编号，验收场景使用 `AC-NN` 编号，不复用已分配编号。任务状态统一在[工单中心](work-orders.md)维护；本规格描述“做什么”和验收依据，不替代工单状态。
 
@@ -94,6 +94,7 @@
 | NFR-03 | 可访问性 | 折叠控件和选项采用语义化交互元素，并明确暴露展开与选中状态。 | 必须 |
 | NFR-04 | 响应式 | 桌面和窄屏下选项、预览和操作控件不发生重叠或不可见裁切。 | 必须 |
 | NFR-05 | 数据可维护性 | 模块、维度、选项和提示词片段可独立维护，不依赖 UI 文案作为唯一标识。 | 必须 |
+| NFR-06 | 插件可安装性 | ComfyUI 自定义节点的前端构建产物随仓库和版本 Release 提供；终端用户安装插件不需要 Node.js、npm 或本地构建。 | 必须 |
 
 ## 验收场景
 
@@ -113,6 +114,7 @@
 | AC-12 | 缺少示例图不阻塞发布 | 至少有一个选项没有示例图引用；其他已有引用保持不变。 | 执行发布构建并检查图片完整的卡片及无图卡片。 | 发布构建成功；已有示例图仍按引用展示，无图卡片仅显示名称和说明且无占位。缺少示例图不会阻止上线。 |
 | AC-13 | 官方组件与样式 | 已实施 `UI-09`。 | 检查页面组件来源和底色，并在桌面和窄屏操作模块导航、分组选项及提示词预览。 | 页面底色为纯白，控件使用 PlopUI 官方组件。六模块、分层折叠、维度内单选及提示词预览和复制均可正常使用。 |
 | AC-14 | 中英界面切换 | 已选择特征，当前为中文界面。 | 用顶部下拉选择组件切换到英文，检查模块、分组、选项、预览和复制，再刷新页面。 | 下拉组件显示当前语言，切换时保留已选项，界面和提示词同步切换。刷新后继续显示英文界面。 |
+| AC-27 | ComfyUI 无构建安装 | 已下载 ComfyUI 插件仓库或版本 Release 压缩包。 | 不安装 Node.js、不运行 npm 命令，将插件放入 `custom_nodes/persona-lexicon/` 后重启 ComfyUI。 | 节点可被发现，选项弹窗和两个提示词输出正常工作；仓库或 Release 中包含可直接加载的 `web/dist/` 构建产物。 |
 | AC-15 | 保存配方名称输入 | 已打开配方管理。 | 在桌面和窄屏查看名称输入行及其上下间距；分别保持名称为空、输入空白字符、输入有效名称。 | 输入框显示对应语言的占位文字并保留无障碍名称，不显示可见标签。输入框填满保存按钮左侧的剩余空间，二者同行等高；空名称和空白字符时禁用保存，有效名称时启用。表单上下均有额外留白。 |
 | AC-16 | 配方保存成功提示 | 已打开配方管理并输入未占用的名称。 | 保存配方。 | 弹窗保持打开，列表显示新配方。页面 Toast 显示成功消息和 Buddy，弹窗正文不显示该消息。 |
 | AC-17 | 配方重命名与删除反馈 | 已打开配方管理且至少有一份已保存配方。 | 在顶部输入新配方草稿，点击列表项的「重命名」并保存或取消；随后删除一份配方并确认。 | 名称在原列表位置直接变为输入框，保存或取消均可退出编辑，顶部草稿及新建行为不变。重命名和删除成功时，页面分别显示带 Buddy 的 Toast，弹窗正文不重复显示成功信息。 |
