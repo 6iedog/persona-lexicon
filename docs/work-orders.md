@@ -81,11 +81,11 @@
 | WO-062 | 发布部署 | 将项目公开并部署到 GitHub Pages | P1 | 完成 | — | 仓库已设为公开；GitHub Actions 在 `main` 更新时构建 Vite `dist` 并部署到 Pages。首次工作流构建与部署成功，`https://6iedog.github.io/persona-lexicon/` 返回 200 并显示应用标题，资源正常加载。后续提交自动触发部署。 |
 | WO-063 | 界面 | 修复服装特征 Tabs 与面板映射 | P1 | 完成 | WO-052 | 服装每个大组使用匹配 ID 的 TabPanel，仅显示该组主维度和细节维度；SSR 回归测试验证每个 Tab 对应实际面板且上装、下装选项互不串组；`npm test` 15 项通过，`npm run build` 通过。 |
 | WO-064 | ComfyUI 集成 | 实现词库选择自定义节点及正负提示词输出 | P1 | 完成 | WO-051、WO-014、WO-015 | 已按稳定 ID 接入六模块词库；弹窗遵循同维度单选及适用条件，选择和语言随工作流保存；新节点按 ComfyUI locale 初始化语言；正向、负面 STRING 输出由后端生成，空选与无效 ID 安全处理。Python unittest 10 项、`npm test` 27 项、网站及 ComfyUI 扩展构建均通过。本机 ComfyUI `0.45.0` / 前端 `1.61.15` 已验证中文、英文、其他语言回退、新增与载入节点的状态、语言切换、弹窗选择/取消、工作流保存恢复及下游连接输出；直接 API 执行还验证空选择、失效 ID 和未满足依赖不会报错。`v1.59.1` 为官方源码确认的前端 API 兼容下界，`1.61.15` 为最高已完成的运行时验证版本，中间版本未逐一进行运行时测试。安装及使用说明见 README。 |
-| WO-065 | 发布部署 | 提供无需本地构建的 ComfyUI 插件仓库与 GitHub Release | P1 | 完成 | WO-064 | `web/dist/` 构建产物已随仓库提交；版本标签触发 GitHub Actions 构建并上传可安装 ZIP；README 不再要求用户安装 Node.js/npm；已验证 Release 归档包含 Python 节点、六份运行时词库和可直接加载的前端资源。 |
+| WO-065 | 发布部署 | 提供无需本地构建的 ComfyUI 插件仓库与 GitHub Release | P1 | 进行中 | WO-064 | `web/dist/` 构建产物随仓库提交；版本标签触发 GitHub Actions 构建并上传 ZIP；README 说明 ZIP 可直接解压到 `custom_nodes/`，无需重命名目录或安装 Node.js/npm；CI 验证归档包含 Python 节点、六份运行时词库，且前端入口位于 `web/dist/`。完成后发布修正版 Release 并验证资产。v0.2.0 曾将前端资源放错在 `web/`，不可作为正确安装包。 |
 
 ## 当前推进建议
 
-`WO-060`、`WO-061`、`WO-062`、`WO-063`、`WO-064`、`WO-065` 已完成；`WO-024` 已取消。当前无待办或待确认工单。
+`WO-060`、`WO-061`、`WO-062`、`WO-063`、`WO-064` 已完成；`WO-065` 正在修复 Release 安装包布局；`WO-024` 已取消。
 
 ### 缺失编号核查（2026-12-04）
 
