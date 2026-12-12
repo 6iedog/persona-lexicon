@@ -27,7 +27,7 @@ npm run dev
 
 ## ComfyUI 自定义节点
 
-推荐从 [GitHub Releases](https://github.com/6iedog/persona-lexicon/releases) 下载最新的 ComfyUI 插件压缩包，或使用 ComfyUI Manager 安装。将插件目录放入 ComfyUI 的 `custom_nodes/persona-lexicon/` 后重启 ComfyUI；用户不需要安装 Node.js、npm 或执行构建命令。
+推荐从 [GitHub Releases](https://github.com/6iedog/persona-lexicon/releases) 下载最新的 ComfyUI 插件压缩包，或使用 ComfyUI Manager 安装。将 ZIP 直接解压到 ComfyUI 的 `custom_nodes/`，得到 `custom_nodes/persona-lexicon/` 后重启 ComfyUI；无需重命名文件夹，也不需要安装 Node.js、npm 或执行构建命令。
 
 仓库中的 `web/dist/` 已包含可直接加载的前端构建产物。版本标签会由 GitHub Actions 自动构建并发布压缩包；`npm run build:comfyui` 仅供项目维护者在修改前端或词库后验证和更新发布产物。
 

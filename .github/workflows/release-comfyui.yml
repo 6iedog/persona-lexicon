@@ -34,10 +34,13 @@ jobs:
         env:
           TAG_NAME: ${{ github.ref_name }}
         run: |
-          mkdir -p release/persona-lexicon/src
+          mkdir -p release/persona-lexicon/src release/persona-lexicon/web/dist
           cp __init__.py nodes.py prompt_composer.py README.md release/persona-lexicon/
           cp -R src/data release/persona-lexicon/src/
-          cp -R web/dist release/persona-lexicon/web
+          cp -R web/dist/. release/persona-lexicon/web/dist/
+          test -f release/persona-lexicon/web/dist/comfyui_extension.js
+          test -f release/persona-lexicon/web/dist/selector.css
+          test -f release/persona-lexicon/web/dist/data/avatar.json
           cd release
           zip -r "../persona-lexicon-${TAG_NAME}.zip" persona-lexicon
 
