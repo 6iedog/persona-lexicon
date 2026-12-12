@@ -1,0 +1,1568 @@
+{
+  "id": "style",
+  "label": "画风",
+  "description": "选择媒介后可展开相应技法。更换媒介时会清除原媒介的技法。",
+  "draft": false,
+  "groups": [
+    {
+      "id": "style-medium-group",
+      "title": "媒介与流派",
+      "dimensions": [
+        {
+          "id": "styleMedium",
+          "label": "表现媒介",
+          "options": [
+            {
+              "id": "styleMedium-photo",
+              "label": "摄影",
+              "description": "以摄影成像呈现",
+              "positive": {
+                "en": "photographic image",
+                "zh": "以摄影成像呈现"
+              },
+              "negative": {
+                "en": "visible brush-painted surface",
+                "zh": "可见的手绘笔刷表面"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "styleMedium-digital",
+              "label": "数字绘画",
+              "description": "保留数字笔刷与绘制痕迹",
+              "positive": {
+                "en": "digital painting with visible painted marks",
+                "zh": "保留数字笔刷与绘制痕迹"
+              },
+              "negative": {
+                "en": "photographic capture",
+                "zh": "摄影实拍效果"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "styleMedium-oil",
+              "label": "油画",
+              "description": "油彩叠出厚薄变化和色深",
+              "positive": {
+                "en": "oil painting with layered pigments",
+                "zh": "油彩叠出厚薄变化和色深"
+              },
+              "negative": {
+                "en": "transparent watercolor wash",
+                "zh": "透明水彩晕染"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "styleMedium-watercolor",
+              "label": "水彩",
+              "description": "颜料在纸面透叠扩散",
+              "positive": {
+                "en": "watercolor painting on paper",
+                "zh": "颜料在纸面透叠扩散"
+              },
+              "negative": {
+                "en": "thick opaque oil paint",
+                "zh": "厚重不透明油彩"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "styleMedium-ink",
+              "label": "水墨",
+              "description": "以墨色浓淡晕染纸面",
+              "positive": {
+                "en": "ink painting on absorbent paper",
+                "zh": "以墨色浓淡晕染纸面"
+              },
+              "negative": {
+                "en": "glossy opaque paint",
+                "zh": "高光不透明颜料"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "styleMedium-drawing",
+              "label": "素描",
+              "description": "以线条和排线表现结构",
+              "positive": {
+                "en": "hand-drawn sketch with visible drafting marks",
+                "zh": "以线条和排线表现结构"
+              },
+              "negative": {
+                "en": "flat color fills without drawing marks",
+                "zh": "没有线条痕迹的平面色块"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "styleMedium-print",
+              "label": "版画",
+              "description": "呈现印制墨色与刀刻痕迹",
+              "positive": {
+                "en": "handmade print with visibly transferred ink",
+                "zh": "呈现印制墨色与刀刻痕迹"
+              },
+              "negative": {
+                "en": "smooth airbrushed gradients",
+                "zh": "喷枪式平滑渐变"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "styleMedium-vector",
+              "label": "矢量插画",
+              "description": "用轮廓清晰的图形与色面构成",
+              "positive": {
+                "en": "vector illustration with clean graphic shapes",
+                "zh": "用轮廓清晰的图形与色面构成"
+              },
+              "negative": {
+                "en": "visible painterly brush texture",
+                "zh": "可见的绘画笔触纹理"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "styleMedium-pixel",
+              "label": "像素画",
+              "description": "用可辨认的方形像素组织画面",
+              "positive": {
+                "en": "pixel art with a visible square-pixel grid",
+                "zh": "用可辨认的方形像素组织画面"
+              },
+              "negative": {
+                "en": "smooth antialiased outlines",
+                "zh": "平滑抗锯齿外轮廓"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "styleMedium-render3d",
+              "label": "3D 渲染",
+              "description": "呈现建模体积与表面质感",
+              "positive": {
+                "en": "3D rendered imagery with modeled volumes",
+                "zh": "呈现建模体积与表面质感"
+              },
+              "negative": {
+                "en": "flat unshaded graphics",
+                "zh": "无明暗的平面图形"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "styleRenderingDirection",
+          "label": "渲染与设计风格",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "styleRenderingDirection-hyperrealistic-3d",
+              "label": "超写实 3D",
+              "description": "以高精度三维建模、真实材质与自然光照呈现逼真细节",
+              "positive": {
+                "en": "hyperrealistic 3D rendering, precise geometry, lifelike skin and material microtextures, physically accurate lighting, subtle imperfections",
+                "zh": "超写实 3D 渲染，精确几何结构，逼真的皮肤与材质微观纹理，符合物理规律的光照，并保留细微自然瑕疵"
+              },
+              "negative": {
+                "en": "cartoon shading, painterly brushstrokes, plastic-looking surfaces, simplified geometry, exaggerated proportions",
+                "zh": "卡通明暗、绘画笔触、塑料质感表面、简化几何结构、夸张比例"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "styleRenderingDirection-cinematic-cg",
+              "label": "电影 CG",
+              "description": "以电影级数字角色、戏剧性光影与精细合成塑造镜头感",
+              "positive": {
+                "en": "cinematic computer-generated imagery, film-quality character rendering, dramatic yet controlled lighting, nuanced material response, polished compositing, cinematic depth",
+                "zh": "电影级计算机生成影像，电影品质角色渲染，富有戏剧性且受控的光线，细腻的材质响应，精致合成与电影景深"
+              },
+              "negative": {
+                "en": "flat unlit render, crude low-poly assets, game-interface overlays, oversaturated lens effects, unfinished compositing",
+                "zh": "平淡无光的渲染、粗糙低多边形素材、游戏界面叠层、过饱和镜头特效、未完成的合成效果"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "styleRenderingDirection-precision-industrial-design",
+              "label": "精密工业设计",
+              "description": "强调严谨比例、清晰结构、精确边界与高级产品可视化质感",
+              "positive": {
+                "en": "precision industrial design visualization, exact proportions, clean engineered forms, crisp edges, refined surfaces, meticulous detail control, premium product-rendering finish",
+                "zh": "精密工业设计可视化，准确比例，清晰的工程造型，利落边界，细腻表面，严谨的细节控制与高品质产品渲染质感"
+              },
+              "negative": {
+                "en": "rough unfinished construction, accidental asymmetry, messy surface noise, imprecise edges, random ornamental clutter",
+                "zh": "粗糙未完成的结构、意外不对称、杂乱表面噪点、不精确的边缘、随意堆叠的装饰"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "styleRenderingDirection-retrofuturism",
+              "label": "复古未来主义",
+              "description": "融合过去对未来的想象、复古科技造型与未来感材质",
+              "positive": {
+                "en": "retrofuturist visual direction, vintage visions of the future, nostalgic technology motifs, streamlined forms, analog-era color accents, polished futuristic materials",
+                "zh": "复古未来主义视觉方向，过去对未来的想象，怀旧科技符号，流线型造型，模拟时代的色彩点缀与精致未来材质"
+              },
+              "negative": {
+                "en": "strictly contemporary minimalism, purely historical realism, generic modern technology, mismatched era details",
+                "zh": "纯当代极简主义、纯历史写实、泛化的现代科技感、时代元素彼此错置"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "styleTechnique",
+          "label": "当前媒介技法",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "styleTechnique-film",
+              "label": "胶片感",
+              "description": "保留细小颗粒与柔顺高光",
+              "positive": {
+                "en": "film photography with fine grain and gentle highlight roll-off",
+                "zh": "保留细小颗粒与柔顺高光"
+              },
+              "negative": {
+                "en": "oversharpened digital processing",
+                "zh": "数字过度锐化"
+              },
+              "requires": "styleMedium-photo",
+              "exampleImage": null
+            },
+            {
+              "id": "styleTechnique-instant",
+              "label": "即时成像",
+              "description": "对比偏柔，边缘带轻微色偏",
+              "positive": {
+                "en": "instant-film color shifts and soft contrast",
+                "zh": "对比偏柔，边缘带轻微色偏"
+              },
+              "negative": {
+                "en": "clinically sharp color reproduction",
+                "zh": "过度锐利且校正的色彩"
+              },
+              "requires": "styleMedium-photo",
+              "exampleImage": null
+            },
+            {
+              "id": "styleTechnique-direct",
+              "label": "直出质感",
+              "description": "轮廓清晰，保留细节与层次",
+              "positive": {
+                "en": "clean digital photography with detailed tonal transitions",
+                "zh": "轮廓清晰，保留细节与层次"
+              },
+              "negative": {
+                "en": "heavy grain overlays",
+                "zh": "厚重的人工颗粒叠加"
+              },
+              "requires": "styleMedium-photo",
+              "exampleImage": null
+            },
+            {
+              "id": "styleTechnique-cel",
+              "label": "赛璐璐上色",
+              "description": "用边缘利落的块面区分明暗",
+              "positive": {
+                "en": "cel shading with crisp flat shadow shapes",
+                "zh": "用边缘利落的块面区分明暗"
+              },
+              "negative": {
+                "en": "soft airbrushed shadows",
+                "zh": "喷笔式柔和阴影"
+              },
+              "requires": "styleMedium-digital",
+              "exampleImage": null
+            },
+            {
+              "id": "styleTechnique-brush",
+              "label": "厚涂笔刷",
+              "description": "大块笔触叠盖并保留方向",
+              "positive": {
+                "en": "digital painting with opaque layered brush strokes",
+                "zh": "大块笔触叠盖并保留方向"
+              },
+              "negative": {
+                "en": "uniform flat color fills",
+                "zh": "均匀平涂色块"
+              },
+              "requires": "styleMedium-digital",
+              "exampleImage": null
+            },
+            {
+              "id": "styleTechnique-airbrush",
+              "label": "喷笔渐变",
+              "description": "色层细腻柔化，过渡平滑",
+              "positive": {
+                "en": "soft digital airbrush transitions",
+                "zh": "色层细腻柔化，过渡平滑"
+              },
+              "negative": {
+                "en": "scratchy brush marks",
+                "zh": "毛糙刮擦笔痕"
+              },
+              "requires": "styleMedium-digital",
+              "exampleImage": null
+            },
+            {
+              "id": "styleTechnique-impasto",
+              "label": "厚涂",
+              "description": "颜料形成明显堆积与刀痕",
+              "positive": {
+                "en": "impasto with raised paint ridges and palette-knife marks",
+                "zh": "颜料形成明显堆积与刀痕"
+              },
+              "negative": {
+                "en": "mostly transparent paint film",
+                "zh": "近乎透明的薄色层"
+              },
+              "requires": "styleMedium-oil",
+              "exampleImage": null
+            },
+            {
+              "id": "styleTechnique-glazing",
+              "label": "罩染",
+              "description": "用透明薄色层逐层叠出颜色",
+              "positive": {
+                "en": "oil glazing with translucent layers",
+                "zh": "用透明薄色层逐层叠出颜色"
+              },
+              "negative": {
+                "en": "heavy palette-knife ridges",
+                "zh": "厚重的刮刀脊痕"
+              },
+              "requires": "styleMedium-oil",
+              "exampleImage": null
+            },
+            {
+              "id": "styleTechnique-alla-prima",
+              "label": "湿画直绘",
+              "description": "湿颜料直接混合并保留用笔方向",
+              "positive": {
+                "en": "alla prima oil painting with wet-on-wet brushwork",
+                "zh": "湿颜料直接混合并保留用笔方向"
+              },
+              "negative": {
+                "en": "mechanically uniform color fills",
+                "zh": "机械均匀的色面"
+              },
+              "requires": "styleMedium-oil",
+              "exampleImage": null
+            },
+            {
+              "id": "styleTechnique-wet",
+              "label": "湿画晕染",
+              "description": "颜料在湿纸上自然扩散",
+              "positive": {
+                "en": "wet-on-wet watercolor with soft pigment blooms",
+                "zh": "颜料在湿纸上自然扩散"
+              },
+              "negative": {
+                "en": "hard-edged flat divisions",
+                "zh": "硬边平面分割"
+              },
+              "requires": "styleMedium-watercolor",
+              "exampleImage": null
+            },
+            {
+              "id": "styleTechnique-dry-paper",
+              "label": "干纸叠色",
+              "description": "在干纸上叠出边缘清晰的透明色层",
+              "positive": {
+                "en": "wet-on-dry watercolor with defined layered edges",
+                "zh": "在干纸上叠出边缘清晰的透明色层"
+              },
+              "negative": {
+                "en": "uncontrolled pigment blooms",
+                "zh": "失控的水彩扩散"
+              },
+              "requires": "styleMedium-watercolor",
+              "exampleImage": null
+            },
+            {
+              "id": "styleTechnique-granulation",
+              "label": "沉淀颗粒",
+              "description": "颜料颗粒聚集在纸面凹处",
+              "positive": {
+                "en": "granulating watercolor pigment on textured paper",
+                "zh": "颜料颗粒聚集在纸面凹处"
+              },
+              "negative": {
+                "en": "completely even flat fills",
+                "zh": "完全均匀的平涂色块"
+              },
+              "requires": "styleMedium-watercolor",
+              "exampleImage": null
+            },
+            {
+              "id": "styleTechnique-wash",
+              "label": "泼墨",
+              "description": "大面积铺墨保留浓淡扩散",
+              "positive": {
+                "en": "expressive ink washes with spreading pigment",
+                "zh": "大面积铺墨保留浓淡扩散"
+              },
+              "negative": {
+                "en": "uniform opaque black fills",
+                "zh": "均匀不透明的墨色块"
+              },
+              "requires": "styleMedium-ink",
+              "exampleImage": null
+            },
+            {
+              "id": "styleTechnique-dry-ink",
+              "label": "枯笔飞白",
+              "description": "笔锋擦过纸面，留下断续露白",
+              "positive": {
+                "en": "dry ink brush strokes with broken white streaks",
+                "zh": "笔锋擦过纸面，留下断续露白"
+              },
+              "negative": {
+                "en": "smooth filled brush marks",
+                "zh": "平滑满墨的笔痕"
+              },
+              "requires": "styleMedium-ink",
+              "exampleImage": null
+            },
+            {
+              "id": "styleTechnique-fine-ink",
+              "label": "工笔勾线",
+              "description": "以细密准确的墨线描绘细部",
+              "positive": {
+                "en": "meticulous fine ink contours",
+                "zh": "以细密准确的墨线描绘细部"
+              },
+              "negative": {
+                "en": "broad imprecise ink washes",
+                "zh": "大笔粗放的晕墨"
+              },
+              "requires": "styleMedium-ink",
+              "exampleImage": null
+            },
+            {
+              "id": "styleTechnique-graphite",
+              "label": "石墨排线",
+              "description": "交错的铅笔线构成灰度",
+              "positive": {
+                "en": "graphite pencil crosshatching",
+                "zh": "交错的铅笔线构成灰度"
+              },
+              "negative": {
+                "en": "smooth tone without pencil marks",
+                "zh": "没有铅笔线的平滑明暗"
+              },
+              "requires": "styleMedium-drawing",
+              "exampleImage": null
+            },
+            {
+              "id": "styleTechnique-charcoal",
+              "label": "炭笔擦揉",
+              "description": "以炭粉和擦揉形成柔化灰阶",
+              "positive": {
+                "en": "charcoal drawing with smudged tonal shading",
+                "zh": "以炭粉和擦揉形成柔化灰阶"
+              },
+              "negative": {
+                "en": "crisp uniform vector edges",
+                "zh": "锐利均匀的矢量边缘"
+              },
+              "requires": "styleMedium-drawing",
+              "exampleImage": null
+            },
+            {
+              "id": "styleTechnique-stippling",
+              "label": "点描",
+              "description": "以疏密不一的点构成灰度",
+              "positive": {
+                "en": "stipple drawing built from clustered dots",
+                "zh": "以疏密不一的点构成灰度"
+              },
+              "negative": {
+                "en": "continuous airbrushed shading",
+                "zh": "连续喷笔明暗"
+              },
+              "requires": "styleMedium-drawing",
+              "exampleImage": null
+            },
+            {
+              "id": "styleTechnique-woodcut",
+              "label": "木刻",
+              "description": "刀刻断面与黑白块面对比鲜明",
+              "positive": {
+                "en": "woodcut print with carved marks and bold ink blocks",
+                "zh": "刀刻断面与黑白块面对比鲜明"
+              },
+              "negative": {
+                "en": "smooth gradient shading",
+                "zh": "平滑渐变阴影"
+              },
+              "requires": "styleMedium-print",
+              "exampleImage": null
+            },
+            {
+              "id": "styleTechnique-screen",
+              "label": "丝网印刷",
+              "description": "独立墨层套印，边缘可略错位",
+              "positive": {
+                "en": "screen print with layered inks and slight registration shifts",
+                "zh": "独立墨层套印，边缘可略错位"
+              },
+              "negative": {
+                "en": "photographically blended tones",
+                "zh": "照片式连续过渡"
+              },
+              "requires": "styleMedium-print",
+              "exampleImage": null
+            },
+            {
+              "id": "styleTechnique-halftone",
+              "label": "半色调网点",
+              "description": "以大小不同的规则网点表现色调",
+              "positive": {
+                "en": "printed halftone dots of varying sizes",
+                "zh": "以大小不同的规则网点表现色调"
+              },
+              "negative": {
+                "en": "continuous solid shading",
+                "zh": "连续实色阴影"
+              },
+              "requires": "styleMedium-print",
+              "exampleImage": null
+            },
+            {
+              "id": "styleTechnique-flat",
+              "label": "平面色块",
+              "description": "用均匀色块拼出轮廓与层次",
+              "positive": {
+                "en": "flat vector color blocks",
+                "zh": "用均匀色块拼出轮廓与层次"
+              },
+              "negative": {
+                "en": "visible painterly gradients and strokes",
+                "zh": "可见的绘画式笔触与渐变"
+              },
+              "requires": "styleMedium-vector",
+              "exampleImage": null
+            },
+            {
+              "id": "styleTechnique-line-graphic",
+              "label": "几何线描",
+              "description": "用规则的线条勾出图形关系",
+              "positive": {
+                "en": "precise geometric line graphics",
+                "zh": "用规则的线条勾出图形关系"
+              },
+              "negative": {
+                "en": "uneven brush strokes",
+                "zh": "不均匀的笔刷线条"
+              },
+              "requires": "styleMedium-vector",
+              "exampleImage": null
+            },
+            {
+              "id": "styleTechnique-vector-gradient",
+              "label": "矢量渐变",
+              "description": "在规则轮廓中使用受控渐变",
+              "positive": {
+                "en": "clean vector shapes with controlled gradients",
+                "zh": "在规则轮廓中使用受控渐变"
+              },
+              "negative": {
+                "en": "rough paint texture",
+                "zh": "粗糙颜料纹理"
+              },
+              "requires": "styleMedium-vector",
+              "exampleImage": null
+            },
+            {
+              "id": "styleTechnique-limited",
+              "label": "限色像素",
+              "description": "用少量离散颜色组织明暗",
+              "positive": {
+                "en": "limited-palette pixel art with discrete tones",
+                "zh": "用少量离散颜色组织明暗"
+              },
+              "negative": {
+                "en": "continuous full-color gradients",
+                "zh": "连续全彩渐变"
+              },
+              "requires": "styleMedium-pixel",
+              "exampleImage": null
+            },
+            {
+              "id": "styleTechnique-dither",
+              "label": "像素抖动",
+              "description": "以交错像素模拟中间色调",
+              "positive": {
+                "en": "pixel-art dithering with alternating pixel patterns",
+                "zh": "以交错像素模拟中间色调"
+              },
+              "negative": {
+                "en": "smoothed pixel transitions",
+                "zh": "平滑的像素过渡"
+              },
+              "requires": "styleMedium-pixel",
+              "exampleImage": null
+            },
+            {
+              "id": "styleTechnique-clustering",
+              "label": "像素簇塑形",
+              "description": "用连贯像素簇构成轮廓",
+              "positive": {
+                "en": "deliberate pixel clusters shaping the forms",
+                "zh": "用连贯像素簇构成轮廓"
+              },
+              "negative": {
+                "en": "random isolated pixel noise",
+                "zh": "随机散落的像素噪点"
+              },
+              "requires": "styleMedium-pixel",
+              "exampleImage": null
+            },
+            {
+              "id": "styleTechnique-pbr",
+              "label": "物理材质渲染",
+              "description": "材质按粗糙度呈现自然反射",
+              "positive": {
+                "en": "physically based 3D rendering with believable material reflectance",
+                "zh": "材质按粗糙度呈现自然反射"
+              },
+              "negative": {
+                "en": "uniform diffuse shading across all materials",
+                "zh": "各种材质都呈均匀漫反射"
+              },
+              "requires": "styleMedium-render3d",
+              "exampleImage": null
+            },
+            {
+              "id": "styleTechnique-clay",
+              "label": "泥塑渲染",
+              "description": "表面呈轻微凹凸的哑光泥塑感",
+              "positive": {
+                "en": "matte clay-style 3D rendering with subtle sculpted irregularities",
+                "zh": "表面呈轻微凹凸的哑光泥塑感"
+              },
+              "negative": {
+                "en": "mirror-polished surface",
+                "zh": "镜面抛光表面"
+              },
+              "requires": "styleMedium-render3d",
+              "exampleImage": null
+            },
+            {
+              "id": "styleTechnique-toon",
+              "label": "卡通渲染",
+              "description": "以三维体积承载清晰的分段明暗",
+              "positive": {
+                "en": "toon-shaded 3D rendering with crisp tonal bands",
+                "zh": "以三维体积承载清晰的分段明暗"
+              },
+              "negative": {
+                "en": "photorealistic diffuse shading",
+                "zh": "照片式漫反射明暗"
+              },
+              "requires": "styleMedium-render3d",
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "styleTradition",
+          "label": "视觉流派",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "styleTradition-impressionist",
+              "label": "印象派",
+              "description": "用并置的短笔触捕捉瞬息色彩",
+              "positive": {
+                "en": "Impressionist visual treatment with broken color and loose marks",
+                "zh": "用并置的短笔触捕捉瞬息色彩"
+              },
+              "negative": {
+                "en": "meticulously hard contours",
+                "zh": "一丝不苟的硬轮廓"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "styleTradition-expressionist",
+              "label": "表现主义",
+              "description": "有意变形并强化情绪张力",
+              "positive": {
+                "en": "Expressionist treatment with emotive distortion",
+                "zh": "有意变形并强化情绪张力"
+              },
+              "negative": {
+                "en": "neutral literal depiction",
+                "zh": "中性写实描摹"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "styleTradition-art-nouveau",
+              "label": "新艺术",
+              "description": "使用装饰性曲线与植物形态",
+              "positive": {
+                "en": "Art Nouveau ornament and flowing botanical lines",
+                "zh": "使用装饰性曲线与植物形态"
+              },
+              "negative": {
+                "en": "rigid rectilinear ornament",
+                "zh": "僵硬的直角装饰"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "styleTradition-art-deco",
+              "label": "装饰艺术",
+              "description": "使用阶梯几何、对称与挺括线条",
+              "positive": {
+                "en": "Art Deco geometry with stepped forms and decorative symmetry",
+                "zh": "使用阶梯几何、对称与挺括线条"
+              },
+              "negative": {
+                "en": "loose irregular ornament",
+                "zh": "松散不规则的装饰"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "styleTradition-surreal",
+              "label": "超现实",
+              "description": "利用梦境式比例与不寻常的并置",
+              "positive": {
+                "en": "Surrealist treatment with dreamlike proportions and unexpected juxtapositions",
+                "zh": "利用梦境式比例与不寻常的并置"
+              },
+              "negative": {
+                "en": "strictly literal proportions",
+                "zh": "严格的写实比例"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "styleTradition-ukiyo-e",
+              "label": "浮世绘",
+              "description": "以轮廓线、平涂与装饰性色面呈现",
+              "positive": {
+                "en": "ukiyo-e-inspired visual treatment with decorative color planes",
+                "zh": "以轮廓线、平涂与装饰性色面呈现"
+              },
+              "negative": {
+                "en": "deep airbrushed volumetric shading",
+                "zh": "厚重喷笔体积阴影"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "styleTradition-editorial",
+              "label": "编辑插画",
+              "description": "取舍细节，突出清楚的视觉概念",
+              "positive": {
+                "en": "editorial illustration with a clear visual concept",
+                "zh": "取舍细节，突出清楚的视觉概念"
+              },
+              "negative": {
+                "en": "indiscriminate detail everywhere",
+                "zh": "无主次的细节堆叠"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "styleTradition-anime",
+              "label": "日系动画",
+              "description": "造型利落，轮廓与表情具有动画夸张",
+              "positive": {
+                "en": "Japanese animation-inspired stylization with clean expressive contours",
+                "zh": "造型利落，轮廓与表情具有动画夸张"
+              },
+              "negative": {
+                "en": "literal photographic anatomy",
+                "zh": "纯照片式人体结构"
+              },
+              "exampleImage": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "style-form-group",
+      "title": "造型与线条",
+      "dimensions": [
+        {
+          "id": "styleStylization",
+          "label": "写实程度",
+          "options": [
+            {
+              "id": "styleStylization-real",
+              "label": "写实",
+              "description": "保持可信的比例与形体结构",
+              "positive": {
+                "en": "realistic proportions and believable form",
+                "zh": "保持可信的比例与形体结构"
+              },
+              "negative": {
+                "en": "caricatured anatomy",
+                "zh": "漫画式夸张结构"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "styleStylization-semi",
+              "label": "半写实",
+              "description": "保留骨架比例，概括次要特征",
+              "positive": {
+                "en": "semi-realistic form with selectively simplified features",
+                "zh": "保留骨架比例，概括次要特征"
+              },
+              "negative": {
+                "en": "fully literal photographic detail",
+                "zh": "完全照相式细节"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "styleStylization-stylized",
+              "label": "风格化",
+              "description": "有选择地夸张形状和比例",
+              "positive": {
+                "en": "stylized proportions and simplified shapes",
+                "zh": "有选择地夸张形状和比例"
+              },
+              "negative": {
+                "en": "strict anatomical fidelity",
+                "zh": "严格忠于解剖比例"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "styleStylization-abstract",
+              "label": "抽象化",
+              "description": "将具体对象概括为形状和色块",
+              "positive": {
+                "en": "abstracted forms reduced to shapes and color planes",
+                "zh": "将具体对象概括为形状和色块"
+              },
+              "negative": {
+                "en": "meticulous figurative rendering",
+                "zh": "精细具象描绘"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "styleShape",
+          "label": "形体语言",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "styleShape-round",
+              "label": "圆润有机",
+              "description": "形体以自然圆弧和柔和转折为主",
+              "positive": {
+                "en": "rounded organic shape language",
+                "zh": "形体以自然圆弧和柔和转折为主"
+              },
+              "negative": {
+                "en": "severe angular silhouettes",
+                "zh": "尖硬的角形轮廓"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "styleShape-angular",
+              "label": "尖锐棱角",
+              "description": "用显著折线和角点塑造形状",
+              "positive": {
+                "en": "angular forms with sharp directional breaks",
+                "zh": "用显著折线和角点塑造形状"
+              },
+              "negative": {
+                "en": "pillowy rounded forms",
+                "zh": "枕垫般圆鼓的形状"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "styleShape-geometric",
+              "label": "几何归纳",
+              "description": "以规则的几何体归纳复杂造型",
+              "positive": {
+                "en": "forms simplified into clean geometric shapes",
+                "zh": "以规则的几何体归纳复杂造型"
+              },
+              "negative": {
+                "en": "highly irregular organic contours",
+                "zh": "高度不规则的有机轮廓"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "styleShape-elongated",
+              "label": "纵向拉长",
+              "description": "在纵向上强调狭长的造型",
+              "positive": {
+                "en": "elongated vertical forms",
+                "zh": "在纵向上强调狭长的造型"
+              },
+              "negative": {
+                "en": "short compressed forms",
+                "zh": "短促压缩的造型"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "styleShape-compact",
+              "label": "紧凑厚实",
+              "description": "轮廓的长宽比低，形体集中",
+              "positive": {
+                "en": "compact blocky forms",
+                "zh": "轮廓的长宽比低，形体集中"
+              },
+              "negative": {
+                "en": "thin elongated shapes",
+                "zh": "纤薄狭长的形体"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "styleLine",
+          "label": "轮廓线",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "styleLine-fine",
+              "label": "细线勾勒",
+              "description": "基本以纤细线条定义轮廓",
+              "positive": {
+                "en": "fine contour linework",
+                "zh": "基本以纤细线条定义轮廓"
+              },
+              "negative": {
+                "en": "heavy black outlines",
+                "zh": "粗黑外轮廓"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "styleLine-bold",
+              "label": "粗线勾勒",
+              "description": "用重量感强的线条框定形体",
+              "positive": {
+                "en": "bold graphic outlines",
+                "zh": "用重量感强的线条框定形体"
+              },
+              "negative": {
+                "en": "faint barely visible contours",
+                "zh": "极淡难辨的轮廓线"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "styleLine-variable",
+              "label": "变化线宽",
+              "description": "线条按结构和受力变化粗细",
+              "positive": {
+                "en": "expressive variable-width outlines",
+                "zh": "线条按结构和受力变化粗细"
+              },
+              "negative": {
+                "en": "uniform monoline contours",
+                "zh": "线宽完全一致的轮廓"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "styleLine-monoline",
+              "label": "等宽轮廓",
+              "description": "轮廓线保持均匀粗细",
+              "positive": {
+                "en": "uniform monoline contours",
+                "zh": "轮廓线保持均匀粗细"
+              },
+              "negative": {
+                "en": "abrupt changes in line weight",
+                "zh": "线条粗细骤变"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "styleLine-none",
+              "label": "无外轮廓线",
+              "description": "以色面和明暗交界分隔形体",
+              "positive": {
+                "en": "lineless form defined by adjacent values",
+                "zh": "以色面和明暗交界分隔形体"
+              },
+              "negative": {
+                "en": "inked exterior outlines",
+                "zh": "墨线外轮廓"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "styleEdge",
+          "label": "边缘处理",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "styleEdge-crisp",
+              "label": "清晰硬边",
+              "description": "主要边缘转移迅速且清楚",
+              "positive": {
+                "en": "crisp hard form edges",
+                "zh": "主要边缘转移迅速且清楚"
+              },
+              "negative": {
+                "en": "diffuse blurred boundaries",
+                "zh": "模糊发散的边界"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "styleEdge-soft",
+              "label": "柔化边缘",
+              "description": "相邻色面之间保留柔和过渡",
+              "positive": {
+                "en": "soft blended form edges",
+                "zh": "相邻色面之间保留柔和过渡"
+              },
+              "negative": {
+                "en": "uniform razor-sharp edges",
+                "zh": "统一锐利如刀的边缘"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "styleEdge-selective",
+              "label": "虚实结合",
+              "description": "重点边缘清晰，次要边缘融入周围",
+              "positive": {
+                "en": "selective sharp edges with softened peripheral transitions",
+                "zh": "重点边缘清晰，次要边缘融入周围"
+              },
+              "negative": {
+                "en": "equal edge sharpness everywhere",
+                "zh": "各处轮廓同等锐利"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "styleEdge-broken",
+              "label": "断续边缘",
+              "description": "间断笔痕提示轮廓",
+              "positive": {
+                "en": "broken edges suggested by intermittent marks",
+                "zh": "间断笔痕提示轮廓"
+              },
+              "negative": {
+                "en": "continuous sealed contours",
+                "zh": "不间断的封闭轮廓"
+              },
+              "exampleImage": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "style-color-group",
+      "title": "色彩",
+      "dimensions": [
+        {
+          "id": "stylePalette",
+          "label": "调色板",
+          "options": [
+            {
+              "id": "stylePalette-gray",
+              "label": "黑白灰",
+              "description": "仅使用灰阶组织画面",
+              "positive": {
+                "en": "grayscale palette with no chromatic colors",
+                "zh": "仅使用灰阶组织画面"
+              },
+              "negative": {
+                "en": "visible colored hues",
+                "zh": "可见彩色"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "stylePalette-mono",
+              "label": "同色系",
+              "description": "在单一主色的深浅之间变化",
+              "positive": {
+                "en": "monochromatic palette with variations of a single hue",
+                "zh": "在单一主色的深浅之间变化"
+              },
+              "negative": {
+                "en": "many competing hues",
+                "zh": "多种竞争色相"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "stylePalette-analogous",
+              "label": "邻近色",
+              "description": "只取色环中相邻色相搭配",
+              "positive": {
+                "en": "analogous palette using neighboring hues",
+                "zh": "只取色环中相邻色相搭配"
+              },
+              "negative": {
+                "en": "strong complementary accents",
+                "zh": "强烈的互补色点缀"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "stylePalette-complementary",
+              "label": "互补色",
+              "description": "以色环上相对的色相形成对照",
+              "positive": {
+                "en": "complementary palette with opposing hues",
+                "zh": "以色环上相对的色相形成对照"
+              },
+              "negative": {
+                "en": "nearly monochromatic palette",
+                "zh": "近乎单色的调色板"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "stylePalette-triad",
+              "label": "三色调",
+              "description": "使用三组相隔较远的主色",
+              "positive": {
+                "en": "triadic palette with three distinct hue families",
+                "zh": "使用三组相隔较远的主色"
+              },
+              "negative": {
+                "en": "single-hue palette",
+                "zh": "单一色相调色板"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "stylePalette-accent",
+              "label": "中性色加点缀",
+              "description": "中性色占主导，局部使用强调色",
+              "positive": {
+                "en": "neutral palette with a restrained accent color",
+                "zh": "中性色占主导，局部使用强调色"
+              },
+              "negative": {
+                "en": "large competing vivid color areas",
+                "zh": "多片相互竞争的鲜亮色块"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "styleTemperature",
+          "label": "画面色温",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "styleTemperature-warm",
+              "label": "暖调",
+              "description": "让暖色占画面主要面积",
+              "positive": {
+                "en": "warm color grading with warm hues dominating",
+                "zh": "让暖色占画面主要面积"
+              },
+              "negative": {
+                "en": "dominant cool cast",
+                "zh": "明显主导的冷色偏移"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "styleTemperature-cool",
+              "label": "冷调",
+              "description": "让冷色占画面主要面积",
+              "positive": {
+                "en": "cool color grading with cool hues dominating",
+                "zh": "让冷色占画面主要面积"
+              },
+              "negative": {
+                "en": "dominant warm cast",
+                "zh": "明显主导的暖色偏移"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "styleTemperature-neutral",
+              "label": "中性",
+              "description": "色彩整体无明显冷暖偏向",
+              "positive": {
+                "en": "neutral color balance",
+                "zh": "色彩整体无明显冷暖偏向"
+              },
+              "negative": {
+                "en": "strong overall color cast",
+                "zh": "强烈的整体偏色"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "styleTemperature-split",
+              "label": "冷暖分离",
+              "description": "让冷暖分别落在不同明暗区",
+              "positive": {
+                "en": "split-toned color grading with warm and cool value regions",
+                "zh": "让冷暖分别落在不同明暗区"
+              },
+              "negative": {
+                "en": "single uniform color cast",
+                "zh": "单一均匀的整体偏色"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "styleSaturation",
+          "label": "饱和度",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "styleSaturation-muted",
+              "label": "低饱和",
+              "description": "使颜色趋近中性的灰度",
+              "positive": {
+                "en": "muted low-saturation colors",
+                "zh": "使颜色趋近中性的灰度"
+              },
+              "negative": {
+                "en": "strongly saturated colors",
+                "zh": "高饱和颜色"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "styleSaturation-natural",
+              "label": "自然饱和",
+              "description": "保持颜色清楚，避免过强的纯度",
+              "positive": {
+                "en": "natural moderate saturation",
+                "zh": "保持颜色清楚，避免过强的纯度"
+              },
+              "negative": {
+                "en": "neon-level saturation",
+                "zh": "霓虹级饱和度"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "styleSaturation-high",
+              "label": "高饱和",
+              "description": "画面颜色鲜明纯度高",
+              "positive": {
+                "en": "vivid highly saturated colors",
+                "zh": "画面颜色鲜明纯度高"
+              },
+              "negative": {
+                "en": "gray desaturated colors",
+                "zh": "灰浊去饱和的颜色"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "styleSaturation-selective",
+              "label": "选择性饱和",
+              "description": "重点色鲜明，其余区域降低饱和",
+              "positive": {
+                "en": "selective saturation with muted supporting colors",
+                "zh": "重点色鲜明，其余区域降低饱和"
+              },
+              "negative": {
+                "en": "even high saturation throughout",
+                "zh": "各处饱和度均偏高"
+              },
+              "exampleImage": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "style-tone-group",
+      "title": "明暗",
+      "dimensions": [
+        {
+          "id": "styleContrast",
+          "label": "明暗反差",
+          "options": [
+            {
+              "id": "styleContrast-low",
+              "label": "低反差",
+              "description": "暗部与亮部之间的色阶接近",
+              "positive": {
+                "en": "low tonal contrast with close value steps",
+                "zh": "暗部与亮部之间的色阶接近"
+              },
+              "negative": {
+                "en": "crushed blacks and clipped highlights",
+                "zh": "死黑与过曝高光"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "styleContrast-medium",
+              "label": "中等反差",
+              "description": "保留明暗区分和连续的中间调",
+              "positive": {
+                "en": "moderate contrast with readable midtones",
+                "zh": "保留明暗区分和连续的中间调"
+              },
+              "negative": {
+                "en": "severe tonal clipping",
+                "zh": "严重的色阶截断"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "styleContrast-high",
+              "label": "高反差",
+              "description": "使暗部和亮部明显分离",
+              "positive": {
+                "en": "strong tonal contrast between dark and bright areas",
+                "zh": "使暗部和亮部明显分离"
+              },
+              "negative": {
+                "en": "flat low-contrast values",
+                "zh": "平坦的低反差色阶"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "styleContrast-two-value",
+              "label": "两色阶",
+              "description": "将明暗归纳为两个主要色阶",
+              "positive": {
+                "en": "two-value graphic rendering with distinct light and dark shapes",
+                "zh": "将明暗归纳为两个主要色阶"
+              },
+              "negative": {
+                "en": "smooth multistep gradients",
+                "zh": "平滑多级渐变"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "styleValueKey",
+          "label": "明暗基调",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "styleValueKey-high",
+              "label": "高调",
+              "description": "让亮色阶占画面大部分面积",
+              "positive": {
+                "en": "high-key tonal balance dominated by light values",
+                "zh": "让亮色阶占画面大部分面积"
+              },
+              "negative": {
+                "en": "predominantly dark image",
+                "zh": "以暗色阶主导的画面"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "styleValueKey-low",
+              "label": "低调",
+              "description": "让暗色阶占画面大部分面积",
+              "positive": {
+                "en": "low-key tonal balance dominated by dark values",
+                "zh": "让暗色阶占画面大部分面积"
+              },
+              "negative": {
+                "en": "predominantly pale high-key image",
+                "zh": "以浅色阶主导的画面"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "styleValueKey-middle",
+              "label": "中间调为主",
+              "description": "将画面大部分层次集中在中间调",
+              "positive": {
+                "en": "midtone-dominant tonal balance",
+                "zh": "将画面大部分层次集中在中间调"
+              },
+              "negative": {
+                "en": "image dominated by extreme black or white",
+                "zh": "被极端黑或白主导的画面"
+              },
+              "exampleImage": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "style-texture-group",
+      "title": "质感与细节",
+      "dimensions": [
+        {
+          "id": "styleTexture",
+          "label": "画面纹理",
+          "options": [
+            {
+              "id": "styleTexture-smooth",
+              "label": "平滑",
+              "description": "尽量减少可见颗粒和表面凹凸",
+              "positive": {
+                "en": "smooth image surface with minimal texture",
+                "zh": "尽量减少可见颗粒和表面凹凸"
+              },
+              "negative": {
+                "en": "prominent rough surface texture",
+                "zh": "明显的粗糙表面纹理"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "styleTexture-grain",
+              "label": "细粒",
+              "description": "画面带均匀且克制的细粒",
+              "positive": {
+                "en": "subtle fine-grained surface texture",
+                "zh": "画面带均匀且克制的细粒"
+              },
+              "negative": {
+                "en": "coarse blotchy noise",
+                "zh": "粗大斑块状噪点"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "styleTexture-paper",
+              "label": "纸纤维",
+              "description": "保留纸面细小的纤维和凹凸",
+              "positive": {
+                "en": "visible paper fiber and tooth",
+                "zh": "保留纸面细小的纤维和凹凸"
+              },
+              "negative": {
+                "en": "completely polished surface",
+                "zh": "完全抛光的表面"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "styleTexture-canvas",
+              "label": "画布肌理",
+              "description": "能看见轻微的经纬织纹",
+              "positive": {
+                "en": "subtle woven canvas texture",
+                "zh": "能看见轻微的经纬织纹"
+              },
+              "negative": {
+                "en": "perfectly smooth digital surface",
+                "zh": "完全平滑的数字表面"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "styleTexture-rough",
+              "label": "粗糙颗粒",
+              "description": "突出可辨认的大粒度粗感",
+              "positive": {
+                "en": "coarse tactile surface texture",
+                "zh": "突出可辨认的大粒度粗感"
+              },
+              "negative": {
+                "en": "silky uniform surface",
+                "zh": "丝滑均匀的表面"
+              },
+              "exampleImage": null
+            }
+          ]
+        },
+        {
+          "id": "styleDetail",
+          "label": "细节密度",
+          "collapsible": true,
+          "options": [
+            {
+              "id": "styleDetail-minimal",
+              "label": "极简细节",
+              "description": "形体只保留最有辨识度的信息",
+              "positive": {
+                "en": "minimal detail with essential shapes only",
+                "zh": "形体只保留最有辨识度的信息"
+              },
+              "negative": {
+                "en": "dense microdetail",
+                "zh": "密集微细节"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "styleDetail-balanced",
+              "label": "均衡细节",
+              "description": "重点有适度细节，其他部分有概括",
+              "positive": {
+                "en": "balanced detail with simplified secondary areas",
+                "zh": "重点有适度细节，其他部分有概括"
+              },
+              "negative": {
+                "en": "equally dense detail in every area",
+                "zh": "各区域同等密集的细节"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "styleDetail-dense",
+              "label": "高密度细节",
+              "description": "保留大量可读的小尺度特征",
+              "positive": {
+                "en": "dense fine detail with legible small features",
+                "zh": "保留大量可读的小尺度特征"
+              },
+              "negative": {
+                "en": "broad featureless surfaces",
+                "zh": "大面积没有特征的表面"
+              },
+              "exampleImage": null
+            },
+            {
+              "id": "styleDetail-focal",
+              "label": "焦点精绘",
+              "description": "把细小特征集中保留在视觉焦点",
+              "positive": {
+                "en": "finely rendered focal details with simplified surroundings",
+                "zh": "把细小特征集中保留在视觉焦点"
+              },
+              "negative": {
+                "en": "uniform detail density across the frame",
+                "zh": "整幅画细节密度一致"
+              },
+              "exampleImage": null
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
